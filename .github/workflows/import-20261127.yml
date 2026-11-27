@@ -37,6 +37,7 @@ jobs:
       - name: Create five English rates and Japanese audio
         run: |
           python for_chatgpt/generate_missing_audio.py --model-dir work/models
+          python -c "import pyopenjtalk; pyopenjtalk.g2p('確認')"
           python for_chatgpt/generate_japanese_audio.py --report work/japanese-audit.json
       - name: Audit every recording and rebuild catalog
         run: |
