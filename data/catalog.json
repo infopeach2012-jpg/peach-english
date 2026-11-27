@@ -13,24 +13,24 @@
   "documents": "教材の原資料"
  },
  "audit": {
-  "checked_on": "2026-11-18",
-  "catalog_records": 4081,
-  "teaching_records": 3241,
+  "checked_on": "2026-11-27",
+  "catalog_records": 4151,
+  "teaching_records": 3275,
   "counts": {
    "phrases": 1686,
-   "notes": 1404,
+   "notes": 1438,
    "dialogues": 86,
    "reading": 12,
    "speeches": 7,
    "patterns": 40,
    "freetalk": 6,
-   "batches": 300,
+   "batches": 334,
    "ocr": 512,
    "legacy": 12,
-   "documents": 16
+   "documents": 18
   },
-  "manifests_checked": 15,
-  "batch_occurrences": 300,
+  "manifests_checked": 17,
+  "batch_occurrences": 334,
   "legacy_counts": {
    "dialogues": 43,
    "notes": 1124,
@@ -55664,6 +55664,618 @@
    ]
   },
   {
+   "id": "n1405",
+   "kind": "notes",
+   "en": "I used to love staying in.",
+   "ja": "昔は家にいるのが大好きでした。",
+   "note": "補足：used to＋動詞の原形は過去の習慣・状態。今との違いを示すことが多い。stay in は外出せず家で過ごすこと。be used to＋名詞・動名詞（慣れている）とは別の形。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "家",
+   "favoriteKey": "n1405",
+   "parts": [
+    {
+     "key": "n1405",
+     "en": "I used to love staying in."
+    }
+   ]
+  },
+  {
+   "id": "n1406",
+   "kind": "notes",
+   "en": "I used to love going out.",
+   "ja": "昔は外出するのが大好きでした。",
+   "note": "補足：love going out は外出することが大好き。used to love は昔そうだったという意味。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "趣味",
+   "favoriteKey": "n1406",
+   "parts": [
+    {
+     "key": "n1406",
+     "en": "I used to love going out."
+    }
+   ]
+  },
+  {
+   "id": "n1407",
+   "kind": "notes",
+   "en": "I used to party all night.",
+   "ja": "昔は一晩中パーティをしていました。",
+   "note": "補足：party はここでは動詞。all night は一晩中。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "趣味",
+   "favoriteKey": "n1407",
+   "parts": [
+    {
+     "key": "n1407",
+     "en": "I used to party all night."
+    }
+   ]
+  },
+  {
+   "id": "n1408",
+   "kind": "notes",
+   "en": "I used to go to the gym every day.",
+   "ja": "私は昔は毎日ジムに通っていました。",
+   "note": "補足：used to go は以前よく行っていたという習慣。every day は毎日。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "健康・体調",
+   "favoriteKey": "n1408",
+   "parts": [
+    {
+     "key": "n1408",
+     "en": "I used to go to the gym every day."
+    }
+   ]
+  },
+  {
+   "id": "n1409",
+   "kind": "notes",
+   "en": "I used to stay up all night.",
+   "ja": "私は昔はよく徹夜してました。",
+   "note": "補足：stay up は寝ずに起きていること。stay up all night で徹夜する。stay in（家で過ごす）とは意味が異なる。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "家",
+   "favoriteKey": "n1409",
+   "parts": [
+    {
+     "key": "n1409",
+     "en": "I used to stay up all night."
+    }
+   ]
+  },
+  {
+   "id": "n1410",
+   "kind": "notes",
+   "en": "But not anymore!",
+   "ja": "でも、今は違います！",
+   "note": "補足：not anymore はもう〜ない。前の文の内容を受け、現在はそうではないことを表す。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "気持ち",
+   "favoriteKey": "n1410",
+   "parts": [
+    {
+     "key": "n1410",
+     "en": "But not anymore!"
+    }
+   ]
+  },
+  {
+   "id": "n1411",
+   "kind": "notes",
+   "en": "You used to be strong.",
+   "ja": "あなたは昔は強かったです",
+   "note": "補足：used to be＋形容詞で昔の状態を表す。strong は強い。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "人間関係",
+   "favoriteKey": "n1411",
+   "parts": [
+    {
+     "key": "n1411",
+     "en": "You used to be strong."
+    }
+   ]
+  },
+  {
+   "id": "n1412",
+   "kind": "notes",
+   "en": "I used to be young.",
+   "ja": "私は昔は若かったです。",
+   "note": "補足：used to be young は昔は若かったという意味。be の後ろに形容詞 young を置く。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "人間関係",
+   "favoriteKey": "n1412",
+   "parts": [
+    {
+     "key": "n1412",
+     "en": "I used to be young."
+    }
+   ]
+  },
+  {
+   "id": "n1413",
+   "kind": "notes",
+   "en": "I miss the good old days.",
+   "ja": "懐かしい昔の日々が恋しいです。",
+   "note": "補足：miss はここでは恋しく思う。the good old days は懐かしい昔のよい日々。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "気持ち",
+   "favoriteKey": "n1413",
+   "parts": [
+    {
+     "key": "n1413",
+     "en": "I miss the good old days."
+    }
+   ]
+  },
+  {
+   "id": "n1414",
+   "kind": "notes",
+   "en": "Okay, how about going to a movie together?",
+   "ja": "じゃあ、一緒に映画を見に行くのはどう？",
+   "note": "補足：How about＋動名詞で提案する。together は一緒に。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "趣味",
+   "favoriteKey": "n1414",
+   "parts": [
+    {
+     "key": "n1414",
+     "en": "Okay, how about going to a movie together?"
+    }
+   ]
+  },
+  {
+   "id": "n1415",
+   "kind": "notes",
+   "en": "How often do you go for a walk?",
+   "ja": "(あなたは) どのくらいの頻度で散歩に行きますか？",
+   "note": "原画像の英文は「___ often do you go for a walk?」。伏せられた How を見出し「頻度をたずねる」・和訳・文型に基づいて補完。補足：How often は頻度をたずねる。go for a walk は散歩に行く。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "趣味",
+   "favoriteKey": "n1415",
+   "parts": [
+    {
+     "key": "n1415",
+     "en": "How often do you go for a walk?"
+    }
+   ]
+  },
+  {
+   "id": "n1416",
+   "kind": "notes",
+   "en": "The email, which contained important information, got accidentally deleted.",
+   "ja": "重要な情報を含むメールが誤って削除されてしまった。",
+   "note": "出典：画像内の Sakura English「22『英語は語順』中級リスニング」。補足：コンマで挟まれた which 節はメールについて補足する。got deleted は削除されたという受動表現。accidentally は誤って。information は通常数えない名詞。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "スマホ",
+   "favoriteKey": "n1416",
+   "parts": [
+    {
+     "key": "n1416",
+     "en": "The email, which contained important information, got accidentally deleted."
+    }
+   ]
+  },
+  {
+   "id": "n1417",
+   "kind": "notes",
+   "en": "The store has five aisles.",
+   "ja": "その店には5つの通路があります。",
+   "note": "補足：aisle は店の棚の間などにある通路。aisle の途中の s は発音しない。複数形 aisles の語尾は /z/ と読む。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "買い物",
+   "favoriteKey": "n1417",
+   "parts": [
+    {
+     "key": "n1417",
+     "en": "The store has five aisles."
+    }
+   ]
+  },
+  {
+   "id": "n1418",
+   "kind": "notes",
+   "en": "It's chilly out, so bring a jacket.",
+   "ja": "外は肌寒いから、ジャケットを持ってきて。",
+   "note": "補足：chilly は肌寒い。out はここでは外で。so の後ろは理由を受けた勧め・指示。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "あいさつ",
+   "favoriteKey": "n1418",
+   "parts": [
+    {
+     "key": "n1418",
+     "en": "It's chilly out, so bring a jacket."
+    }
+   ]
+  },
+  {
+   "id": "n1419",
+   "kind": "notes",
+   "en": "How often do you spend time outside?",
+   "ja": "(あなたは) どのくらいの頻度で外で過ごしますか？",
+   "note": "補足：How often で頻度をたずねる。spend time outside は外で時間を過ごす。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "趣味",
+   "favoriteKey": "n1419",
+   "parts": [
+    {
+     "key": "n1419",
+     "en": "How often do you spend time outside?"
+    }
+   ]
+  },
+  {
+   "id": "n1420",
+   "kind": "notes",
+   "en": "spend time outside",
+   "ja": "外で過ごす",
+   "note": "補足：spend time＋場所を表す語で、その場所で時間を過ごすことを表す。outside はここでは副詞。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "趣味",
+   "favoriteKey": "n1420",
+   "parts": [
+    {
+     "key": "n1420",
+     "en": "spend time outside"
+    }
+   ]
+  },
+  {
+   "id": "n1421",
+   "kind": "notes",
+   "en": "I usually do my chores by seven.",
+   "ja": "私はたいてい7時までに家事をします。",
+   "note": "補足：do my chores は家事・日常の雑用をする。by seven は7時までに（期限）。until seven（7時までずっと）とは異なる。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "家",
+   "favoriteKey": "n1421",
+   "parts": [
+    {
+     "key": "n1421",
+     "en": "I usually do my chores by seven."
+    }
+   ]
+  },
+  {
+   "id": "n1422",
+   "kind": "notes",
+   "en": "Can I get you some coffee?",
+   "ja": "コーヒーをお持ちしましょうか？",
+   "note": "画像の見出し：オフィス案内と飲み物の提供。補足：Can I get you ...? は相手に飲み物などを用意する申し出。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "仕事",
+   "favoriteKey": "n1422",
+   "parts": [
+    {
+     "key": "n1422",
+     "en": "Can I get you some coffee?"
+    }
+   ]
+  },
+  {
+   "id": "n1423",
+   "kind": "notes",
+   "en": "How was the flight?",
+   "ja": "フライトはいかがでしたか？",
+   "note": "補足：How was ...? は過去の出来事や体験の感想をたずねる形。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "旅行",
+   "favoriteKey": "n1423",
+   "parts": [
+    {
+     "key": "n1423",
+     "en": "How was the flight?"
+    }
+   ]
+  },
+  {
+   "id": "n1424",
+   "kind": "notes",
+   "en": "Do you have jetlag?",
+   "ja": "時差ぼけはありますか？",
+   "note": "原画像の表記 jetlag を保持。補足：一般的には jet lag と2語でも書く。受領画像の2組目10枚目と3組目3枚目は同じ教材の重複として1項目に整理。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "旅行",
+   "favoriteKey": "n1424",
+   "parts": [
+    {
+     "key": "n1424",
+     "en": "Do you have jetlag?"
+    }
+   ]
+  },
+  {
+   "id": "n1425",
+   "kind": "notes",
+   "en": "You made it!",
+   "ja": "無事に到着しましたね！",
+   "note": "補足：make it は到着する・間に合う・成功するなどの意味。ここでは画像の和訳に合わせて無事に到着したことを表す。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "あいさつ",
+   "favoriteKey": "n1425",
+   "parts": [
+    {
+     "key": "n1425",
+     "en": "You made it!"
+    }
+   ]
+  },
+  {
+   "id": "n1426",
+   "kind": "notes",
+   "en": "We're excited to have you at our head office.",
+   "ja": "私たちは、あなたを私たちの本社にお迎えできて嬉しいです。",
+   "note": "補足：We're は We are の短縮形。be excited to＋動詞で喜びや期待を表す。head office は本社。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "仕事",
+   "favoriteKey": "n1426",
+   "parts": [
+    {
+     "key": "n1426",
+     "en": "We're excited to have you at our head office."
+    }
+   ]
+  },
+  {
+   "id": "n1427",
+   "kind": "notes",
+   "en": "Welcome to Osaka Branch!",
+   "ja": "大阪支社へようこそ！",
+   "note": "補足：Welcome to＋場所は歓迎の表現。branch は会社などの支社・支店。原画像の大文字表記を保持。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "仕事",
+   "favoriteKey": "n1427",
+   "parts": [
+    {
+     "key": "n1427",
+     "en": "Welcome to Osaka Branch!"
+    }
+   ]
+  },
+  {
+   "id": "n1428",
+   "kind": "notes",
+   "en": "They are getting their car fixed soon.",
+   "ja": "彼らは近いうちに車を修理してもらう予定です。",
+   "note": "補足：get＋物＋過去分詞は、その物に作業をしてもらう形。ここでは車を修理してもらう予定。現在進行形と soon で近い将来の予定を表す。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "旅行",
+   "favoriteKey": "n1428",
+   "parts": [
+    {
+     "key": "n1428",
+     "en": "They are getting their car fixed soon."
+    }
+   ]
+  },
+  {
+   "id": "n1429",
+   "kind": "notes",
+   "en": "We are getting our apartment repainted soon.",
+   "ja": "私たちは近いうちにアパートを塗り直してもらいます。",
+   "note": "補足：get＋物＋過去分詞で作業をしてもらう。repaint は塗り直す。自分たちで塗るという意味とは限らない。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "家",
+   "favoriteKey": "n1429",
+   "parts": [
+    {
+     "key": "n1429",
+     "en": "We are getting our apartment repainted soon."
+    }
+   ]
+  },
+  {
+   "id": "n1430",
+   "kind": "notes",
+   "en": "I won't lend him money ever again.",
+   "ja": "私はもう二度と彼にお金を貸しません。",
+   "note": "補足：won't は will not。not ... ever again は二度と〜しないという強い否定。lend 人 money は人にお金を貸す。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "買い物",
+   "favoriteKey": "n1430",
+   "parts": [
+    {
+     "key": "n1430",
+     "en": "I won't lend him money ever again."
+    }
+   ]
+  },
+  {
+   "id": "n1431",
+   "kind": "notes",
+   "en": "How's this T-shirt with these jeans?",
+   "ja": "このＴシャツ、これらのジーンズと合わせてどう？",
+   "note": "補足：How's は How is。with these jeans はこのジーンズと組み合わせて、という意味。服装の組み合わせについて意見を求める。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "買い物",
+   "favoriteKey": "n1431",
+   "parts": [
+    {
+     "key": "n1431",
+     "en": "How's this T-shirt with these jeans?"
+    }
+   ]
+  },
+  {
+   "id": "n1432",
+   "kind": "notes",
+   "en": "How's this winter coat for Chicago?",
+   "ja": "シカゴ用にこの冬用コートはどう？",
+   "note": "補足：How's は How is。for Chicago はシカゴで使う目的・用途を示す。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "買い物",
+   "favoriteKey": "n1432",
+   "parts": [
+    {
+     "key": "n1432",
+     "en": "How's this winter coat for Chicago?"
+    }
+   ]
+  },
+  {
+   "id": "n1433",
+   "kind": "notes",
+   "en": "She hates loud chewing.",
+   "ja": "彼女は大きな音を立てて食べるのが嫌いです。",
+   "note": "補足：chewing は噛むこと。loud chewing は大きな音を立てて噛むことを指す。主語が she なので hate に s が付く。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "気持ち",
+   "favoriteKey": "n1433",
+   "parts": [
+    {
+     "key": "n1433",
+     "en": "She hates loud chewing."
+    }
+   ]
+  },
+  {
+   "id": "n1434",
+   "kind": "notes",
+   "en": "We hate getting stuck in traffic.",
+   "ja": "私たちは渋滞に巻き込まれるのが嫌いです。",
+   "note": "補足：hate＋動名詞で〜するのが嫌い。get stuck in traffic は渋滞で動けなくなること。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "旅行",
+   "favoriteKey": "n1434",
+   "parts": [
+    {
+     "key": "n1434",
+     "en": "We hate getting stuck in traffic."
+    }
+   ]
+  },
+  {
+   "id": "n1435",
+   "kind": "notes",
+   "en": "We saw the results, and we felt it.",
+   "ja": "私たちは結果を見て、それを実感しました。",
+   "note": "補足：saw は see、felt は feel の過去形。it が具体的に何を指すかは前後の文脈によるため、感情などを推測して補っていない。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "気持ち",
+   "favoriteKey": "n1435",
+   "parts": [
+    {
+     "key": "n1435",
+     "en": "We saw the results, and we felt it."
+    }
+   ]
+  },
+  {
+   "id": "n1436",
+   "kind": "notes",
+   "en": "She heard the news, and she felt it.",
+   "ja": "彼女はその知らせを聞き、そしてそれを実感した。",
+   "note": "補足：heard は hear、felt は feel の過去形。it の内容はこの画像だけでは特定できないので原文・和訳を保持。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "気持ち",
+   "favoriteKey": "n1436",
+   "parts": [
+    {
+     "key": "n1436",
+     "en": "She heard the news, and she felt it."
+    }
+   ]
+  },
+  {
+   "id": "n1437",
+   "kind": "notes",
+   "en": "Our neighbor's really generous.",
+   "ja": "うちの隣人は本当に気前がいい。",
+   "note": "補足：neighbor's はここでは neighbor is の短縮形で、所有を表す形ではない。generous は気前がよい。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "人間関係",
+   "favoriteKey": "n1437",
+   "parts": [
+    {
+     "key": "n1437",
+     "en": "Our neighbor's really generous."
+    }
+   ]
+  },
+  {
+   "id": "n1438",
+   "kind": "notes",
+   "en": "That new intern's really organized.",
+   "ja": "あの新しいインターン、本当に整理整頓ができてるね。",
+   "note": "補足：intern's はここでは intern is の短縮形。organized は整理整頓ができる・段取りがよい。9枚目に英文があり、10枚目は同じ和訳で英文が伏せられた表示のため同じ教材として整理。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "仕事",
+   "favoriteKey": "n1438",
+   "parts": [
+    {
+     "key": "n1438",
+     "en": "That new intern's really organized."
+    }
+   ]
+  },
+  {
    "id": "d1a",
    "kind": "dialogues",
    "en": "Are there any tickets left?",
@@ -58350,6 +58962,686 @@
     {
      "key": "ft_meat",
      "en": "Hello! I run a restaurant and I'm looking for a new meat supplier. What kind of products do you offer?"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-27-01:0",
+   "kind": "batches",
+   "en": "I won't lend him money ever again.",
+   "ja": "私はもう二度と彼にお金を貸しません。",
+   "note": "補足：won't は will not。not ... ever again は二度と〜しないという強い否定。lend 人 money は人にお金を貸す。",
+   "source": "data/imports/2026-11-27-01.json",
+   "sourceLabel": "Speak画像：服装・嫌いなこと・実感・人柄（9項目）",
+   "section": "お金・服装",
+   "date": "",
+   "added_on": "2026-11-27",
+   "tags": "買い物",
+   "favoriteKey": "n1430",
+   "parts": [
+    {
+     "key": "n1430",
+     "en": "I won't lend him money ever again."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-27-01:1",
+   "kind": "batches",
+   "en": "How's this T-shirt with these jeans?",
+   "ja": "このＴシャツ、これらのジーンズと合わせてどう？",
+   "note": "補足：How's は How is。with these jeans はこのジーンズと組み合わせて、という意味。服装の組み合わせについて意見を求める。",
+   "source": "data/imports/2026-11-27-01.json",
+   "sourceLabel": "Speak画像：服装・嫌いなこと・実感・人柄（9項目）",
+   "section": "お金・服装",
+   "date": "",
+   "added_on": "2026-11-27",
+   "tags": "買い物",
+   "favoriteKey": "n1431",
+   "parts": [
+    {
+     "key": "n1431",
+     "en": "How's this T-shirt with these jeans?"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-27-01:2",
+   "kind": "batches",
+   "en": "How's this winter coat for Chicago?",
+   "ja": "シカゴ用にこの冬用コートはどう？",
+   "note": "補足：How's は How is。for Chicago はシカゴで使う目的・用途を示す。",
+   "source": "data/imports/2026-11-27-01.json",
+   "sourceLabel": "Speak画像：服装・嫌いなこと・実感・人柄（9項目）",
+   "section": "お金・服装",
+   "date": "",
+   "added_on": "2026-11-27",
+   "tags": "買い物",
+   "favoriteKey": "n1432",
+   "parts": [
+    {
+     "key": "n1432",
+     "en": "How's this winter coat for Chicago?"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-27-01:3",
+   "kind": "batches",
+   "en": "She hates loud chewing.",
+   "ja": "彼女は大きな音を立てて食べるのが嫌いです。",
+   "note": "補足：chewing は噛むこと。loud chewing は大きな音を立てて噛むことを指す。主語が she なので hate に s が付く。",
+   "source": "data/imports/2026-11-27-01.json",
+   "sourceLabel": "Speak画像：服装・嫌いなこと・実感・人柄（9項目）",
+   "section": "嫌いなこと・実感",
+   "date": "",
+   "added_on": "2026-11-27",
+   "tags": "気持ち",
+   "favoriteKey": "n1433",
+   "parts": [
+    {
+     "key": "n1433",
+     "en": "She hates loud chewing."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-27-01:4",
+   "kind": "batches",
+   "en": "We hate getting stuck in traffic.",
+   "ja": "私たちは渋滞に巻き込まれるのが嫌いです。",
+   "note": "補足：hate＋動名詞で〜するのが嫌い。get stuck in traffic は渋滞で動けなくなること。",
+   "source": "data/imports/2026-11-27-01.json",
+   "sourceLabel": "Speak画像：服装・嫌いなこと・実感・人柄（9項目）",
+   "section": "嫌いなこと・実感",
+   "date": "",
+   "added_on": "2026-11-27",
+   "tags": "旅行",
+   "favoriteKey": "n1434",
+   "parts": [
+    {
+     "key": "n1434",
+     "en": "We hate getting stuck in traffic."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-27-01:5",
+   "kind": "batches",
+   "en": "We saw the results, and we felt it.",
+   "ja": "私たちは結果を見て、それを実感しました。",
+   "note": "補足：saw は see、felt は feel の過去形。it が具体的に何を指すかは前後の文脈によるため、感情などを推測して補っていない。",
+   "source": "data/imports/2026-11-27-01.json",
+   "sourceLabel": "Speak画像：服装・嫌いなこと・実感・人柄（9項目）",
+   "section": "嫌いなこと・実感",
+   "date": "",
+   "added_on": "2026-11-27",
+   "tags": "気持ち",
+   "favoriteKey": "n1435",
+   "parts": [
+    {
+     "key": "n1435",
+     "en": "We saw the results, and we felt it."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-27-01:6",
+   "kind": "batches",
+   "en": "She heard the news, and she felt it.",
+   "ja": "彼女はその知らせを聞き、そしてそれを実感した。",
+   "note": "補足：heard は hear、felt は feel の過去形。it の内容はこの画像だけでは特定できないので原文・和訳を保持。",
+   "source": "data/imports/2026-11-27-01.json",
+   "sourceLabel": "Speak画像：服装・嫌いなこと・実感・人柄（9項目）",
+   "section": "嫌いなこと・実感",
+   "date": "",
+   "added_on": "2026-11-27",
+   "tags": "気持ち",
+   "favoriteKey": "n1436",
+   "parts": [
+    {
+     "key": "n1436",
+     "en": "She heard the news, and she felt it."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-27-01:7",
+   "kind": "batches",
+   "en": "Our neighbor's really generous.",
+   "ja": "うちの隣人は本当に気前がいい。",
+   "note": "補足：neighbor's はここでは neighbor is の短縮形で、所有を表す形ではない。generous は気前がよい。",
+   "source": "data/imports/2026-11-27-01.json",
+   "sourceLabel": "Speak画像：服装・嫌いなこと・実感・人柄（9項目）",
+   "section": "人柄・職場",
+   "date": "",
+   "added_on": "2026-11-27",
+   "tags": "人間関係",
+   "favoriteKey": "n1437",
+   "parts": [
+    {
+     "key": "n1437",
+     "en": "Our neighbor's really generous."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-27-01:8",
+   "kind": "batches",
+   "en": "That new intern's really organized.",
+   "ja": "あの新しいインターン、本当に整理整頓ができてるね。",
+   "note": "補足：intern's はここでは intern is の短縮形。organized は整理整頓ができる・段取りがよい。9枚目に英文があり、10枚目は同じ和訳で英文が伏せられた表示のため同じ教材として整理。",
+   "source": "data/imports/2026-11-27-01.json",
+   "sourceLabel": "Speak画像：服装・嫌いなこと・実感・人柄（9項目）",
+   "section": "人柄・職場",
+   "date": "",
+   "added_on": "2026-11-27",
+   "tags": "仕事",
+   "favoriteKey": "n1438",
+   "parts": [
+    {
+     "key": "n1438",
+     "en": "That new intern's really organized."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-25-01:0",
+   "kind": "batches",
+   "en": "I used to love staying in.",
+   "ja": "昔は家にいるのが大好きでした。",
+   "note": "補足：used to＋動詞の原形は過去の習慣・状態。今との違いを示すことが多い。stay in は外出せず家で過ごすこと。be used to＋名詞・動名詞（慣れている）とは別の形。",
+   "source": "data/imports/2026-11-25-01.json",
+   "sourceLabel": "Speak等の画像：過去の習慣・頻度・来客対応（25項目）",
+   "section": "過去の習慣・状態",
+   "date": "",
+   "added_on": "2026-11-25",
+   "tags": "家",
+   "favoriteKey": "n1405",
+   "parts": [
+    {
+     "key": "n1405",
+     "en": "I used to love staying in."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-25-01:1",
+   "kind": "batches",
+   "en": "I used to love going out.",
+   "ja": "昔は外出するのが大好きでした。",
+   "note": "補足：love going out は外出することが大好き。used to love は昔そうだったという意味。",
+   "source": "data/imports/2026-11-25-01.json",
+   "sourceLabel": "Speak等の画像：過去の習慣・頻度・来客対応（25項目）",
+   "section": "過去の習慣・状態",
+   "date": "",
+   "added_on": "2026-11-25",
+   "tags": "趣味",
+   "favoriteKey": "n1406",
+   "parts": [
+    {
+     "key": "n1406",
+     "en": "I used to love going out."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-25-01:2",
+   "kind": "batches",
+   "en": "I used to party all night.",
+   "ja": "昔は一晩中パーティをしていました。",
+   "note": "補足：party はここでは動詞。all night は一晩中。",
+   "source": "data/imports/2026-11-25-01.json",
+   "sourceLabel": "Speak等の画像：過去の習慣・頻度・来客対応（25項目）",
+   "section": "過去の習慣・状態",
+   "date": "",
+   "added_on": "2026-11-25",
+   "tags": "趣味",
+   "favoriteKey": "n1407",
+   "parts": [
+    {
+     "key": "n1407",
+     "en": "I used to party all night."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-25-01:3",
+   "kind": "batches",
+   "en": "I used to go to the gym every day.",
+   "ja": "私は昔は毎日ジムに通っていました。",
+   "note": "補足：used to go は以前よく行っていたという習慣。every day は毎日。",
+   "source": "data/imports/2026-11-25-01.json",
+   "sourceLabel": "Speak等の画像：過去の習慣・頻度・来客対応（25項目）",
+   "section": "過去の習慣・状態",
+   "date": "",
+   "added_on": "2026-11-25",
+   "tags": "健康・体調",
+   "favoriteKey": "n1408",
+   "parts": [
+    {
+     "key": "n1408",
+     "en": "I used to go to the gym every day."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-25-01:4",
+   "kind": "batches",
+   "en": "I used to stay up all night.",
+   "ja": "私は昔はよく徹夜してました。",
+   "note": "補足：stay up は寝ずに起きていること。stay up all night で徹夜する。stay in（家で過ごす）とは意味が異なる。",
+   "source": "data/imports/2026-11-25-01.json",
+   "sourceLabel": "Speak等の画像：過去の習慣・頻度・来客対応（25項目）",
+   "section": "過去の習慣・状態",
+   "date": "",
+   "added_on": "2026-11-25",
+   "tags": "家",
+   "favoriteKey": "n1409",
+   "parts": [
+    {
+     "key": "n1409",
+     "en": "I used to stay up all night."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-25-01:5",
+   "kind": "batches",
+   "en": "But not anymore!",
+   "ja": "でも、今は違います！",
+   "note": "補足：not anymore はもう〜ない。前の文の内容を受け、現在はそうではないことを表す。",
+   "source": "data/imports/2026-11-25-01.json",
+   "sourceLabel": "Speak等の画像：過去の習慣・頻度・来客対応（25項目）",
+   "section": "過去の習慣・状態",
+   "date": "",
+   "added_on": "2026-11-25",
+   "tags": "気持ち",
+   "favoriteKey": "n1410",
+   "parts": [
+    {
+     "key": "n1410",
+     "en": "But not anymore!"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-25-01:6",
+   "kind": "batches",
+   "en": "You used to be strong.",
+   "ja": "あなたは昔は強かったです",
+   "note": "補足：used to be＋形容詞で昔の状態を表す。strong は強い。",
+   "source": "data/imports/2026-11-25-01.json",
+   "sourceLabel": "Speak等の画像：過去の習慣・頻度・来客対応（25項目）",
+   "section": "過去の習慣・状態",
+   "date": "",
+   "added_on": "2026-11-25",
+   "tags": "人間関係",
+   "favoriteKey": "n1411",
+   "parts": [
+    {
+     "key": "n1411",
+     "en": "You used to be strong."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-25-01:7",
+   "kind": "batches",
+   "en": "I used to be young.",
+   "ja": "私は昔は若かったです。",
+   "note": "補足：used to be young は昔は若かったという意味。be の後ろに形容詞 young を置く。",
+   "source": "data/imports/2026-11-25-01.json",
+   "sourceLabel": "Speak等の画像：過去の習慣・頻度・来客対応（25項目）",
+   "section": "過去の習慣・状態",
+   "date": "",
+   "added_on": "2026-11-25",
+   "tags": "人間関係",
+   "favoriteKey": "n1412",
+   "parts": [
+    {
+     "key": "n1412",
+     "en": "I used to be young."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-25-01:8",
+   "kind": "batches",
+   "en": "I miss the good old days.",
+   "ja": "懐かしい昔の日々が恋しいです。",
+   "note": "補足：miss はここでは恋しく思う。the good old days は懐かしい昔のよい日々。",
+   "source": "data/imports/2026-11-25-01.json",
+   "sourceLabel": "Speak等の画像：過去の習慣・頻度・来客対応（25項目）",
+   "section": "懐かしさ・誘い",
+   "date": "",
+   "added_on": "2026-11-25",
+   "tags": "気持ち",
+   "favoriteKey": "n1413",
+   "parts": [
+    {
+     "key": "n1413",
+     "en": "I miss the good old days."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-25-01:9",
+   "kind": "batches",
+   "en": "Okay, how about going to a movie together?",
+   "ja": "じゃあ、一緒に映画を見に行くのはどう？",
+   "note": "補足：How about＋動名詞で提案する。together は一緒に。",
+   "source": "data/imports/2026-11-25-01.json",
+   "sourceLabel": "Speak等の画像：過去の習慣・頻度・来客対応（25項目）",
+   "section": "懐かしさ・誘い",
+   "date": "",
+   "added_on": "2026-11-25",
+   "tags": "趣味",
+   "favoriteKey": "n1414",
+   "parts": [
+    {
+     "key": "n1414",
+     "en": "Okay, how about going to a movie together?"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-25-01:10",
+   "kind": "batches",
+   "en": "How often do you go for a walk?",
+   "ja": "(あなたは) どのくらいの頻度で散歩に行きますか？",
+   "note": "原画像の英文は「___ often do you go for a walk?」。伏せられた How を見出し「頻度をたずねる」・和訳・文型に基づいて補完。補足：How often は頻度をたずねる。go for a walk は散歩に行く。",
+   "source": "data/imports/2026-11-25-01.json",
+   "sourceLabel": "Speak等の画像：過去の習慣・頻度・来客対応（25項目）",
+   "section": "頻度・日常生活",
+   "date": "",
+   "added_on": "2026-11-25",
+   "tags": "趣味",
+   "favoriteKey": "n1415",
+   "parts": [
+    {
+     "key": "n1415",
+     "en": "How often do you go for a walk?"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-25-01:11",
+   "kind": "batches",
+   "en": "The email, which contained important information, got accidentally deleted.",
+   "ja": "重要な情報を含むメールが誤って削除されてしまった。",
+   "note": "出典：画像内の Sakura English「22『英語は語順』中級リスニング」。補足：コンマで挟まれた which 節はメールについて補足する。got deleted は削除されたという受動表現。accidentally は誤って。information は通常数えない名詞。",
+   "source": "data/imports/2026-11-25-01.json",
+   "sourceLabel": "Speak等の画像：過去の習慣・頻度・来客対応（25項目）",
+   "section": "メール・買い物・天気",
+   "date": "",
+   "added_on": "2026-11-25",
+   "tags": "スマホ",
+   "favoriteKey": "n1416",
+   "parts": [
+    {
+     "key": "n1416",
+     "en": "The email, which contained important information, got accidentally deleted."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-25-01:12",
+   "kind": "batches",
+   "en": "The store has five aisles.",
+   "ja": "その店には5つの通路があります。",
+   "note": "補足：aisle は店の棚の間などにある通路。aisle の途中の s は発音しない。複数形 aisles の語尾は /z/ と読む。",
+   "source": "data/imports/2026-11-25-01.json",
+   "sourceLabel": "Speak等の画像：過去の習慣・頻度・来客対応（25項目）",
+   "section": "メール・買い物・天気",
+   "date": "",
+   "added_on": "2026-11-25",
+   "tags": "買い物",
+   "favoriteKey": "n1417",
+   "parts": [
+    {
+     "key": "n1417",
+     "en": "The store has five aisles."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-25-01:13",
+   "kind": "batches",
+   "en": "It's chilly out, so bring a jacket.",
+   "ja": "外は肌寒いから、ジャケットを持ってきて。",
+   "note": "補足：chilly は肌寒い。out はここでは外で。so の後ろは理由を受けた勧め・指示。",
+   "source": "data/imports/2026-11-25-01.json",
+   "sourceLabel": "Speak等の画像：過去の習慣・頻度・来客対応（25項目）",
+   "section": "メール・買い物・天気",
+   "date": "",
+   "added_on": "2026-11-25",
+   "tags": "あいさつ",
+   "favoriteKey": "n1418",
+   "parts": [
+    {
+     "key": "n1418",
+     "en": "It's chilly out, so bring a jacket."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-25-01:14",
+   "kind": "batches",
+   "en": "How often do you spend time outside?",
+   "ja": "(あなたは) どのくらいの頻度で外で過ごしますか？",
+   "note": "補足：How often で頻度をたずねる。spend time outside は外で時間を過ごす。",
+   "source": "data/imports/2026-11-25-01.json",
+   "sourceLabel": "Speak等の画像：過去の習慣・頻度・来客対応（25項目）",
+   "section": "頻度・日常生活",
+   "date": "",
+   "added_on": "2026-11-25",
+   "tags": "趣味",
+   "favoriteKey": "n1419",
+   "parts": [
+    {
+     "key": "n1419",
+     "en": "How often do you spend time outside?"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-25-01:15",
+   "kind": "batches",
+   "en": "spend time outside",
+   "ja": "外で過ごす",
+   "note": "補足：spend time＋場所を表す語で、その場所で時間を過ごすことを表す。outside はここでは副詞。",
+   "source": "data/imports/2026-11-25-01.json",
+   "sourceLabel": "Speak等の画像：過去の習慣・頻度・来客対応（25項目）",
+   "section": "頻度・日常生活",
+   "date": "",
+   "added_on": "2026-11-25",
+   "tags": "趣味",
+   "favoriteKey": "n1420",
+   "parts": [
+    {
+     "key": "n1420",
+     "en": "spend time outside"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-25-01:16",
+   "kind": "batches",
+   "en": "I usually do my chores by seven.",
+   "ja": "私はたいてい7時までに家事をします。",
+   "note": "補足：do my chores は家事・日常の雑用をする。by seven は7時までに（期限）。until seven（7時までずっと）とは異なる。",
+   "source": "data/imports/2026-11-25-01.json",
+   "sourceLabel": "Speak等の画像：過去の習慣・頻度・来客対応（25項目）",
+   "section": "頻度・日常生活",
+   "date": "",
+   "added_on": "2026-11-25",
+   "tags": "家",
+   "favoriteKey": "n1421",
+   "parts": [
+    {
+     "key": "n1421",
+     "en": "I usually do my chores by seven."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-25-01:17",
+   "kind": "batches",
+   "en": "Can I get you some coffee?",
+   "ja": "コーヒーをお持ちしましょうか？",
+   "note": "画像の見出し：オフィス案内と飲み物の提供。補足：Can I get you ...? は相手に飲み物などを用意する申し出。",
+   "source": "data/imports/2026-11-25-01.json",
+   "sourceLabel": "Speak等の画像：過去の習慣・頻度・来客対応（25項目）",
+   "section": "来客対応・旅行",
+   "date": "",
+   "added_on": "2026-11-25",
+   "tags": "仕事",
+   "favoriteKey": "n1422",
+   "parts": [
+    {
+     "key": "n1422",
+     "en": "Can I get you some coffee?"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-25-01:18",
+   "kind": "batches",
+   "en": "How was the flight?",
+   "ja": "フライトはいかがでしたか？",
+   "note": "補足：How was ...? は過去の出来事や体験の感想をたずねる形。",
+   "source": "data/imports/2026-11-25-01.json",
+   "sourceLabel": "Speak等の画像：過去の習慣・頻度・来客対応（25項目）",
+   "section": "来客対応・旅行",
+   "date": "",
+   "added_on": "2026-11-25",
+   "tags": "旅行",
+   "favoriteKey": "n1423",
+   "parts": [
+    {
+     "key": "n1423",
+     "en": "How was the flight?"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-25-01:19",
+   "kind": "batches",
+   "en": "Do you have jetlag?",
+   "ja": "時差ぼけはありますか？",
+   "note": "原画像の表記 jetlag を保持。補足：一般的には jet lag と2語でも書く。受領画像の2組目10枚目と3組目3枚目は同じ教材の重複として1項目に整理。",
+   "source": "data/imports/2026-11-25-01.json",
+   "sourceLabel": "Speak等の画像：過去の習慣・頻度・来客対応（25項目）",
+   "section": "来客対応・旅行",
+   "date": "",
+   "added_on": "2026-11-25",
+   "tags": "旅行",
+   "favoriteKey": "n1424",
+   "parts": [
+    {
+     "key": "n1424",
+     "en": "Do you have jetlag?"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-25-01:20",
+   "kind": "batches",
+   "en": "You made it!",
+   "ja": "無事に到着しましたね！",
+   "note": "補足：make it は到着する・間に合う・成功するなどの意味。ここでは画像の和訳に合わせて無事に到着したことを表す。",
+   "source": "data/imports/2026-11-25-01.json",
+   "sourceLabel": "Speak等の画像：過去の習慣・頻度・来客対応（25項目）",
+   "section": "来客対応・旅行",
+   "date": "",
+   "added_on": "2026-11-25",
+   "tags": "あいさつ",
+   "favoriteKey": "n1425",
+   "parts": [
+    {
+     "key": "n1425",
+     "en": "You made it!"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-25-01:21",
+   "kind": "batches",
+   "en": "We're excited to have you at our head office.",
+   "ja": "私たちは、あなたを私たちの本社にお迎えできて嬉しいです。",
+   "note": "補足：We're は We are の短縮形。be excited to＋動詞で喜びや期待を表す。head office は本社。",
+   "source": "data/imports/2026-11-25-01.json",
+   "sourceLabel": "Speak等の画像：過去の習慣・頻度・来客対応（25項目）",
+   "section": "来客対応・旅行",
+   "date": "",
+   "added_on": "2026-11-25",
+   "tags": "仕事",
+   "favoriteKey": "n1426",
+   "parts": [
+    {
+     "key": "n1426",
+     "en": "We're excited to have you at our head office."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-25-01:22",
+   "kind": "batches",
+   "en": "Welcome to Osaka Branch!",
+   "ja": "大阪支社へようこそ！",
+   "note": "補足：Welcome to＋場所は歓迎の表現。branch は会社などの支社・支店。原画像の大文字表記を保持。",
+   "source": "data/imports/2026-11-25-01.json",
+   "sourceLabel": "Speak等の画像：過去の習慣・頻度・来客対応（25項目）",
+   "section": "来客対応・旅行",
+   "date": "",
+   "added_on": "2026-11-25",
+   "tags": "仕事",
+   "favoriteKey": "n1427",
+   "parts": [
+    {
+     "key": "n1427",
+     "en": "Welcome to Osaka Branch!"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-25-01:23",
+   "kind": "batches",
+   "en": "They are getting their car fixed soon.",
+   "ja": "彼らは近いうちに車を修理してもらう予定です。",
+   "note": "補足：get＋物＋過去分詞は、その物に作業をしてもらう形。ここでは車を修理してもらう予定。現在進行形と soon で近い将来の予定を表す。",
+   "source": "data/imports/2026-11-25-01.json",
+   "sourceLabel": "Speak等の画像：過去の習慣・頻度・来客対応（25項目）",
+   "section": "修理・塗り直しの予定",
+   "date": "",
+   "added_on": "2026-11-25",
+   "tags": "旅行",
+   "favoriteKey": "n1428",
+   "parts": [
+    {
+     "key": "n1428",
+     "en": "They are getting their car fixed soon."
+    }
+   ]
+  },
+  {
+   "id": "2026-11-25-01:24",
+   "kind": "batches",
+   "en": "We are getting our apartment repainted soon.",
+   "ja": "私たちは近いうちにアパートを塗り直してもらいます。",
+   "note": "補足：get＋物＋過去分詞で作業をしてもらう。repaint は塗り直す。自分たちで塗るという意味とは限らない。",
+   "source": "data/imports/2026-11-25-01.json",
+   "sourceLabel": "Speak等の画像：過去の習慣・頻度・来客対応（25項目）",
+   "section": "修理・塗り直しの予定",
+   "date": "",
+   "added_on": "2026-11-25",
+   "tags": "家",
+   "favoriteKey": "n1429",
+   "parts": [
+    {
+     "key": "n1429",
+     "en": "We are getting our apartment repainted soon."
     }
    ]
   },
@@ -69212,6 +70504,24 @@
    "note": "# 教科書画像：前置詞の使い分け（23項目・例40件）\n\n追加日: 2026-11-18 / 教材の日付: 記載なし\n\n出典: 2026-11-18受領の教科書写真2枚。画像1のp.134と、続きの表の画像2。見出し「基礎ができたら、もっとくわしく。」「前置詞の使い分けを知ろう / Using Prepositions」、導入「前置詞（→p.50）の意味と使い分けを確認しておきましょう。」、表「in, on, at の使い分け」「いろいろな前置詞」。23種類の前置詞の説明と例40件を転記。画像1の右端に一部写る次ページの表は画像2で確認し、重複計上しない。live without water の和訳末尾は指に一部隠れているため補完箇所をメモに明記した。その他の英文・和訳は画像から転記。表記の空白・数字・括弧は読みやすく整えた。between / among、by / until などの追加説明は「補足」と区別。学習日は記載されていない。\n\n英文は画像から転記。和訳・説明は画像の内容を基に、未記載部分を補っています。\n\n## 11月18日追加 · in（前置詞）\n\n- **in the box**\n  - 和訳: 箱の中に［で］\n  - メモ: 画像1の例。原資料の説明: in は「（ある空間）の中に［で］」。時間では年・月・季節に使う。 補足: 場所の内部や広がりのある期間を表す。英文が句の場合は、文中の一部分として練習する。\n\n- **in the kitchen**\n  - 和訳: 台所に［で］\n  - メモ: 画像1の例。原資料の説明: in は「（ある空間）の中に［で］」。時間では年・月・季節に使う。 補足: 場所の内部や広がりのある期間を表す。英文が句の場合は、文中の一部分として練習する。\n\n- **in Japan**\n  - 和訳: 日本に［で］\n  - メモ: 画像1の例。原資料の説明: in は「（ある空間）の中に［で］」。時間では年・月・季節に使う。 補足: 場所の内部や広がりのある期間を表す。英文が句の場合は、文中の一部分として練習する。\n\n- **in 2022**\n  - 和訳: 2022年に\n  - メモ: 画像1の例。原資料の説明: in は「（ある空間）の中に［で］」。時間では年・月・季節に使う。 補足: 場所の内部や広がりのある期間を表す。英文が句の場合は、文中の一部分として練習する。\n\n- **in June**\n  - 和訳: 6月に\n  - メモ: 画像1の例。原資料の説明: in は「（ある空間）の中に［で］」。時間では年・月・季節に使う。 補足: 場所の内部や広がりのある期間を表す。英文が句の場合は、文中の一部分として練習する。\n\n- **in winter**\n  - 和訳: 冬に\n  - メモ: 画像1の例。原資料の説明: in は「（ある空間）の中に［で］」。時間では年・月・季節に使う。 補足: 場所の内部や広がりのある期間を表す。英文が句の場合は、文中の一部分として練習する。\n\n## 11月18日追加 · on（前置詞）\n\n- **on the table**\n  - 和訳: テーブルの上に［で］\n  - メモ: 画像1の例。原資料の説明: on は「〜の上に［で］」「〜の表面に接触して」。時間では日付・曜日に使う。 補足: on the wall のように、接する面は水平な面とは限らない。\n\n- **on the wall**\n  - 和訳: 壁に〈くっついて〉\n  - メモ: 画像1の例。原資料の説明: on は「〜の上に［で］」「〜の表面に接触して」。時間では日付・曜日に使う。 補足: on the wall のように、接する面は水平な面とは限らない。\n\n- **on May 5**\n  - 和訳: 5月5日に\n  - メモ: 画像1の例。原資料の説明: on は「〜の上に［で］」「〜の表面に接触して」。時間では日付・曜日に使う。 補足: on the wall のように、接する面は水平な面とは限らない。\n\n- **on Monday**\n  - 和訳: 月曜日に\n  - メモ: 画像1の例。原資料の説明: on は「〜の上に［で］」「〜の表面に接触して」。時間では日付・曜日に使う。 補足: on the wall のように、接する面は水平な面とは限らない。\n\n## 11月18日追加 · at（前置詞）\n\n- **at the door**\n  - 和訳: ドアのところに［で］\n  - メモ: 画像1の例。原資料の説明: at は「〜のところに［で］」。時間では時刻に使う。 補足: 地点や特定の時点を示す。at six / at 10:30 は、この表では時刻の例。\n\n- **at the bus stop**\n  - 和訳: バス停に［で］\n  - メモ: 画像1の例。原資料の説明: at は「〜のところに［で］」。時間では時刻に使う。 補足: 地点や特定の時点を示す。at six / at 10:30 は、この表では時刻の例。\n\n- **at six**\n  - 和訳: 6時に\n  - メモ: 画像1の例。原資料の説明: at は「〜のところに［で］」。時間では時刻に使う。 補足: 地点や特定の時点を示す。at six / at 10:30 は、この表では時刻の例。\n\n- **at 10:30**\n  - 和訳: 10時30分に\n  - メモ: 画像1の例。原資料の説明: at は「〜のところに［で］」。時間では時刻に使う。 補足: 地点や特定の時点を示す。at six / at 10:30 は、この表では時刻の例。\n\n## 11月18日追加 · before（前置詞）\n\n- **before dinner**\n  - 和訳: 夕食前に\n  - メモ: 画像1の例。原資料の説明: before は「〜の前に」。 補足: この例は時間の前後関係。場所の「〜の前に」は、この表の in front of と比較する。\n\n## 11月18日追加 · after（前置詞）\n\n- **after school**\n  - 和訳: 放課後に\n  - メモ: 画像1の例。原資料の説明: after は「〜のあとに」。\n\n## 11月18日追加 · from（前置詞）\n\n- **a letter from him**\n  - 和訳: 彼からの手紙\n  - メモ: 画像1の例。原資料の説明: from は「〜から」。\n\n## 11月18日追加 · to（前置詞）\n\n- **go to school**\n  - 和訳: 学校へ行く\n  - メモ: 画像1の例。原資料の説明: to は「〜へ」。\n\n## 11月18日追加 · with（前置詞）\n\n- **go with him**\n  - 和訳: 彼といっしょに行く\n  - メモ: 画像1の例。原資料の説明: with は「〜といっしょに」。\n\n## 11月18日追加 · without（前置詞）\n\n- **live without water**\n  - 和訳: 水なしで生きる\n  - メモ: 画像1の例。原資料の説明: without は「〜なしで」。 補足: 英文は全文判読できる。和訳の末尾は指に一部隠れているため、見える「水なしで生き…」をもとに「生きる」と補完した。\n\n## 11月18日追加 · for（前置詞）\n\n- **buy a present for him**\n  - 和訳: 彼のためにプレゼントを買う\n  - メモ: 画像2の例。原資料の説明: for は「〜のために」「〜にとって」。時間の長さについて「（〜分）間」「（〜日）間」。 補足: for ten minutes / for two weeks の for は継続する期間を表す。\n\n- **walk for ten minutes**\n  - 和訳: 10分間歩く\n  - メモ: 画像2の例。原資料の説明: for は「〜のために」「〜にとって」。時間の長さについて「（〜分）間」「（〜日）間」。 補足: for ten minutes / for two weeks の for は継続する期間を表す。\n\n- **stay there for two weeks**\n  - 和訳: そこに2週間滞在する\n  - メモ: 画像2の例。原資料の説明: for は「〜のために」「〜にとって」。時間の長さについて「（〜分）間」「（〜日）間」。 補足: for ten minutes / for two weeks の for は継続する期間を表す。\n\n## 11月18日追加 · of（前置詞）\n\n- **the name of this song**\n  - 和訳: この歌の名前\n  - メモ: 画像2の例。原資料の説明: of は「〜の」。\n\n## 11月18日追加 · as（前置詞）\n\n- **work as a volunteer**\n  - 和訳: ボランティアとして働く\n  - メモ: 画像2の例。原資料の説明: as は「〜として」。 補足: as は役割・立場、like は似ていることを表す。\n\n## 11月18日追加 · like（前置詞）\n\n- **fly like a bird**\n  - 和訳: 鳥のように飛ぶ\n  - メモ: 画像2の例。原資料の説明: like は「〜のように［な］」。 補足: ここでの like は「好き」という動詞ではなく、類似を表す前置詞。look like は「〜のように見える」。\n\n- **That cloud looks like a fish.**\n  - 和訳: あの雲は魚のように見えます。\n  - メモ: 画像2の例。原資料の説明: like は「〜のように［な］」。 補足: ここでの like は「好き」という動詞ではなく、類似を表す前置詞。look like は「〜のように見える」。\n\n## 11月18日追加 · over（前置詞）\n\n- **fly over the house**\n  - 和訳: 家の上を飛ぶ\n  - メモ: 画像2の例。原資料の説明: over は接触せずに「〜の上に」、または「〜をこえて」。 補足: この表は代表的な意味の整理。over は覆うなど別の用法もある。over $100 は100ドルより多く、ちょうど100ドルを含まない。\n\n- **over $100**\n  - 和訳: 100ドルをこえて\n  - メモ: 画像2の例。原資料の説明: over は接触せずに「〜の上に」、または「〜をこえて」。 補足: この表は代表的な意味の整理。over は覆うなど別の用法もある。over $100 は100ドルより多く、ちょうど100ドルを含まない。\n\n## 11月18日追加 · under（前置詞）\n\n- **under the table**\n  - 和訳: テーブルの下に\n  - メモ: 画像2の例。原資料の説明: under は接触せずに「〜の下に」、または「〜より低い」。 補足: この表は代表的な意味の整理。under が常に非接触を意味するわけではない。under 20 は20を含まない。\n\n- **under 20 years old**\n  - 和訳: 20歳未満\n  - メモ: 画像2の例。原資料の説明: under は接触せずに「〜の下に」、または「〜より低い」。 補足: この表は代表的な意味の整理。under が常に非接触を意味するわけではない。under 20 は20を含まない。\n\n## 11月18日追加 · about（前置詞）\n\n- **talk about it**\n  - 和訳: それについて話す\n  - メモ: 画像2の例。原資料の説明: about は「〜について」。\n\n## 11月18日追加 · around（前置詞）\n\n- **walk around the house**\n  - 和訳: 家のまわりを歩く\n  - メモ: 画像2の例。原資料の説明: around は「〜のまわりに［を］」。\n\n## 11月18日追加 · near（前置詞）\n\n- **near my house**\n  - 和訳: 私の家の近くに\n  - メモ: 画像2の例。原資料の説明: near は「〜の近くに」。\n\n## 11月18日追加 · by（前置詞）\n\n- **by bus**\n  - 和訳: バスで\n  - メモ: 画像2の例。原資料の説明: by は「〜で」「〜によって」。期限を表して「〜までに」。 補足: by bus は交通手段。by ten は10時を期限とし、それまでのどこかで戻る。until ten（10時までずっと）と区別する。\n\n- **come back by ten**\n  - 和訳: 10時までに戻ってくる\n  - メモ: 画像2の例。原資料の説明: by は「〜で」「〜によって」。期限を表して「〜までに」。 補足: by bus は交通手段。by ten は10時を期限とし、それまでのどこかで戻る。until ten（10時までずっと）と区別する。\n\n## 11月18日追加 · until（前置詞）\n\n- **wait until ten**\n  - 和訳: 10時まで待つ\n  - メモ: 画像2の例。原資料の説明: until は「〜までずっと」。 補足: 待つ状態が10時まで続くことを表す。by ten は完了の期限、until ten は継続の終点。\n\n## 11月18日追加 · between（前置詞）\n\n- **between A and B**\n  - 和訳: AとBの間に\n  - メモ: 画像2の例。原資料の説明: between は「（2つ）の間に」。 補足: 原資料は基本形を「2つ」と整理している。ただし、個々を区別した関係では3つ以上に between を使う場合もあり、数だけで決まるわけではない。\n\n## 11月18日追加 · among（前置詞）\n\n- **popular among young people**\n  - 和訳: 若い人たちの間で人気がある\n  - メモ: 画像2の例。原資料の説明: among は「（3つ以上）の間に」。 補足: 原資料は「3つ以上」と整理している。among は集団の中・一員としての関係を表す。between との区別は数だけでなく、個々の関係か集団かにもよる。\n\n## 11月18日追加 · in front of（前置詞）\n\n- **stand in front of the door**\n  - 和訳: ドアの前に立つ\n  - メモ: 画像2の例。原資料の説明: in front of は場所について「〜の前に」。 補足: in front of は場所の前方。before dinner の before は時間の前後を表す。\n",
    "source": "docs/lesson-notes/2026-11-18-01.md",
    "sourceLabel": "教科書画像：前置詞の使い分け（23項目・例40件）"
+  },
+  {
+   "id": "doc:2026-11-25-01",
+   "kind": "documents",
+   "en": "",
+   "ja": "",
+   "note": "# Speak等の画像：過去の習慣・頻度・来客対応（25項目）\n\n追加日: 2026-11-25 / 教材の日付: 記載なし\n\n出典: 2026-11-25受領の画像26枚。重複する Do you have jetlag? を1件に整理。英文と和訳を転記し、説明は補足と明記。伏せられた How は該当メモに補完を明記。画面端の不完全な別カードは取り込まない。教材自体の日付は記載なし。環境起動待ちのため未反映だった分を2026-11-27に処理。\n\n英文は画像から転記。和訳・説明は画像の内容を基に、未記載部分を補っています。\n\n## 過去の習慣・状態\n\n- **I used to love staying in.**\n  - 和訳: 昔は家にいるのが大好きでした。\n  - メモ: 補足：used to＋動詞の原形は過去の習慣・状態。今との違いを示すことが多い。stay in は外出せず家で過ごすこと。be used to＋名詞・動名詞（慣れている）とは別の形。\n\n- **I used to love going out.**\n  - 和訳: 昔は外出するのが大好きでした。\n  - メモ: 補足：love going out は外出することが大好き。used to love は昔そうだったという意味。\n\n- **I used to party all night.**\n  - 和訳: 昔は一晩中パーティをしていました。\n  - メモ: 補足：party はここでは動詞。all night は一晩中。\n\n- **I used to go to the gym every day.**\n  - 和訳: 私は昔は毎日ジムに通っていました。\n  - メモ: 補足：used to go は以前よく行っていたという習慣。every day は毎日。\n\n- **I used to stay up all night.**\n  - 和訳: 私は昔はよく徹夜してました。\n  - メモ: 補足：stay up は寝ずに起きていること。stay up all night で徹夜する。stay in（家で過ごす）とは意味が異なる。\n\n- **But not anymore!**\n  - 和訳: でも、今は違います！\n  - メモ: 補足：not anymore はもう〜ない。前の文の内容を受け、現在はそうではないことを表す。\n\n- **You used to be strong.**\n  - 和訳: あなたは昔は強かったです\n  - メモ: 補足：used to be＋形容詞で昔の状態を表す。strong は強い。\n\n- **I used to be young.**\n  - 和訳: 私は昔は若かったです。\n  - メモ: 補足：used to be young は昔は若かったという意味。be の後ろに形容詞 young を置く。\n\n## 懐かしさ・誘い\n\n- **I miss the good old days.**\n  - 和訳: 懐かしい昔の日々が恋しいです。\n  - メモ: 補足：miss はここでは恋しく思う。the good old days は懐かしい昔のよい日々。\n\n- **Okay, how about going to a movie together?**\n  - 和訳: じゃあ、一緒に映画を見に行くのはどう？\n  - メモ: 補足：How about＋動名詞で提案する。together は一緒に。\n\n## 頻度・日常生活\n\n- **How often do you go for a walk?**\n  - 和訳: (あなたは) どのくらいの頻度で散歩に行きますか？\n  - メモ: 原画像の英文は「___ often do you go for a walk?」。伏せられた How を見出し「頻度をたずねる」・和訳・文型に基づいて補完。補足：How often は頻度をたずねる。go for a walk は散歩に行く。\n\n## メール・買い物・天気\n\n- **The email, which contained important information, got accidentally deleted.**\n  - 和訳: 重要な情報を含むメールが誤って削除されてしまった。\n  - メモ: 出典：画像内の Sakura English「22『英語は語順』中級リスニング」。補足：コンマで挟まれた which 節はメールについて補足する。got deleted は削除されたという受動表現。accidentally は誤って。information は通常数えない名詞。\n\n- **The store has five aisles.**\n  - 和訳: その店には5つの通路があります。\n  - メモ: 補足：aisle は店の棚の間などにある通路。aisle の途中の s は発音しない。複数形 aisles の語尾は /z/ と読む。\n\n- **It's chilly out, so bring a jacket.**\n  - 和訳: 外は肌寒いから、ジャケットを持ってきて。\n  - メモ: 補足：chilly は肌寒い。out はここでは外で。so の後ろは理由を受けた勧め・指示。\n\n## 頻度・日常生活\n\n- **How often do you spend time outside?**\n  - 和訳: (あなたは) どのくらいの頻度で外で過ごしますか？\n  - メモ: 補足：How often で頻度をたずねる。spend time outside は外で時間を過ごす。\n\n- **spend time outside**\n  - 和訳: 外で過ごす\n  - メモ: 補足：spend time＋場所を表す語で、その場所で時間を過ごすことを表す。outside はここでは副詞。\n\n- **I usually do my chores by seven.**\n  - 和訳: 私はたいてい7時までに家事をします。\n  - メモ: 補足：do my chores は家事・日常の雑用をする。by seven は7時までに（期限）。until seven（7時までずっと）とは異なる。\n\n## 来客対応・旅行\n\n- **Can I get you some coffee?**\n  - 和訳: コーヒーをお持ちしましょうか？\n  - メモ: 画像の見出し：オフィス案内と飲み物の提供。補足：Can I get you ...? は相手に飲み物などを用意する申し出。\n\n- **How was the flight?**\n  - 和訳: フライトはいかがでしたか？\n  - メモ: 補足：How was ...? は過去の出来事や体験の感想をたずねる形。\n\n- **Do you have jetlag?**\n  - 和訳: 時差ぼけはありますか？\n  - メモ: 原画像の表記 jetlag を保持。補足：一般的には jet lag と2語でも書く。受領画像の2組目10枚目と3組目3枚目は同じ教材の重複として1項目に整理。\n\n- **You made it!**\n  - 和訳: 無事に到着しましたね！\n  - メモ: 補足：make it は到着する・間に合う・成功するなどの意味。ここでは画像の和訳に合わせて無事に到着したことを表す。\n\n- **We're excited to have you at our head office.**\n  - 和訳: 私たちは、あなたを私たちの本社にお迎えできて嬉しいです。\n  - メモ: 補足：We're は We are の短縮形。be excited to＋動詞で喜びや期待を表す。head office は本社。\n\n- **Welcome to Osaka Branch!**\n  - 和訳: 大阪支社へようこそ！\n  - メモ: 補足：Welcome to＋場所は歓迎の表現。branch は会社などの支社・支店。原画像の大文字表記を保持。\n\n## 修理・塗り直しの予定\n\n- **They are getting their car fixed soon.**\n  - 和訳: 彼らは近いうちに車を修理してもらう予定です。\n  - メモ: 補足：get＋物＋過去分詞は、その物に作業をしてもらう形。ここでは車を修理してもらう予定。現在進行形と soon で近い将来の予定を表す。\n\n- **We are getting our apartment repainted soon.**\n  - 和訳: 私たちは近いうちにアパートを塗り直してもらいます。\n  - メモ: 補足：get＋物＋過去分詞で作業をしてもらう。repaint は塗り直す。自分たちで塗るという意味とは限らない。\n",
+   "source": "docs/lesson-notes/2026-11-25-01.md",
+   "sourceLabel": "Speak等の画像：過去の習慣・頻度・来客対応（25項目）"
+  },
+  {
+   "id": "doc:2026-11-27-01",
+   "kind": "documents",
+   "en": "",
+   "ja": "",
+   "note": "# Speak画像：服装・嫌いなこと・実感・人柄（9項目）\n\n追加日: 2026-11-27 / 教材の日付: 記載なし\n\n出典: 2026-11-27受領の画像10枚。9枚目と10枚目は同じ和訳のインターンの教材で、10枚目の英文は伏せられているため重複として1件に整理。英文・和訳を転記し、文法説明は補足。画面端の不完全な別カードは取り込まない。教材自体の日付は記載なし。\n\n英文は画像から転記。和訳・説明は画像の内容を基に、未記載部分を補っています。\n\n## お金・服装\n\n- **I won't lend him money ever again.**\n  - 和訳: 私はもう二度と彼にお金を貸しません。\n  - メモ: 補足：won't は will not。not ... ever again は二度と〜しないという強い否定。lend 人 money は人にお金を貸す。\n\n- **How's this T-shirt with these jeans?**\n  - 和訳: このＴシャツ、これらのジーンズと合わせてどう？\n  - メモ: 補足：How's は How is。with these jeans はこのジーンズと組み合わせて、という意味。服装の組み合わせについて意見を求める。\n\n- **How's this winter coat for Chicago?**\n  - 和訳: シカゴ用にこの冬用コートはどう？\n  - メモ: 補足：How's は How is。for Chicago はシカゴで使う目的・用途を示す。\n\n## 嫌いなこと・実感\n\n- **She hates loud chewing.**\n  - 和訳: 彼女は大きな音を立てて食べるのが嫌いです。\n  - メモ: 補足：chewing は噛むこと。loud chewing は大きな音を立てて噛むことを指す。主語が she なので hate に s が付く。\n\n- **We hate getting stuck in traffic.**\n  - 和訳: 私たちは渋滞に巻き込まれるのが嫌いです。\n  - メモ: 補足：hate＋動名詞で〜するのが嫌い。get stuck in traffic は渋滞で動けなくなること。\n\n- **We saw the results, and we felt it.**\n  - 和訳: 私たちは結果を見て、それを実感しました。\n  - メモ: 補足：saw は see、felt は feel の過去形。it が具体的に何を指すかは前後の文脈によるため、感情などを推測して補っていない。\n\n- **She heard the news, and she felt it.**\n  - 和訳: 彼女はその知らせを聞き、そしてそれを実感した。\n  - メモ: 補足：heard は hear、felt は feel の過去形。it の内容はこの画像だけでは特定できないので原文・和訳を保持。\n\n## 人柄・職場\n\n- **Our neighbor's really generous.**\n  - 和訳: うちの隣人は本当に気前がいい。\n  - メモ: 補足：neighbor's はここでは neighbor is の短縮形で、所有を表す形ではない。generous は気前がよい。\n\n- **That new intern's really organized.**\n  - 和訳: あの新しいインターン、本当に整理整頓ができてるね。\n  - メモ: 補足：intern's はここでは intern is の短縮形。organized は整理整頓ができる・段取りがよい。9枚目に英文があり、10枚目は同じ和訳で英文が伏せられた表示のため同じ教材として整理。\n",
+   "source": "docs/lesson-notes/2026-11-27-01.md",
+   "sourceLabel": "Speak画像：服装・嫌いなこと・実感・人柄（9項目）"
   }
  ]
 }

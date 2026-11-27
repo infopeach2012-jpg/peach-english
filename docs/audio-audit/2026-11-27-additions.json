@@ -1,0 +1,59 @@
+{
+  "checked_on": "2026-11-27",
+  "batches": [
+    {
+      "id": "2026-11-25-01",
+      "added": 25,
+      "reused": 0,
+      "total_notes": 1429
+    },
+    {
+      "id": "2026-11-27-01",
+      "added": 9,
+      "reused": 0,
+      "total_notes": 1438
+    }
+  ],
+  "english_engine": "Kokoro v1.0 / af_sarah",
+  "new_english_files": 170,
+  "new_japanese_files": 34,
+  "english": {
+    "source_text_count": 3349,
+    "index_count": 16745,
+    "file_count": 16745,
+    "decoded_files": 16745,
+    "groups": {
+      "p": 1686,
+      "n": 1438,
+      "d": 86,
+      "r": 69,
+      "s": 24,
+      "patterns": 40,
+      "freetalk": 6
+    },
+    "problems": [],
+    "duration_warnings": [],
+    "edge_warnings": [],
+    "sample_rates": [
+      24000
+    ],
+    "peak_dbfs_max": -3.26557905897491
+  },
+  "japanese": {
+    "engine": "Open JTalk (pyopenjtalk 0.4.1)",
+    "voice": "MMDAgent Mei normal",
+    "source_translations": 3323,
+    "index_count": 3323,
+    "file_count": 3323,
+    "decoded_files": 3323,
+    "problems": [],
+    "duration_seconds": 11617.66,
+    "peak_dbfs_max": -3.966060072094264,
+    "sample_rates": [
+      24000
+    ],
+    "initial_generation_on": "2026-11-08",
+    "new_audio_generated_on": "2026-11-27"
+  },
+  "scope": "音声の全件機械検査。全件を人が試聴したという意味ではありません。既存音声・教材ID・提出履歴を保持。"
+}

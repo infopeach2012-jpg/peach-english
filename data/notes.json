@@ -10106,5 +10106,277 @@
   "ja": "ドアの前に立つ",
   "note": "画像2の例。原資料の説明: in front of は場所について「〜の前に」。 補足: in front of は場所の前方。before dinner の before は時間の前後を表す。",
   "source_batch": "2026-11-18-01"
+ },
+ {
+  "id": 1405,
+  "date": "2026/11/25",
+  "en": "I used to love staying in.",
+  "ja": "昔は家にいるのが大好きでした。",
+  "note": "補足：used to＋動詞の原形は過去の習慣・状態。今との違いを示すことが多い。stay in は外出せず家で過ごすこと。be used to＋名詞・動名詞（慣れている）とは別の形。",
+  "source_batch": "2026-11-25-01"
+ },
+ {
+  "id": 1406,
+  "date": "2026/11/25",
+  "en": "I used to love going out.",
+  "ja": "昔は外出するのが大好きでした。",
+  "note": "補足：love going out は外出することが大好き。used to love は昔そうだったという意味。",
+  "source_batch": "2026-11-25-01"
+ },
+ {
+  "id": 1407,
+  "date": "2026/11/25",
+  "en": "I used to party all night.",
+  "ja": "昔は一晩中パーティをしていました。",
+  "note": "補足：party はここでは動詞。all night は一晩中。",
+  "source_batch": "2026-11-25-01"
+ },
+ {
+  "id": 1408,
+  "date": "2026/11/25",
+  "en": "I used to go to the gym every day.",
+  "ja": "私は昔は毎日ジムに通っていました。",
+  "note": "補足：used to go は以前よく行っていたという習慣。every day は毎日。",
+  "source_batch": "2026-11-25-01"
+ },
+ {
+  "id": 1409,
+  "date": "2026/11/25",
+  "en": "I used to stay up all night.",
+  "ja": "私は昔はよく徹夜してました。",
+  "note": "補足：stay up は寝ずに起きていること。stay up all night で徹夜する。stay in（家で過ごす）とは意味が異なる。",
+  "source_batch": "2026-11-25-01"
+ },
+ {
+  "id": 1410,
+  "date": "2026/11/25",
+  "en": "But not anymore!",
+  "ja": "でも、今は違います！",
+  "note": "補足：not anymore はもう〜ない。前の文の内容を受け、現在はそうではないことを表す。",
+  "source_batch": "2026-11-25-01"
+ },
+ {
+  "id": 1411,
+  "date": "2026/11/25",
+  "en": "You used to be strong.",
+  "ja": "あなたは昔は強かったです",
+  "note": "補足：used to be＋形容詞で昔の状態を表す。strong は強い。",
+  "source_batch": "2026-11-25-01"
+ },
+ {
+  "id": 1412,
+  "date": "2026/11/25",
+  "en": "I used to be young.",
+  "ja": "私は昔は若かったです。",
+  "note": "補足：used to be young は昔は若かったという意味。be の後ろに形容詞 young を置く。",
+  "source_batch": "2026-11-25-01"
+ },
+ {
+  "id": 1413,
+  "date": "2026/11/25",
+  "en": "I miss the good old days.",
+  "ja": "懐かしい昔の日々が恋しいです。",
+  "note": "補足：miss はここでは恋しく思う。the good old days は懐かしい昔のよい日々。",
+  "source_batch": "2026-11-25-01"
+ },
+ {
+  "id": 1414,
+  "date": "2026/11/25",
+  "en": "Okay, how about going to a movie together?",
+  "ja": "じゃあ、一緒に映画を見に行くのはどう？",
+  "note": "補足：How about＋動名詞で提案する。together は一緒に。",
+  "source_batch": "2026-11-25-01"
+ },
+ {
+  "id": 1415,
+  "date": "2026/11/25",
+  "en": "How often do you go for a walk?",
+  "ja": "(あなたは) どのくらいの頻度で散歩に行きますか？",
+  "note": "原画像の英文は「___ often do you go for a walk?」。伏せられた How を見出し「頻度をたずねる」・和訳・文型に基づいて補完。補足：How often は頻度をたずねる。go for a walk は散歩に行く。",
+  "source_batch": "2026-11-25-01"
+ },
+ {
+  "id": 1416,
+  "date": "2026/11/25",
+  "en": "The email, which contained important information, got accidentally deleted.",
+  "ja": "重要な情報を含むメールが誤って削除されてしまった。",
+  "note": "出典：画像内の Sakura English「22『英語は語順』中級リスニング」。補足：コンマで挟まれた which 節はメールについて補足する。got deleted は削除されたという受動表現。accidentally は誤って。information は通常数えない名詞。",
+  "source_batch": "2026-11-25-01"
+ },
+ {
+  "id": 1417,
+  "date": "2026/11/25",
+  "en": "The store has five aisles.",
+  "ja": "その店には5つの通路があります。",
+  "note": "補足：aisle は店の棚の間などにある通路。aisle の途中の s は発音しない。複数形 aisles の語尾は /z/ と読む。",
+  "source_batch": "2026-11-25-01"
+ },
+ {
+  "id": 1418,
+  "date": "2026/11/25",
+  "en": "It's chilly out, so bring a jacket.",
+  "ja": "外は肌寒いから、ジャケットを持ってきて。",
+  "note": "補足：chilly は肌寒い。out はここでは外で。so の後ろは理由を受けた勧め・指示。",
+  "source_batch": "2026-11-25-01"
+ },
+ {
+  "id": 1419,
+  "date": "2026/11/25",
+  "en": "How often do you spend time outside?",
+  "ja": "(あなたは) どのくらいの頻度で外で過ごしますか？",
+  "note": "補足：How often で頻度をたずねる。spend time outside は外で時間を過ごす。",
+  "source_batch": "2026-11-25-01"
+ },
+ {
+  "id": 1420,
+  "date": "2026/11/25",
+  "en": "spend time outside",
+  "ja": "外で過ごす",
+  "note": "補足：spend time＋場所を表す語で、その場所で時間を過ごすことを表す。outside はここでは副詞。",
+  "source_batch": "2026-11-25-01"
+ },
+ {
+  "id": 1421,
+  "date": "2026/11/25",
+  "en": "I usually do my chores by seven.",
+  "ja": "私はたいてい7時までに家事をします。",
+  "note": "補足：do my chores は家事・日常の雑用をする。by seven は7時までに（期限）。until seven（7時までずっと）とは異なる。",
+  "source_batch": "2026-11-25-01"
+ },
+ {
+  "id": 1422,
+  "date": "2026/11/25",
+  "en": "Can I get you some coffee?",
+  "ja": "コーヒーをお持ちしましょうか？",
+  "note": "画像の見出し：オフィス案内と飲み物の提供。補足：Can I get you ...? は相手に飲み物などを用意する申し出。",
+  "source_batch": "2026-11-25-01"
+ },
+ {
+  "id": 1423,
+  "date": "2026/11/25",
+  "en": "How was the flight?",
+  "ja": "フライトはいかがでしたか？",
+  "note": "補足：How was ...? は過去の出来事や体験の感想をたずねる形。",
+  "source_batch": "2026-11-25-01"
+ },
+ {
+  "id": 1424,
+  "date": "2026/11/25",
+  "en": "Do you have jetlag?",
+  "ja": "時差ぼけはありますか？",
+  "note": "原画像の表記 jetlag を保持。補足：一般的には jet lag と2語でも書く。受領画像の2組目10枚目と3組目3枚目は同じ教材の重複として1項目に整理。",
+  "source_batch": "2026-11-25-01"
+ },
+ {
+  "id": 1425,
+  "date": "2026/11/25",
+  "en": "You made it!",
+  "ja": "無事に到着しましたね！",
+  "note": "補足：make it は到着する・間に合う・成功するなどの意味。ここでは画像の和訳に合わせて無事に到着したことを表す。",
+  "source_batch": "2026-11-25-01"
+ },
+ {
+  "id": 1426,
+  "date": "2026/11/25",
+  "en": "We're excited to have you at our head office.",
+  "ja": "私たちは、あなたを私たちの本社にお迎えできて嬉しいです。",
+  "note": "補足：We're は We are の短縮形。be excited to＋動詞で喜びや期待を表す。head office は本社。",
+  "source_batch": "2026-11-25-01"
+ },
+ {
+  "id": 1427,
+  "date": "2026/11/25",
+  "en": "Welcome to Osaka Branch!",
+  "ja": "大阪支社へようこそ！",
+  "note": "補足：Welcome to＋場所は歓迎の表現。branch は会社などの支社・支店。原画像の大文字表記を保持。",
+  "source_batch": "2026-11-25-01"
+ },
+ {
+  "id": 1428,
+  "date": "2026/11/25",
+  "en": "They are getting their car fixed soon.",
+  "ja": "彼らは近いうちに車を修理してもらう予定です。",
+  "note": "補足：get＋物＋過去分詞は、その物に作業をしてもらう形。ここでは車を修理してもらう予定。現在進行形と soon で近い将来の予定を表す。",
+  "source_batch": "2026-11-25-01"
+ },
+ {
+  "id": 1429,
+  "date": "2026/11/25",
+  "en": "We are getting our apartment repainted soon.",
+  "ja": "私たちは近いうちにアパートを塗り直してもらいます。",
+  "note": "補足：get＋物＋過去分詞で作業をしてもらう。repaint は塗り直す。自分たちで塗るという意味とは限らない。",
+  "source_batch": "2026-11-25-01"
+ },
+ {
+  "id": 1430,
+  "date": "2026/11/27",
+  "en": "I won't lend him money ever again.",
+  "ja": "私はもう二度と彼にお金を貸しません。",
+  "note": "補足：won't は will not。not ... ever again は二度と〜しないという強い否定。lend 人 money は人にお金を貸す。",
+  "source_batch": "2026-11-27-01"
+ },
+ {
+  "id": 1431,
+  "date": "2026/11/27",
+  "en": "How's this T-shirt with these jeans?",
+  "ja": "このＴシャツ、これらのジーンズと合わせてどう？",
+  "note": "補足：How's は How is。with these jeans はこのジーンズと組み合わせて、という意味。服装の組み合わせについて意見を求める。",
+  "source_batch": "2026-11-27-01"
+ },
+ {
+  "id": 1432,
+  "date": "2026/11/27",
+  "en": "How's this winter coat for Chicago?",
+  "ja": "シカゴ用にこの冬用コートはどう？",
+  "note": "補足：How's は How is。for Chicago はシカゴで使う目的・用途を示す。",
+  "source_batch": "2026-11-27-01"
+ },
+ {
+  "id": 1433,
+  "date": "2026/11/27",
+  "en": "She hates loud chewing.",
+  "ja": "彼女は大きな音を立てて食べるのが嫌いです。",
+  "note": "補足：chewing は噛むこと。loud chewing は大きな音を立てて噛むことを指す。主語が she なので hate に s が付く。",
+  "source_batch": "2026-11-27-01"
+ },
+ {
+  "id": 1434,
+  "date": "2026/11/27",
+  "en": "We hate getting stuck in traffic.",
+  "ja": "私たちは渋滞に巻き込まれるのが嫌いです。",
+  "note": "補足：hate＋動名詞で〜するのが嫌い。get stuck in traffic は渋滞で動けなくなること。",
+  "source_batch": "2026-11-27-01"
+ },
+ {
+  "id": 1435,
+  "date": "2026/11/27",
+  "en": "We saw the results, and we felt it.",
+  "ja": "私たちは結果を見て、それを実感しました。",
+  "note": "補足：saw は see、felt は feel の過去形。it が具体的に何を指すかは前後の文脈によるため、感情などを推測して補っていない。",
+  "source_batch": "2026-11-27-01"
+ },
+ {
+  "id": 1436,
+  "date": "2026/11/27",
+  "en": "She heard the news, and she felt it.",
+  "ja": "彼女はその知らせを聞き、そしてそれを実感した。",
+  "note": "補足：heard は hear、felt は feel の過去形。it の内容はこの画像だけでは特定できないので原文・和訳を保持。",
+  "source_batch": "2026-11-27-01"
+ },
+ {
+  "id": 1437,
+  "date": "2026/11/27",
+  "en": "Our neighbor's really generous.",
+  "ja": "うちの隣人は本当に気前がいい。",
+  "note": "補足：neighbor's はここでは neighbor is の短縮形で、所有を表す形ではない。generous は気前がよい。",
+  "source_batch": "2026-11-27-01"
+ },
+ {
+  "id": 1438,
+  "date": "2026/11/27",
+  "en": "That new intern's really organized.",
+  "ja": "あの新しいインターン、本当に整理整頓ができてるね。",
+  "note": "補足：intern's はここでは intern is の短縮形。organized は整理整頓ができる・段取りがよい。9枚目に英文があり、10枚目は同じ和訳で英文が伏せられた表示のため同じ教材として整理。",
+  "source_batch": "2026-11-27-01"
  }
 ]

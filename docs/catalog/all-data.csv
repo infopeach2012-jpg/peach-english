@@ -3089,6 +3089,40 @@ n1401,ノート,wait until ten,10時まで待つ,画像2の例。原資料の説
 n1402,ノート,between A and B,AとBの間に,画像2の例。原資料の説明: between は「（2つ）の間に」。 補足: 原資料は基本形を「2つ」と整理している。ただし、個々を区別した関係では3つ以上に between を使う場合もあり、数だけで決まるわけではない。,,,data/notes.json
 n1403,ノート,popular among young people,若い人たちの間で人気がある,画像2の例。原資料の説明: among は「（3つ以上）の間に」。 補足: 原資料は「3つ以上」と整理している。among は集団の中・一員としての関係を表す。between との区別は数だけでなく、個々の関係か集団かにもよる。,,,data/notes.json
 n1404,ノート,stand in front of the door,ドアの前に立つ,画像2の例。原資料の説明: in front of は場所について「〜の前に」。 補足: in front of は場所の前方。before dinner の before は時間の前後を表す。,,,data/notes.json
+n1405,ノート,I used to love staying in.,昔は家にいるのが大好きでした。,補足：used to＋動詞の原形は過去の習慣・状態。今との違いを示すことが多い。stay in は外出せず家で過ごすこと。be used to＋名詞・動名詞（慣れている）とは別の形。,,,data/notes.json
+n1406,ノート,I used to love going out.,昔は外出するのが大好きでした。,補足：love going out は外出することが大好き。used to love は昔そうだったという意味。,,,data/notes.json
+n1407,ノート,I used to party all night.,昔は一晩中パーティをしていました。,補足：party はここでは動詞。all night は一晩中。,,,data/notes.json
+n1408,ノート,I used to go to the gym every day.,私は昔は毎日ジムに通っていました。,補足：used to go は以前よく行っていたという習慣。every day は毎日。,,,data/notes.json
+n1409,ノート,I used to stay up all night.,私は昔はよく徹夜してました。,補足：stay up は寝ずに起きていること。stay up all night で徹夜する。stay in（家で過ごす）とは意味が異なる。,,,data/notes.json
+n1410,ノート,But not anymore!,でも、今は違います！,補足：not anymore はもう〜ない。前の文の内容を受け、現在はそうではないことを表す。,,,data/notes.json
+n1411,ノート,You used to be strong.,あなたは昔は強かったです,補足：used to be＋形容詞で昔の状態を表す。strong は強い。,,,data/notes.json
+n1412,ノート,I used to be young.,私は昔は若かったです。,補足：used to be young は昔は若かったという意味。be の後ろに形容詞 young を置く。,,,data/notes.json
+n1413,ノート,I miss the good old days.,懐かしい昔の日々が恋しいです。,補足：miss はここでは恋しく思う。the good old days は懐かしい昔のよい日々。,,,data/notes.json
+n1414,ノート,"Okay, how about going to a movie together?",じゃあ、一緒に映画を見に行くのはどう？,補足：How about＋動名詞で提案する。together は一緒に。,,,data/notes.json
+n1415,ノート,How often do you go for a walk?,(あなたは) どのくらいの頻度で散歩に行きますか？,原画像の英文は「___ often do you go for a walk?」。伏せられた How を見出し「頻度をたずねる」・和訳・文型に基づいて補完。補足：How often は頻度をたずねる。go for a walk は散歩に行く。,,,data/notes.json
+n1416,ノート,"The email, which contained important information, got accidentally deleted.",重要な情報を含むメールが誤って削除されてしまった。,出典：画像内の Sakura English「22『英語は語順』中級リスニング」。補足：コンマで挟まれた which 節はメールについて補足する。got deleted は削除されたという受動表現。accidentally は誤って。information は通常数えない名詞。,,,data/notes.json
+n1417,ノート,The store has five aisles.,その店には5つの通路があります。,補足：aisle は店の棚の間などにある通路。aisle の途中の s は発音しない。複数形 aisles の語尾は /z/ と読む。,,,data/notes.json
+n1418,ノート,"It's chilly out, so bring a jacket.",外は肌寒いから、ジャケットを持ってきて。,補足：chilly は肌寒い。out はここでは外で。so の後ろは理由を受けた勧め・指示。,,,data/notes.json
+n1419,ノート,How often do you spend time outside?,(あなたは) どのくらいの頻度で外で過ごしますか？,補足：How often で頻度をたずねる。spend time outside は外で時間を過ごす。,,,data/notes.json
+n1420,ノート,spend time outside,外で過ごす,補足：spend time＋場所を表す語で、その場所で時間を過ごすことを表す。outside はここでは副詞。,,,data/notes.json
+n1421,ノート,I usually do my chores by seven.,私はたいてい7時までに家事をします。,補足：do my chores は家事・日常の雑用をする。by seven は7時までに（期限）。until seven（7時までずっと）とは異なる。,,,data/notes.json
+n1422,ノート,Can I get you some coffee?,コーヒーをお持ちしましょうか？,画像の見出し：オフィス案内と飲み物の提供。補足：Can I get you ...? は相手に飲み物などを用意する申し出。,,,data/notes.json
+n1423,ノート,How was the flight?,フライトはいかがでしたか？,補足：How was ...? は過去の出来事や体験の感想をたずねる形。,,,data/notes.json
+n1424,ノート,Do you have jetlag?,時差ぼけはありますか？,原画像の表記 jetlag を保持。補足：一般的には jet lag と2語でも書く。受領画像の2組目10枚目と3組目3枚目は同じ教材の重複として1項目に整理。,,,data/notes.json
+n1425,ノート,You made it!,無事に到着しましたね！,補足：make it は到着する・間に合う・成功するなどの意味。ここでは画像の和訳に合わせて無事に到着したことを表す。,,,data/notes.json
+n1426,ノート,We're excited to have you at our head office.,私たちは、あなたを私たちの本社にお迎えできて嬉しいです。,補足：We're は We are の短縮形。be excited to＋動詞で喜びや期待を表す。head office は本社。,,,data/notes.json
+n1427,ノート,Welcome to Osaka Branch!,大阪支社へようこそ！,補足：Welcome to＋場所は歓迎の表現。branch は会社などの支社・支店。原画像の大文字表記を保持。,,,data/notes.json
+n1428,ノート,They are getting their car fixed soon.,彼らは近いうちに車を修理してもらう予定です。,補足：get＋物＋過去分詞は、その物に作業をしてもらう形。ここでは車を修理してもらう予定。現在進行形と soon で近い将来の予定を表す。,,,data/notes.json
+n1429,ノート,We are getting our apartment repainted soon.,私たちは近いうちにアパートを塗り直してもらいます。,補足：get＋物＋過去分詞で作業をしてもらう。repaint は塗り直す。自分たちで塗るという意味とは限らない。,,,data/notes.json
+n1430,ノート,I won't lend him money ever again.,私はもう二度と彼にお金を貸しません。,補足：won't は will not。not ... ever again は二度と〜しないという強い否定。lend 人 money は人にお金を貸す。,,,data/notes.json
+n1431,ノート,How's this T-shirt with these jeans?,このＴシャツ、これらのジーンズと合わせてどう？,補足：How's は How is。with these jeans はこのジーンズと組み合わせて、という意味。服装の組み合わせについて意見を求める。,,,data/notes.json
+n1432,ノート,How's this winter coat for Chicago?,シカゴ用にこの冬用コートはどう？,補足：How's は How is。for Chicago はシカゴで使う目的・用途を示す。,,,data/notes.json
+n1433,ノート,She hates loud chewing.,彼女は大きな音を立てて食べるのが嫌いです。,補足：chewing は噛むこと。loud chewing は大きな音を立てて噛むことを指す。主語が she なので hate に s が付く。,,,data/notes.json
+n1434,ノート,We hate getting stuck in traffic.,私たちは渋滞に巻き込まれるのが嫌いです。,補足：hate＋動名詞で〜するのが嫌い。get stuck in traffic は渋滞で動けなくなること。,,,data/notes.json
+n1435,ノート,"We saw the results, and we felt it.",私たちは結果を見て、それを実感しました。,補足：saw は see、felt は feel の過去形。it が具体的に何を指すかは前後の文脈によるため、感情などを推測して補っていない。,,,data/notes.json
+n1436,ノート,"She heard the news, and she felt it.",彼女はその知らせを聞き、そしてそれを実感した。,補足：heard は hear、felt は feel の過去形。it の内容はこの画像だけでは特定できないので原文・和訳を保持。,,,data/notes.json
+n1437,ノート,Our neighbor's really generous.,うちの隣人は本当に気前がいい。,補足：neighbor's はここでは neighbor is の短縮形で、所有を表す形ではない。generous は気前がよい。,,,data/notes.json
+n1438,ノート,That new intern's really organized.,あの新しいインターン、本当に整理整頓ができてるね。,補足：intern's はここでは intern is の短縮形。organized は整理整頓ができる・段取りがよい。9枚目に英文があり、10枚目は同じ和訳で英文が伏せられた表示のため同じ教材として整理。,,,data/notes.json
 d1a,会話,Are there any tickets left?,チケットはまだありますか?,tickets left=残りのチケット / sold out=売り切れ,,,data/dialogues.json
 d1b,会話,We're sold out.,完売です。,tickets left=残りのチケット / sold out=売り切れ,,,data/dialogues.json
 d2a,会話,It's my treat.,ここは私がおごるよ。,It's my treat=私のおごり / split the bill=割り勘にする,,,data/dialogues.json
@@ -3240,6 +3274,40 @@ ft_travel,AI会話の開始文,I heard you're planning a road trip to Tohoku! Th
 ft_business,AI会話の開始文,Nice to meet you! I don't think we've met before. Could you tell me a little about yourself and your company?,,AI会話の開始文。和訳は未登録。,,,js/freetalk.js
 ft_shopping,AI会話の開始文,Hi there! Welcome. Are you looking for anything in particular today?,,AI会話の開始文。和訳は未登録。,,,js/freetalk.js
 ft_meat,AI会話の開始文,Hello! I run a restaurant and I'm looking for a new meat supplier. What kind of products do you offer?,,AI会話の開始文。和訳は未登録。,,,js/freetalk.js
+2026-11-27-01:0,提出ごとの記録,I won't lend him money ever again.,私はもう二度と彼にお金を貸しません。,補足：won't は will not。not ... ever again は二度と〜しないという強い否定。lend 人 money は人にお金を貸す。,,2026-11-27,data/imports/2026-11-27-01.json
+2026-11-27-01:1,提出ごとの記録,How's this T-shirt with these jeans?,このＴシャツ、これらのジーンズと合わせてどう？,補足：How's は How is。with these jeans はこのジーンズと組み合わせて、という意味。服装の組み合わせについて意見を求める。,,2026-11-27,data/imports/2026-11-27-01.json
+2026-11-27-01:2,提出ごとの記録,How's this winter coat for Chicago?,シカゴ用にこの冬用コートはどう？,補足：How's は How is。for Chicago はシカゴで使う目的・用途を示す。,,2026-11-27,data/imports/2026-11-27-01.json
+2026-11-27-01:3,提出ごとの記録,She hates loud chewing.,彼女は大きな音を立てて食べるのが嫌いです。,補足：chewing は噛むこと。loud chewing は大きな音を立てて噛むことを指す。主語が she なので hate に s が付く。,,2026-11-27,data/imports/2026-11-27-01.json
+2026-11-27-01:4,提出ごとの記録,We hate getting stuck in traffic.,私たちは渋滞に巻き込まれるのが嫌いです。,補足：hate＋動名詞で〜するのが嫌い。get stuck in traffic は渋滞で動けなくなること。,,2026-11-27,data/imports/2026-11-27-01.json
+2026-11-27-01:5,提出ごとの記録,"We saw the results, and we felt it.",私たちは結果を見て、それを実感しました。,補足：saw は see、felt は feel の過去形。it が具体的に何を指すかは前後の文脈によるため、感情などを推測して補っていない。,,2026-11-27,data/imports/2026-11-27-01.json
+2026-11-27-01:6,提出ごとの記録,"She heard the news, and she felt it.",彼女はその知らせを聞き、そしてそれを実感した。,補足：heard は hear、felt は feel の過去形。it の内容はこの画像だけでは特定できないので原文・和訳を保持。,,2026-11-27,data/imports/2026-11-27-01.json
+2026-11-27-01:7,提出ごとの記録,Our neighbor's really generous.,うちの隣人は本当に気前がいい。,補足：neighbor's はここでは neighbor is の短縮形で、所有を表す形ではない。generous は気前がよい。,,2026-11-27,data/imports/2026-11-27-01.json
+2026-11-27-01:8,提出ごとの記録,That new intern's really organized.,あの新しいインターン、本当に整理整頓ができてるね。,補足：intern's はここでは intern is の短縮形。organized は整理整頓ができる・段取りがよい。9枚目に英文があり、10枚目は同じ和訳で英文が伏せられた表示のため同じ教材として整理。,,2026-11-27,data/imports/2026-11-27-01.json
+2026-11-25-01:0,提出ごとの記録,I used to love staying in.,昔は家にいるのが大好きでした。,補足：used to＋動詞の原形は過去の習慣・状態。今との違いを示すことが多い。stay in は外出せず家で過ごすこと。be used to＋名詞・動名詞（慣れている）とは別の形。,,2026-11-25,data/imports/2026-11-25-01.json
+2026-11-25-01:1,提出ごとの記録,I used to love going out.,昔は外出するのが大好きでした。,補足：love going out は外出することが大好き。used to love は昔そうだったという意味。,,2026-11-25,data/imports/2026-11-25-01.json
+2026-11-25-01:2,提出ごとの記録,I used to party all night.,昔は一晩中パーティをしていました。,補足：party はここでは動詞。all night は一晩中。,,2026-11-25,data/imports/2026-11-25-01.json
+2026-11-25-01:3,提出ごとの記録,I used to go to the gym every day.,私は昔は毎日ジムに通っていました。,補足：used to go は以前よく行っていたという習慣。every day は毎日。,,2026-11-25,data/imports/2026-11-25-01.json
+2026-11-25-01:4,提出ごとの記録,I used to stay up all night.,私は昔はよく徹夜してました。,補足：stay up は寝ずに起きていること。stay up all night で徹夜する。stay in（家で過ごす）とは意味が異なる。,,2026-11-25,data/imports/2026-11-25-01.json
+2026-11-25-01:5,提出ごとの記録,But not anymore!,でも、今は違います！,補足：not anymore はもう〜ない。前の文の内容を受け、現在はそうではないことを表す。,,2026-11-25,data/imports/2026-11-25-01.json
+2026-11-25-01:6,提出ごとの記録,You used to be strong.,あなたは昔は強かったです,補足：used to be＋形容詞で昔の状態を表す。strong は強い。,,2026-11-25,data/imports/2026-11-25-01.json
+2026-11-25-01:7,提出ごとの記録,I used to be young.,私は昔は若かったです。,補足：used to be young は昔は若かったという意味。be の後ろに形容詞 young を置く。,,2026-11-25,data/imports/2026-11-25-01.json
+2026-11-25-01:8,提出ごとの記録,I miss the good old days.,懐かしい昔の日々が恋しいです。,補足：miss はここでは恋しく思う。the good old days は懐かしい昔のよい日々。,,2026-11-25,data/imports/2026-11-25-01.json
+2026-11-25-01:9,提出ごとの記録,"Okay, how about going to a movie together?",じゃあ、一緒に映画を見に行くのはどう？,補足：How about＋動名詞で提案する。together は一緒に。,,2026-11-25,data/imports/2026-11-25-01.json
+2026-11-25-01:10,提出ごとの記録,How often do you go for a walk?,(あなたは) どのくらいの頻度で散歩に行きますか？,原画像の英文は「___ often do you go for a walk?」。伏せられた How を見出し「頻度をたずねる」・和訳・文型に基づいて補完。補足：How often は頻度をたずねる。go for a walk は散歩に行く。,,2026-11-25,data/imports/2026-11-25-01.json
+2026-11-25-01:11,提出ごとの記録,"The email, which contained important information, got accidentally deleted.",重要な情報を含むメールが誤って削除されてしまった。,出典：画像内の Sakura English「22『英語は語順』中級リスニング」。補足：コンマで挟まれた which 節はメールについて補足する。got deleted は削除されたという受動表現。accidentally は誤って。information は通常数えない名詞。,,2026-11-25,data/imports/2026-11-25-01.json
+2026-11-25-01:12,提出ごとの記録,The store has five aisles.,その店には5つの通路があります。,補足：aisle は店の棚の間などにある通路。aisle の途中の s は発音しない。複数形 aisles の語尾は /z/ と読む。,,2026-11-25,data/imports/2026-11-25-01.json
+2026-11-25-01:13,提出ごとの記録,"It's chilly out, so bring a jacket.",外は肌寒いから、ジャケットを持ってきて。,補足：chilly は肌寒い。out はここでは外で。so の後ろは理由を受けた勧め・指示。,,2026-11-25,data/imports/2026-11-25-01.json
+2026-11-25-01:14,提出ごとの記録,How often do you spend time outside?,(あなたは) どのくらいの頻度で外で過ごしますか？,補足：How often で頻度をたずねる。spend time outside は外で時間を過ごす。,,2026-11-25,data/imports/2026-11-25-01.json
+2026-11-25-01:15,提出ごとの記録,spend time outside,外で過ごす,補足：spend time＋場所を表す語で、その場所で時間を過ごすことを表す。outside はここでは副詞。,,2026-11-25,data/imports/2026-11-25-01.json
+2026-11-25-01:16,提出ごとの記録,I usually do my chores by seven.,私はたいてい7時までに家事をします。,補足：do my chores は家事・日常の雑用をする。by seven は7時までに（期限）。until seven（7時までずっと）とは異なる。,,2026-11-25,data/imports/2026-11-25-01.json
+2026-11-25-01:17,提出ごとの記録,Can I get you some coffee?,コーヒーをお持ちしましょうか？,画像の見出し：オフィス案内と飲み物の提供。補足：Can I get you ...? は相手に飲み物などを用意する申し出。,,2026-11-25,data/imports/2026-11-25-01.json
+2026-11-25-01:18,提出ごとの記録,How was the flight?,フライトはいかがでしたか？,補足：How was ...? は過去の出来事や体験の感想をたずねる形。,,2026-11-25,data/imports/2026-11-25-01.json
+2026-11-25-01:19,提出ごとの記録,Do you have jetlag?,時差ぼけはありますか？,原画像の表記 jetlag を保持。補足：一般的には jet lag と2語でも書く。受領画像の2組目10枚目と3組目3枚目は同じ教材の重複として1項目に整理。,,2026-11-25,data/imports/2026-11-25-01.json
+2026-11-25-01:20,提出ごとの記録,You made it!,無事に到着しましたね！,補足：make it は到着する・間に合う・成功するなどの意味。ここでは画像の和訳に合わせて無事に到着したことを表す。,,2026-11-25,data/imports/2026-11-25-01.json
+2026-11-25-01:21,提出ごとの記録,We're excited to have you at our head office.,私たちは、あなたを私たちの本社にお迎えできて嬉しいです。,補足：We're は We are の短縮形。be excited to＋動詞で喜びや期待を表す。head office は本社。,,2026-11-25,data/imports/2026-11-25-01.json
+2026-11-25-01:22,提出ごとの記録,Welcome to Osaka Branch!,大阪支社へようこそ！,補足：Welcome to＋場所は歓迎の表現。branch は会社などの支社・支店。原画像の大文字表記を保持。,,2026-11-25,data/imports/2026-11-25-01.json
+2026-11-25-01:23,提出ごとの記録,They are getting their car fixed soon.,彼らは近いうちに車を修理してもらう予定です。,補足：get＋物＋過去分詞は、その物に作業をしてもらう形。ここでは車を修理してもらう予定。現在進行形と soon で近い将来の予定を表す。,,2026-11-25,data/imports/2026-11-25-01.json
+2026-11-25-01:24,提出ごとの記録,We are getting our apartment repainted soon.,私たちは近いうちにアパートを塗り直してもらいます。,補足：get＋物＋過去分詞で作業をしてもらう。repaint は塗り直す。自分たちで塗るという意味とは限らない。,,2026-11-25,data/imports/2026-11-25-01.json
 2026-11-18-01:0,提出ごとの記録,in the box,箱の中に［で］,画像1の例。原資料の説明: in は「（ある空間）の中に［で］」。時間では年・月・季節に使う。 補足: 場所の内部や広がりのある期間を表す。英文が句の場合は、文中の一部分として練習する。,,2026-11-18,data/imports/2026-11-18-01.json
 2026-11-18-01:1,提出ごとの記録,in the kitchen,台所に［で］,画像1の例。原資料の説明: in は「（ある空間）の中に［で］」。時間では年・月・季節に使う。 補足: 場所の内部や広がりのある期間を表す。英文が句の場合は、文中の一部分として練習する。,,2026-11-18,data/imports/2026-11-18-01.json
 2026-11-18-01:2,提出ごとの記録,in Japan,日本に［で］,画像1の例。原資料の説明: in は「（ある空間）の中に［で］」。時間では年・月・季節に使う。 補足: 場所の内部や広がりのある期間を表す。英文が句の場合は、文中の一部分として練習する。,,2026-11-18,data/imports/2026-11-18-01.json
@@ -6046,3 +6114,175 @@ doc:2026-11-18-01,教材の原資料,,,"# 教科書画像：前置詞の使い�
   - 和訳: ドアの前に立つ
   - メモ: 画像2の例。原資料の説明: in front of は場所について「〜の前に」。 補足: in front of は場所の前方。before dinner の before は時間の前後を表す。
 ",,,docs/lesson-notes/2026-11-18-01.md
+doc:2026-11-25-01,教材の原資料,,,"# Speak等の画像：過去の習慣・頻度・来客対応（25項目）
+
+追加日: 2026-11-25 / 教材の日付: 記載なし
+
+出典: 2026-11-25受領の画像26枚。重複する Do you have jetlag? を1件に整理。英文と和訳を転記し、説明は補足と明記。伏せられた How は該当メモに補完を明記。画面端の不完全な別カードは取り込まない。教材自体の日付は記載なし。環境起動待ちのため未反映だった分を2026-11-27に処理。
+
+英文は画像から転記。和訳・説明は画像の内容を基に、未記載部分を補っています。
+
+## 過去の習慣・状態
+
+- **I used to love staying in.**
+  - 和訳: 昔は家にいるのが大好きでした。
+  - メモ: 補足：used to＋動詞の原形は過去の習慣・状態。今との違いを示すことが多い。stay in は外出せず家で過ごすこと。be used to＋名詞・動名詞（慣れている）とは別の形。
+
+- **I used to love going out.**
+  - 和訳: 昔は外出するのが大好きでした。
+  - メモ: 補足：love going out は外出することが大好き。used to love は昔そうだったという意味。
+
+- **I used to party all night.**
+  - 和訳: 昔は一晩中パーティをしていました。
+  - メモ: 補足：party はここでは動詞。all night は一晩中。
+
+- **I used to go to the gym every day.**
+  - 和訳: 私は昔は毎日ジムに通っていました。
+  - メモ: 補足：used to go は以前よく行っていたという習慣。every day は毎日。
+
+- **I used to stay up all night.**
+  - 和訳: 私は昔はよく徹夜してました。
+  - メモ: 補足：stay up は寝ずに起きていること。stay up all night で徹夜する。stay in（家で過ごす）とは意味が異なる。
+
+- **But not anymore!**
+  - 和訳: でも、今は違います！
+  - メモ: 補足：not anymore はもう〜ない。前の文の内容を受け、現在はそうではないことを表す。
+
+- **You used to be strong.**
+  - 和訳: あなたは昔は強かったです
+  - メモ: 補足：used to be＋形容詞で昔の状態を表す。strong は強い。
+
+- **I used to be young.**
+  - 和訳: 私は昔は若かったです。
+  - メモ: 補足：used to be young は昔は若かったという意味。be の後ろに形容詞 young を置く。
+
+## 懐かしさ・誘い
+
+- **I miss the good old days.**
+  - 和訳: 懐かしい昔の日々が恋しいです。
+  - メモ: 補足：miss はここでは恋しく思う。the good old days は懐かしい昔のよい日々。
+
+- **Okay, how about going to a movie together?**
+  - 和訳: じゃあ、一緒に映画を見に行くのはどう？
+  - メモ: 補足：How about＋動名詞で提案する。together は一緒に。
+
+## 頻度・日常生活
+
+- **How often do you go for a walk?**
+  - 和訳: (あなたは) どのくらいの頻度で散歩に行きますか？
+  - メモ: 原画像の英文は「___ often do you go for a walk?」。伏せられた How を見出し「頻度をたずねる」・和訳・文型に基づいて補完。補足：How often は頻度をたずねる。go for a walk は散歩に行く。
+
+## メール・買い物・天気
+
+- **The email, which contained important information, got accidentally deleted.**
+  - 和訳: 重要な情報を含むメールが誤って削除されてしまった。
+  - メモ: 出典：画像内の Sakura English「22『英語は語順』中級リスニング」。補足：コンマで挟まれた which 節はメールについて補足する。got deleted は削除されたという受動表現。accidentally は誤って。information は通常数えない名詞。
+
+- **The store has five aisles.**
+  - 和訳: その店には5つの通路があります。
+  - メモ: 補足：aisle は店の棚の間などにある通路。aisle の途中の s は発音しない。複数形 aisles の語尾は /z/ と読む。
+
+- **It's chilly out, so bring a jacket.**
+  - 和訳: 外は肌寒いから、ジャケットを持ってきて。
+  - メモ: 補足：chilly は肌寒い。out はここでは外で。so の後ろは理由を受けた勧め・指示。
+
+## 頻度・日常生活
+
+- **How often do you spend time outside?**
+  - 和訳: (あなたは) どのくらいの頻度で外で過ごしますか？
+  - メモ: 補足：How often で頻度をたずねる。spend time outside は外で時間を過ごす。
+
+- **spend time outside**
+  - 和訳: 外で過ごす
+  - メモ: 補足：spend time＋場所を表す語で、その場所で時間を過ごすことを表す。outside はここでは副詞。
+
+- **I usually do my chores by seven.**
+  - 和訳: 私はたいてい7時までに家事をします。
+  - メモ: 補足：do my chores は家事・日常の雑用をする。by seven は7時までに（期限）。until seven（7時までずっと）とは異なる。
+
+## 来客対応・旅行
+
+- **Can I get you some coffee?**
+  - 和訳: コーヒーをお持ちしましょうか？
+  - メモ: 画像の見出し：オフィス案内と飲み物の提供。補足：Can I get you ...? は相手に飲み物などを用意する申し出。
+
+- **How was the flight?**
+  - 和訳: フライトはいかがでしたか？
+  - メモ: 補足：How was ...? は過去の出来事や体験の感想をたずねる形。
+
+- **Do you have jetlag?**
+  - 和訳: 時差ぼけはありますか？
+  - メモ: 原画像の表記 jetlag を保持。補足：一般的には jet lag と2語でも書く。受領画像の2組目10枚目と3組目3枚目は同じ教材の重複として1項目に整理。
+
+- **You made it!**
+  - 和訳: 無事に到着しましたね！
+  - メモ: 補足：make it は到着する・間に合う・成功するなどの意味。ここでは画像の和訳に合わせて無事に到着したことを表す。
+
+- **We're excited to have you at our head office.**
+  - 和訳: 私たちは、あなたを私たちの本社にお迎えできて嬉しいです。
+  - メモ: 補足：We're は We are の短縮形。be excited to＋動詞で喜びや期待を表す。head office は本社。
+
+- **Welcome to Osaka Branch!**
+  - 和訳: 大阪支社へようこそ！
+  - メモ: 補足：Welcome to＋場所は歓迎の表現。branch は会社などの支社・支店。原画像の大文字表記を保持。
+
+## 修理・塗り直しの予定
+
+- **They are getting their car fixed soon.**
+  - 和訳: 彼らは近いうちに車を修理してもらう予定です。
+  - メモ: 補足：get＋物＋過去分詞は、その物に作業をしてもらう形。ここでは車を修理してもらう予定。現在進行形と soon で近い将来の予定を表す。
+
+- **We are getting our apartment repainted soon.**
+  - 和訳: 私たちは近いうちにアパートを塗り直してもらいます。
+  - メモ: 補足：get＋物＋過去分詞で作業をしてもらう。repaint は塗り直す。自分たちで塗るという意味とは限らない。
+",,,docs/lesson-notes/2026-11-25-01.md
+doc:2026-11-27-01,教材の原資料,,,"# Speak画像：服装・嫌いなこと・実感・人柄（9項目）
+
+追加日: 2026-11-27 / 教材の日付: 記載なし
+
+出典: 2026-11-27受領の画像10枚。9枚目と10枚目は同じ和訳のインターンの教材で、10枚目の英文は伏せられているため重複として1件に整理。英文・和訳を転記し、文法説明は補足。画面端の不完全な別カードは取り込まない。教材自体の日付は記載なし。
+
+英文は画像から転記。和訳・説明は画像の内容を基に、未記載部分を補っています。
+
+## お金・服装
+
+- **I won't lend him money ever again.**
+  - 和訳: 私はもう二度と彼にお金を貸しません。
+  - メモ: 補足：won't は will not。not ... ever again は二度と〜しないという強い否定。lend 人 money は人にお金を貸す。
+
+- **How's this T-shirt with these jeans?**
+  - 和訳: このＴシャツ、これらのジーンズと合わせてどう？
+  - メモ: 補足：How's は How is。with these jeans はこのジーンズと組み合わせて、という意味。服装の組み合わせについて意見を求める。
+
+- **How's this winter coat for Chicago?**
+  - 和訳: シカゴ用にこの冬用コートはどう？
+  - メモ: 補足：How's は How is。for Chicago はシカゴで使う目的・用途を示す。
+
+## 嫌いなこと・実感
+
+- **She hates loud chewing.**
+  - 和訳: 彼女は大きな音を立てて食べるのが嫌いです。
+  - メモ: 補足：chewing は噛むこと。loud chewing は大きな音を立てて噛むことを指す。主語が she なので hate に s が付く。
+
+- **We hate getting stuck in traffic.**
+  - 和訳: 私たちは渋滞に巻き込まれるのが嫌いです。
+  - メモ: 補足：hate＋動名詞で〜するのが嫌い。get stuck in traffic は渋滞で動けなくなること。
+
+- **We saw the results, and we felt it.**
+  - 和訳: 私たちは結果を見て、それを実感しました。
+  - メモ: 補足：saw は see、felt は feel の過去形。it が具体的に何を指すかは前後の文脈によるため、感情などを推測して補っていない。
+
+- **She heard the news, and she felt it.**
+  - 和訳: 彼女はその知らせを聞き、そしてそれを実感した。
+  - メモ: 補足：heard は hear、felt は feel の過去形。it の内容はこの画像だけでは特定できないので原文・和訳を保持。
+
+## 人柄・職場
+
+- **Our neighbor's really generous.**
+  - 和訳: うちの隣人は本当に気前がいい。
+  - メモ: 補足：neighbor's はここでは neighbor is の短縮形で、所有を表す形ではない。generous は気前がよい。
+
+- **That new intern's really organized.**
+  - 和訳: あの新しいインターン、本当に整理整頓ができてるね。
+  - メモ: 補足：intern's はここでは intern is の短縮形。organized は整理整頓ができる・段取りがよい。9枚目に英文があり、10枚目は同じ和訳で英文が伏せられた表示のため同じ教材として整理。
+",,,docs/lesson-notes/2026-11-27-01.md
