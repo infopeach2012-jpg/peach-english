@@ -1,0 +1,63 @@
+{
+  "id": "2026-11-27-01",
+  "added_on": "2026-11-27",
+  "lesson_date": null,
+  "title": "Speak画像：服装・嫌いなこと・実感・人柄（9項目）",
+  "source": "2026-11-27受領の画像10枚。9枚目と10枚目は同じ和訳のインターンの教材で、10枚目の英文は伏せられているため重複として1件に整理。英文・和訳を転記し、文法説明は補足。画面端の不完全な別カードは取り込まない。教材自体の日付は記載なし。",
+  "entries": [
+    {
+      "en": "I won't lend him money ever again.",
+      "ja": "私はもう二度と彼にお金を貸しません。",
+      "section": "お金・服装",
+      "note": "補足：won't は will not。not ... ever again は二度と〜しないという強い否定。lend 人 money は人にお金を貸す。"
+    },
+    {
+      "en": "How's this T-shirt with these jeans?",
+      "ja": "このＴシャツ、これらのジーンズと合わせてどう？",
+      "section": "お金・服装",
+      "note": "補足：How's は How is。with these jeans はこのジーンズと組み合わせて、という意味。服装の組み合わせについて意見を求める。"
+    },
+    {
+      "en": "How's this winter coat for Chicago?",
+      "ja": "シカゴ用にこの冬用コートはどう？",
+      "section": "お金・服装",
+      "note": "補足：How's は How is。for Chicago はシカゴで使う目的・用途を示す。"
+    },
+    {
+      "en": "She hates loud chewing.",
+      "ja": "彼女は大きな音を立てて食べるのが嫌いです。",
+      "section": "嫌いなこと・実感",
+      "note": "補足：chewing は噛むこと。loud chewing は大きな音を立てて噛むことを指す。主語が she なので hate に s が付く。"
+    },
+    {
+      "en": "We hate getting stuck in traffic.",
+      "ja": "私たちは渋滞に巻き込まれるのが嫌いです。",
+      "section": "嫌いなこと・実感",
+      "note": "補足：hate＋動名詞で〜するのが嫌い。get stuck in traffic は渋滞で動けなくなること。"
+    },
+    {
+      "en": "We saw the results, and we felt it.",
+      "ja": "私たちは結果を見て、それを実感しました。",
+      "section": "嫌いなこと・実感",
+      "note": "補足：saw は see、felt は feel の過去形。it が具体的に何を指すかは前後の文脈によるため、感情などを推測して補っていない。"
+    },
+    {
+      "en": "She heard the news, and she felt it.",
+      "ja": "彼女はその知らせを聞き、そしてそれを実感した。",
+      "section": "嫌いなこと・実感",
+      "note": "補足：heard は hear、felt は feel の過去形。it の内容はこの画像だけでは特定できないので原文・和訳を保持。"
+    },
+    {
+      "en": "Our neighbor's really generous.",
+      "ja": "うちの隣人は本当に気前がいい。",
+      "section": "人柄・職場",
+      "note": "補足：neighbor's はここでは neighbor is の短縮形で、所有を表す形ではない。generous は気前がよい。"
+    },
+    {
+      "en": "That new intern's really organized.",
+      "ja": "あの新しいインターン、本当に整理整頓ができてるね。",
+      "section": "人柄・職場",
+      "note": "補足：intern's はここでは intern is の短縮形。organized は整理整頓ができる・段取りがよい。9枚目に英文があり、10枚目は同じ和訳で英文が伏せられた表示のため同じ教材として整理。"
+    }
+  ]
+}
