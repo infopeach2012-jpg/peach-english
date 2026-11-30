@@ -2,7 +2,7 @@
 
 保存中の教材JSON・全提出記録・教材文書・旧単一ファイル版・未確認OCR原文を照合。追加画像は提出ごとの記録に枚数・転記範囲を保存。過去の元画像・Excel・PDFファイル自体はこの環境にないため、保存済みの転記との照合であり、元画像全点の再読取ではない。端末内の学習履歴とAI生成会話は個人のブラウザ内にあり、この公開教材一覧には含めない。件数は表現の重複を含む記録数。
 
-確認日: 2026-11-27 / 全4151記録
+確認日: 2026-11-30 / 全4208記録
 
 ## フレーズ（1686件）
 
@@ -11808,7 +11808,7 @@ messy
 既存例文 My room is so messy. と関連
 出典: data/phrases.json / Excel 2026-10-29 #1369
 
-## ノート（1438件）
+## ノート（1458件）
 
 ### n1
 
@@ -21876,6 +21876,146 @@ That new intern's really organized.
 補足：intern's はここでは intern is の短縮形。organized は整理整頓ができる・段取りがよい。9枚目に英文があり、10枚目は同じ和訳で英文が伏せられた表示のため同じ教材として整理。
 出典: data/notes.json / ノート
 
+### n1439
+
+At the beach, it's 80 degrees out today.
+今日、ビーチは外気温が80度です。
+補足：at the beach はビーチで。out は屋外のこと。画像には温度の単位がないが、米国式の気温表現なら華氏80°F（約26.7°C）と考えられる。原文の80度は保持。
+出典: data/notes.json / ノート
+
+### n1440
+
+Can I have some hand sanitizer, please?
+手指消毒液を少しいただけますか？
+補足：Can I have ... , please? は丁寧に何かを求める表現。hand sanitizer は手指消毒液で、some はここでは少量・いくらかを表す。
+出典: data/notes.json / ノート
+
+### n1441
+
+Her monthly gym fee is sixty dollars.
+彼女の月々のジム代は60ドルです。
+補足：monthly は月々の。gym fee はジムの会費。sixty dollars は60ドル。
+出典: data/notes.json / ノート
+
+### n1442
+
+Is that the conference room?
+あれが会議室ですか？
+補足：Is that ...? で離れた場所・物を確認する。conference room は会議室。
+出典: data/notes.json / ノート
+
+### n1443
+
+How was the weather?
+天気はどうでしたか？
+補足：How was ...? は過去の様子や感想をたずねる形。weather は天気。
+出典: data/notes.json / ノート
+
+### n1444
+
+How was the food?
+食べ物はどうでしたか？
+補足：How was the food? は食べた料理の感想などをたずねる。food はここでは食べ物・料理全体。
+出典: data/notes.json / ノート
+
+### n1445
+
+No need to apologize. I understand.
+謝る必要はありません。事情は分かっています。
+補足訳：画像には英文のみで、和訳は補ったもの。補足：No need to ... は There is no need to ... を短くした形で、〜する必要はない。I understand は相手の事情や気持ちを理解しているという応答。
+出典: data/notes.json / ノート
+
+### n1446
+
+Did you try the hotpot?
+鍋料理は試しましたか？
+補足：Did you＋動詞の原形で過去の行動をたずねる。try はここでは食べてみる。hotpot は原画像の1語表記を保持し、和訳に沿って鍋料理の意味。
+出典: data/notes.json / ノート
+
+### n1447
+
+How was it?
+どうでしたか？
+補足：過去の体験や出来事について感想をたずねる。it が指す内容は前の会話による。
+出典: data/notes.json / ノート
+
+### n1448
+
+It's a good time to visit.
+訪れるのにいい時期ですよ。
+補足：a good time to＋動詞で、〜するのによい時期・機会。1組目10枚目と2組目1枚目は同じ教材の重複画像。
+出典: data/notes.json / ノート
+
+### n1449
+
+The best time for skiing is in winter.
+スキーをするのに最適な時期は冬です。
+補足：the best time for＋名詞・動名詞で、〜に最適な時期。季節には in を使う。2組目2・3枚目は同じ英文・和訳のため1項目に整理。
+出典: data/notes.json / ノート
+
+### n1450
+
+The best time for hot springs is in winter.
+温泉に入るのに最適な時期は冬です。
+補足：hot springs は温泉。原文を保持し、画像の和訳に合わせて温泉に入るのによい時期を表す。
+出典: data/notes.json / ノート
+
+### n1451
+
+The camping spots are the best in fall.
+キャンプ場は秋が一番ですよ。
+補足：camping spots はキャンプをする場所。fall は米語で秋（autumn ともいう）。2組目5・6枚目は重複画像として整理。
+出典: data/notes.json / ノート
+
+### n1452
+
+The flowers are the best.
+花が一番ですよ。
+補足：the best は最もよい・最高。比較対象や具体的な季節はこの文だけでは特定できないため補っていない。
+出典: data/notes.json / ノート
+
+### n1453
+
+He tore something in his hamstring sprinting yesterday.
+彼は昨日、全力疾走してハムストリングのどこかを痛めた。
+補足：tore は tear（裂く・損傷する）の過去形。hamstring は太ももの裏側の筋肉群を指す語。sprinting はここでは全力疾走しているときに。具体的な損傷部位は原文だけでは特定できない。
+出典: data/notes.json / ノート
+
+### n1454
+
+Wanna have a picnic together?
+一緒にピクニックをしませんか？
+補足：Wanna は want to のくだけた表記・発音。この誘いでは Do you want to ...? に相当するカジュアルな形。have a picnic はピクニックをする。
+出典: data/notes.json / ノート
+
+### n1455
+
+Tonight's flight is cancelled, so we are driving.
+今夜の便は欠航なので、私たちは車で向かいます。
+補足：Tonight's flight は今夜の便で、's はここでは所有格。be cancelled は中止・欠航になること。so はそのため。are driving はこの文脈では車で向かう予定を示す。原画像の cancelled のつづりを保持。
+出典: data/notes.json / ノート
+
+### n1456
+
+Her doctor appointment is cancelled without notice.
+彼女の診察の予約は、何の連絡もなくキャンセルされました。
+補足：doctor appointment は診察の予約（doctor's appointment とも表す）。without notice は予告・連絡なしに。英文の is cancelled と画像の過去形の和訳は、どちらも原文どおり保持。
+出典: data/notes.json / ノート
+
+### n1457
+
+The concert is cancelled due to bad weather.
+悪天候のため、コンサートは中止になりました。
+補足：due to＋名詞で〜が原因で。bad weather は悪天候。英文の is cancelled と画像の和訳の時制はそのまま保持。
+出典: data/notes.json / ノート
+
+### n1458
+
+I started freelancing two years ago.
+私は2年前にフリーランスを始めました。
+補足：start＋動名詞で〜し始める。freelancing はフリーランスとして働くこと。two years ago は2年前。
+出典: data/notes.json / ノート
+
 ## 会話（86件）
 
 ### d1a
@@ -22943,7 +23083,259 @@ Hello! I run a restaurant and I'm looking for a new meat supplier. What kind of 
 AI会話の開始文。和訳は未登録。
 出典: js/freetalk.js / AI会話 · meat
 
-## 提出ごとの記録（334件）
+## 提出ごとの記録（370件）
+
+### 2026-11-30-01:0
+
+At the beach, it's 80 degrees out today.
+今日、ビーチは外気温が80度です。
+補足：at the beach はビーチで。out は屋外のこと。画像には温度の単位がないが、米国式の気温表現なら華氏80°F（約26.7°C）と考えられる。原文の80度は保持。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:1
+
+Can I have some hand sanitizer, please?
+手指消毒液を少しいただけますか？
+補足：Can I have ... , please? は丁寧に何かを求める表現。hand sanitizer は手指消毒液で、some はここでは少量・いくらかを表す。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:2
+
+Her monthly gym fee is sixty dollars.
+彼女の月々のジム代は60ドルです。
+補足：monthly は月々の。gym fee はジムの会費。sixty dollars は60ドル。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:3
+
+Is that the conference room?
+あれが会議室ですか？
+補足：Is that ...? で離れた場所・物を確認する。conference room は会議室。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:4
+
+How was the weather?
+天気はどうでしたか？
+補足：How was ...? は過去の様子や感想をたずねる形。weather は天気。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:5
+
+How was the food?
+食べ物はどうでしたか？
+補足：How was the food? は食べた料理の感想などをたずねる。food はここでは食べ物・料理全体。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:6
+
+No need to apologize. I understand.
+謝る必要はありません。事情は分かっています。
+補足訳：画像には英文のみで、和訳は補ったもの。補足：No need to ... は There is no need to ... を短くした形で、〜する必要はない。I understand は相手の事情や気持ちを理解しているという応答。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:7
+
+Did you try the hotpot?
+鍋料理は試しましたか？
+補足：Did you＋動詞の原形で過去の行動をたずねる。try はここでは食べてみる。hotpot は原画像の1語表記を保持し、和訳に沿って鍋料理の意味。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:8
+
+How was it?
+どうでしたか？
+補足：過去の体験や出来事について感想をたずねる。it が指す内容は前の会話による。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:9
+
+It's a good time to visit.
+訪れるのにいい時期ですよ。
+補足：a good time to＋動詞で、〜するのによい時期・機会。1組目10枚目と2組目1枚目は同じ教材の重複画像。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:10
+
+The best time for skiing is in winter.
+スキーをするのに最適な時期は冬です。
+補足：the best time for＋名詞・動名詞で、〜に最適な時期。季節には in を使う。2組目2・3枚目は同じ英文・和訳のため1項目に整理。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:11
+
+The best time for hot springs is in winter.
+温泉に入るのに最適な時期は冬です。
+補足：hot springs は温泉。原文を保持し、画像の和訳に合わせて温泉に入るのによい時期を表す。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:12
+
+The camping spots are the best in fall.
+キャンプ場は秋が一番ですよ。
+補足：camping spots はキャンプをする場所。fall は米語で秋（autumn ともいう）。2組目5・6枚目は重複画像として整理。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:13
+
+The flowers are the best.
+花が一番ですよ。
+補足：the best は最もよい・最高。比較対象や具体的な季節はこの文だけでは特定できないため補っていない。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:14
+
+He tore something in his hamstring sprinting yesterday.
+彼は昨日、全力疾走してハムストリングのどこかを痛めた。
+補足：tore は tear（裂く・損傷する）の過去形。hamstring は太ももの裏側の筋肉群を指す語。sprinting はここでは全力疾走しているときに。具体的な損傷部位は原文だけでは特定できない。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:15
+
+I won't lend him money ever again.
+私はもう二度と彼にお金を貸しません。
+補足：won't は will not。not ... ever again は二度と〜しないという強い否定。lend 人 money は人にお金を貸す。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:16
+
+How's this T-shirt with these jeans?
+このＴシャツ、これらのジーンズと合わせてどう？
+補足：How's は How is。with these jeans はこのジーンズと組み合わせて、という意味。服装の組み合わせについて意見を求める。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:17
+
+I used to love going out.
+昔は外出するのが大好きでした。
+補足：love going out は外出することが大好き。used to love は昔そうだったという意味。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:18
+
+I used to party all night.
+昔は一晩中パーティをしていました。
+補足：party はここでは動詞。all night は一晩中。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:19
+
+But not anymore!
+でも、今は違います！
+補足：not anymore はもう〜ない。前の文の内容を受け、現在はそうではないことを表す。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:20
+
+I used to stay up all night.
+私は昔はよく徹夜してました。
+補足：stay up は寝ずに起きていること。stay up all night で徹夜する。stay in（家で過ごす）とは意味が異なる。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:21
+
+I used to go to the gym every day.
+私は昔は毎日ジムに通っていました。
+補足：used to go は以前よく行っていたという習慣。every day は毎日。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:22
+
+You used to be strong.
+あなたは昔は強かったです
+補足：used to be＋形容詞で昔の状態を表す。strong は強い。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:23
+
+I used to be young.
+私は昔は若かったです。
+補足：used to be young は昔は若かったという意味。be の後ろに形容詞 young を置く。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:24
+
+I miss the good old days.
+懐かしい昔の日々が恋しいです。
+補足：miss はここでは恋しく思う。the good old days は懐かしい昔のよい日々。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:25
+
+Okay, how about going to a movie together?
+じゃあ、一緒に映画を見に行くのはどう？
+補足：How about＋動名詞で提案する。together は一緒に。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:26
+
+Wanna have a picnic together?
+一緒にピクニックをしませんか？
+補足：Wanna は want to のくだけた表記・発音。この誘いでは Do you want to ...? に相当するカジュアルな形。have a picnic はピクニックをする。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:27
+
+Tonight's flight is cancelled, so we are driving.
+今夜の便は欠航なので、私たちは車で向かいます。
+補足：Tonight's flight は今夜の便で、's はここでは所有格。be cancelled は中止・欠航になること。so はそのため。are driving はこの文脈では車で向かう予定を示す。原画像の cancelled のつづりを保持。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:28
+
+Her doctor appointment is cancelled without notice.
+彼女の診察の予約は、何の連絡もなくキャンセルされました。
+補足：doctor appointment は診察の予約（doctor's appointment とも表す）。without notice は予告・連絡なしに。英文の is cancelled と画像の過去形の和訳は、どちらも原文どおり保持。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:29
+
+The concert is cancelled due to bad weather.
+悪天候のため、コンサートは中止になりました。
+補足：due to＋名詞で〜が原因で。bad weather は悪天候。英文の is cancelled と画像の和訳の時制はそのまま保持。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:30
+
+I started freelancing two years ago.
+私は2年前にフリーランスを始めました。
+補足：start＋動名詞で〜し始める。freelancing はフリーランスとして働くこと。two years ago は2年前。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:31
+
+That new intern's really organized.
+あの新しいインターン、本当に整理整頓ができてるね。
+補足：intern's はここでは intern is の短縮形。organized は整理整頓ができる・段取りがよい。11月27日にも提出された教材で、既存のIDを再利用。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:32
+
+Our neighbor's really generous.
+うちの隣人は本当に気前がいい。
+補足：neighbor's はここでは neighbor is の短縮形で、所有を表す形ではない。generous は気前がよい。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:33
+
+She heard the news, and she felt it.
+彼女はその知らせを聞き、そしてそれを実感した。
+補足：heard は hear、felt は feel の過去形。it の内容はこの画像だけでは特定できないので原文・和訳を保持。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:34
+
+We saw the results, and we felt it.
+私たちは結果を見て、それを実感しました。
+補足：saw は see、felt は feel の過去形。it が具体的に何を指すかは前後の文脈によるため、感情などを推測して補っていない。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+### 2026-11-30-01:35
+
+We hate getting stuck in traffic.
+私たちは渋滞に巻き込まれるのが嫌いです。
+補足：hate＋動名詞で〜するのが嫌い。get stuck in traffic は渋滞で動けなくなること。
+出典: data/imports/2026-11-30-01.json / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
 
 ### 2026-11-27-01:0
 
@@ -28955,7 +29347,7 @@ Try not to interrupt her next time.
 旧版保存用の原文。現在の教材では修正されています。型: Try not to ___ next time／interrupt＝話を遮る
 出典: SpeakStudio.html / 単一ファイル旧版 · フレーズ
 
-## 教材の原資料（18件）
+## 教材の原資料（19件）
 
 ### doc:2026-10-30-01
 
@@ -31218,3 +31610,179 @@ CHAPTER 07
   - メモ: 補足：intern's はここでは intern is の短縮形。organized は整理整頓ができる・段取りがよい。9枚目に英文があり、10枚目は同じ和訳で英文が伏せられた表示のため同じ教材として整理。
 
 出典: docs/lesson-notes/2026-11-27-01.md / Speak画像：服装・嫌いなこと・実感・人柄（9項目）
+
+### doc:2026-11-30-01
+
+
+
+# Speak等の画像：天気・感想・季節・予定変更と復習（36項目）
+
+追加日: 2026-11-30 / 教材の日付: 記載なし
+
+出典: 2026-11-30受領の画像39枚（10枚・10枚・10枚・9枚）。It's a good time to visit.、スキー、キャンプの重複画像3枚を整理して36項目にした。英文・和訳を転記し、説明は補足。No need to apologize. I understand. は英文のみのため補足訳を明記。過去に提出済みの表現は既存IDを再利用して今回の提出記録を残す。画面端の不完全・伏せ字の別カードや端末表示は教材にしない。教材自体の日付は記載なし。
+
+英文は画像から転記。和訳・説明は画像の内容を基に、未記載部分を補っています。
+
+## 天気・お願い・料金
+
+- **At the beach, it's 80 degrees out today.**
+  - 和訳: 今日、ビーチは外気温が80度です。
+  - メモ: 補足：at the beach はビーチで。out は屋外のこと。画像には温度の単位がないが、米国式の気温表現なら華氏80°F（約26.7°C）と考えられる。原文の80度は保持。
+
+- **Can I have some hand sanitizer, please?**
+  - 和訳: 手指消毒液を少しいただけますか？
+  - メモ: 補足：Can I have ... , please? は丁寧に何かを求める表現。hand sanitizer は手指消毒液で、some はここでは少量・いくらかを表す。
+
+- **Her monthly gym fee is sixty dollars.**
+  - 和訳: 彼女の月々のジム代は60ドルです。
+  - メモ: 補足：monthly は月々の。gym fee はジムの会費。sixty dollars は60ドル。
+
+## 場所の確認・感想
+
+- **Is that the conference room?**
+  - 和訳: あれが会議室ですか？
+  - メモ: 補足：Is that ...? で離れた場所・物を確認する。conference room は会議室。
+
+- **How was the weather?**
+  - 和訳: 天気はどうでしたか？
+  - メモ: 補足：How was ...? は過去の様子や感想をたずねる形。weather は天気。
+
+- **How was the food?**
+  - 和訳: 食べ物はどうでしたか？
+  - メモ: 補足：How was the food? は食べた料理の感想などをたずねる。food はここでは食べ物・料理全体。
+
+- **No need to apologize. I understand.**
+  - 和訳: 謝る必要はありません。事情は分かっています。
+  - メモ: 補足訳：画像には英文のみで、和訳は補ったもの。補足：No need to ... は There is no need to ... を短くした形で、〜する必要はない。I understand は相手の事情や気持ちを理解しているという応答。
+
+- **Did you try the hotpot?**
+  - 和訳: 鍋料理は試しましたか？
+  - メモ: 補足：Did you＋動詞の原形で過去の行動をたずねる。try はここでは食べてみる。hotpot は原画像の1語表記を保持し、和訳に沿って鍋料理の意味。
+
+- **How was it?**
+  - 和訳: どうでしたか？
+  - メモ: 補足：過去の体験や出来事について感想をたずねる。it が指す内容は前の会話による。
+
+## 季節・おすすめ
+
+- **It's a good time to visit.**
+  - 和訳: 訪れるのにいい時期ですよ。
+  - メモ: 補足：a good time to＋動詞で、〜するのによい時期・機会。1組目10枚目と2組目1枚目は同じ教材の重複画像。
+
+- **The best time for skiing is in winter.**
+  - 和訳: スキーをするのに最適な時期は冬です。
+  - メモ: 補足：the best time for＋名詞・動名詞で、〜に最適な時期。季節には in を使う。2組目2・3枚目は同じ英文・和訳のため1項目に整理。
+
+- **The best time for hot springs is in winter.**
+  - 和訳: 温泉に入るのに最適な時期は冬です。
+  - メモ: 補足：hot springs は温泉。原文を保持し、画像の和訳に合わせて温泉に入るのによい時期を表す。
+
+- **The camping spots are the best in fall.**
+  - 和訳: キャンプ場は秋が一番ですよ。
+  - メモ: 補足：camping spots はキャンプをする場所。fall は米語で秋（autumn ともいう）。2組目5・6枚目は重複画像として整理。
+
+- **The flowers are the best.**
+  - 和訳: 花が一番ですよ。
+  - メモ: 補足：the best は最もよい・最高。比較対象や具体的な季節はこの文だけでは特定できないため補っていない。
+
+## けが・体調
+
+- **He tore something in his hamstring sprinting yesterday.**
+  - 和訳: 彼は昨日、全力疾走してハムストリングのどこかを痛めた。
+  - メモ: 補足：tore は tear（裂く・損傷する）の過去形。hamstring は太ももの裏側の筋肉群を指す語。sprinting はここでは全力疾走しているときに。具体的な損傷部位は原文だけでは特定できない。
+
+## お金・服装
+
+- **I won't lend him money ever again.**
+  - 和訳: 私はもう二度と彼にお金を貸しません。
+  - メモ: 補足：won't は will not。not ... ever again は二度と〜しないという強い否定。lend 人 money は人にお金を貸す。
+
+- **How's this T-shirt with these jeans?**
+  - 和訳: このＴシャツ、これらのジーンズと合わせてどう？
+  - メモ: 補足：How's は How is。with these jeans はこのジーンズと組み合わせて、という意味。服装の組み合わせについて意見を求める。
+
+## 過去の習慣・懐かしさ
+
+- **I used to love going out.**
+  - 和訳: 昔は外出するのが大好きでした。
+  - メモ: 補足：love going out は外出することが大好き。used to love は昔そうだったという意味。
+
+- **I used to party all night.**
+  - 和訳: 昔は一晩中パーティをしていました。
+  - メモ: 補足：party はここでは動詞。all night は一晩中。
+
+- **But not anymore!**
+  - 和訳: でも、今は違います！
+  - メモ: 補足：not anymore はもう〜ない。前の文の内容を受け、現在はそうではないことを表す。
+
+- **I used to stay up all night.**
+  - 和訳: 私は昔はよく徹夜してました。
+  - メモ: 補足：stay up は寝ずに起きていること。stay up all night で徹夜する。stay in（家で過ごす）とは意味が異なる。
+
+- **I used to go to the gym every day.**
+  - 和訳: 私は昔は毎日ジムに通っていました。
+  - メモ: 補足：used to go は以前よく行っていたという習慣。every day は毎日。
+
+- **You used to be strong.**
+  - 和訳: あなたは昔は強かったです
+  - メモ: 補足：used to be＋形容詞で昔の状態を表す。strong は強い。
+
+- **I used to be young.**
+  - 和訳: 私は昔は若かったです。
+  - メモ: 補足：used to be young は昔は若かったという意味。be の後ろに形容詞 young を置く。
+
+- **I miss the good old days.**
+  - 和訳: 懐かしい昔の日々が恋しいです。
+  - メモ: 補足：miss はここでは恋しく思う。the good old days は懐かしい昔のよい日々。
+
+## 誘い
+
+- **Okay, how about going to a movie together?**
+  - 和訳: じゃあ、一緒に映画を見に行くのはどう？
+  - メモ: 補足：How about＋動名詞で提案する。together は一緒に。
+
+- **Wanna have a picnic together?**
+  - 和訳: 一緒にピクニックをしませんか？
+  - メモ: 補足：Wanna は want to のくだけた表記・発音。この誘いでは Do you want to ...? に相当するカジュアルな形。have a picnic はピクニックをする。
+
+## 中止・予定変更
+
+- **Tonight's flight is cancelled, so we are driving.**
+  - 和訳: 今夜の便は欠航なので、私たちは車で向かいます。
+  - メモ: 補足：Tonight's flight は今夜の便で、's はここでは所有格。be cancelled は中止・欠航になること。so はそのため。are driving はこの文脈では車で向かう予定を示す。原画像の cancelled のつづりを保持。
+
+- **Her doctor appointment is cancelled without notice.**
+  - 和訳: 彼女の診察の予約は、何の連絡もなくキャンセルされました。
+  - メモ: 補足：doctor appointment は診察の予約（doctor's appointment とも表す）。without notice は予告・連絡なしに。英文の is cancelled と画像の過去形の和訳は、どちらも原文どおり保持。
+
+- **The concert is cancelled due to bad weather.**
+  - 和訳: 悪天候のため、コンサートは中止になりました。
+  - メモ: 補足：due to＋名詞で〜が原因で。bad weather は悪天候。英文の is cancelled と画像の和訳の時制はそのまま保持。
+
+## 仕事・人柄・実感
+
+- **I started freelancing two years ago.**
+  - 和訳: 私は2年前にフリーランスを始めました。
+  - メモ: 補足：start＋動名詞で〜し始める。freelancing はフリーランスとして働くこと。two years ago は2年前。
+
+- **That new intern's really organized.**
+  - 和訳: あの新しいインターン、本当に整理整頓ができてるね。
+  - メモ: 補足：intern's はここでは intern is の短縮形。organized は整理整頓ができる・段取りがよい。11月27日にも提出された教材で、既存のIDを再利用。
+
+- **Our neighbor's really generous.**
+  - 和訳: うちの隣人は本当に気前がいい。
+  - メモ: 補足：neighbor's はここでは neighbor is の短縮形で、所有を表す形ではない。generous は気前がよい。
+
+- **She heard the news, and she felt it.**
+  - 和訳: 彼女はその知らせを聞き、そしてそれを実感した。
+  - メモ: 補足：heard は hear、felt は feel の過去形。it の内容はこの画像だけでは特定できないので原文・和訳を保持。
+
+- **We saw the results, and we felt it.**
+  - 和訳: 私たちは結果を見て、それを実感しました。
+  - メモ: 補足：saw は see、felt は feel の過去形。it が具体的に何を指すかは前後の文脈によるため、感情などを推測して補っていない。
+
+- **We hate getting stuck in traffic.**
+  - 和訳: 私たちは渋滞に巻き込まれるのが嫌いです。
+  - メモ: 補足：hate＋動名詞で〜するのが嫌い。get stuck in traffic は渋滞で動けなくなること。
+
+出典: docs/lesson-notes/2026-11-30-01.md / Speak等の画像：天気・感想・季節・予定変更と復習（36項目）

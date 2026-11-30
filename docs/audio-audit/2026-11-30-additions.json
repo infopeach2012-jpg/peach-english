@@ -1,0 +1,53 @@
+{
+  "checked_on": "2026-11-30",
+  "batches": [
+    {
+      "id": "2026-11-30-01",
+      "added": 20,
+      "reused": 16,
+      "total_notes": 1458
+    }
+  ],
+  "english_engine": "Kokoro v1.0 / af_sarah",
+  "new_english_files": 100,
+  "new_japanese_files": 20,
+  "english": {
+    "source_text_count": 3369,
+    "index_count": 16845,
+    "file_count": 16845,
+    "decoded_files": 16845,
+    "groups": {
+      "p": 1686,
+      "n": 1458,
+      "d": 86,
+      "r": 69,
+      "s": 24,
+      "patterns": 40,
+      "freetalk": 6
+    },
+    "problems": [],
+    "duration_warnings": [],
+    "edge_warnings": [],
+    "sample_rates": [
+      24000
+    ],
+    "peak_dbfs_max": -3.26557905897491
+  },
+  "japanese": {
+    "engine": "Open JTalk (pyopenjtalk 0.4.1)",
+    "voice": "MMDAgent Mei normal",
+    "source_translations": 3343,
+    "index_count": 3343,
+    "file_count": 3343,
+    "decoded_files": 3343,
+    "problems": [],
+    "duration_seconds": 11678.7,
+    "peak_dbfs_max": -3.966060072094264,
+    "sample_rates": [
+      24000
+    ],
+    "initial_generation_on": "2026-11-08",
+    "new_audio_generated_on": "2026-11-30"
+  },
+  "scope": "音声の全件機械検査。全件を人が試聴したという意味ではありません。既存音声・教材ID・提出履歴を保持。"
+}

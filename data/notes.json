@@ -10378,5 +10378,165 @@
   "ja": "あの新しいインターン、本当に整理整頓ができてるね。",
   "note": "補足：intern's はここでは intern is の短縮形。organized は整理整頓ができる・段取りがよい。9枚目に英文があり、10枚目は同じ和訳で英文が伏せられた表示のため同じ教材として整理。",
   "source_batch": "2026-11-27-01"
+ },
+ {
+  "id": 1439,
+  "date": "2026/11/30",
+  "en": "At the beach, it's 80 degrees out today.",
+  "ja": "今日、ビーチは外気温が80度です。",
+  "note": "補足：at the beach はビーチで。out は屋外のこと。画像には温度の単位がないが、米国式の気温表現なら華氏80°F（約26.7°C）と考えられる。原文の80度は保持。",
+  "source_batch": "2026-11-30-01"
+ },
+ {
+  "id": 1440,
+  "date": "2026/11/30",
+  "en": "Can I have some hand sanitizer, please?",
+  "ja": "手指消毒液を少しいただけますか？",
+  "note": "補足：Can I have ... , please? は丁寧に何かを求める表現。hand sanitizer は手指消毒液で、some はここでは少量・いくらかを表す。",
+  "source_batch": "2026-11-30-01"
+ },
+ {
+  "id": 1441,
+  "date": "2026/11/30",
+  "en": "Her monthly gym fee is sixty dollars.",
+  "ja": "彼女の月々のジム代は60ドルです。",
+  "note": "補足：monthly は月々の。gym fee はジムの会費。sixty dollars は60ドル。",
+  "source_batch": "2026-11-30-01"
+ },
+ {
+  "id": 1442,
+  "date": "2026/11/30",
+  "en": "Is that the conference room?",
+  "ja": "あれが会議室ですか？",
+  "note": "補足：Is that ...? で離れた場所・物を確認する。conference room は会議室。",
+  "source_batch": "2026-11-30-01"
+ },
+ {
+  "id": 1443,
+  "date": "2026/11/30",
+  "en": "How was the weather?",
+  "ja": "天気はどうでしたか？",
+  "note": "補足：How was ...? は過去の様子や感想をたずねる形。weather は天気。",
+  "source_batch": "2026-11-30-01"
+ },
+ {
+  "id": 1444,
+  "date": "2026/11/30",
+  "en": "How was the food?",
+  "ja": "食べ物はどうでしたか？",
+  "note": "補足：How was the food? は食べた料理の感想などをたずねる。food はここでは食べ物・料理全体。",
+  "source_batch": "2026-11-30-01"
+ },
+ {
+  "id": 1445,
+  "date": "2026/11/30",
+  "en": "No need to apologize. I understand.",
+  "ja": "謝る必要はありません。事情は分かっています。",
+  "note": "補足訳：画像には英文のみで、和訳は補ったもの。補足：No need to ... は There is no need to ... を短くした形で、〜する必要はない。I understand は相手の事情や気持ちを理解しているという応答。",
+  "source_batch": "2026-11-30-01"
+ },
+ {
+  "id": 1446,
+  "date": "2026/11/30",
+  "en": "Did you try the hotpot?",
+  "ja": "鍋料理は試しましたか？",
+  "note": "補足：Did you＋動詞の原形で過去の行動をたずねる。try はここでは食べてみる。hotpot は原画像の1語表記を保持し、和訳に沿って鍋料理の意味。",
+  "source_batch": "2026-11-30-01"
+ },
+ {
+  "id": 1447,
+  "date": "2026/11/30",
+  "en": "How was it?",
+  "ja": "どうでしたか？",
+  "note": "補足：過去の体験や出来事について感想をたずねる。it が指す内容は前の会話による。",
+  "source_batch": "2026-11-30-01"
+ },
+ {
+  "id": 1448,
+  "date": "2026/11/30",
+  "en": "It's a good time to visit.",
+  "ja": "訪れるのにいい時期ですよ。",
+  "note": "補足：a good time to＋動詞で、〜するのによい時期・機会。1組目10枚目と2組目1枚目は同じ教材の重複画像。",
+  "source_batch": "2026-11-30-01"
+ },
+ {
+  "id": 1449,
+  "date": "2026/11/30",
+  "en": "The best time for skiing is in winter.",
+  "ja": "スキーをするのに最適な時期は冬です。",
+  "note": "補足：the best time for＋名詞・動名詞で、〜に最適な時期。季節には in を使う。2組目2・3枚目は同じ英文・和訳のため1項目に整理。",
+  "source_batch": "2026-11-30-01"
+ },
+ {
+  "id": 1450,
+  "date": "2026/11/30",
+  "en": "The best time for hot springs is in winter.",
+  "ja": "温泉に入るのに最適な時期は冬です。",
+  "note": "補足：hot springs は温泉。原文を保持し、画像の和訳に合わせて温泉に入るのによい時期を表す。",
+  "source_batch": "2026-11-30-01"
+ },
+ {
+  "id": 1451,
+  "date": "2026/11/30",
+  "en": "The camping spots are the best in fall.",
+  "ja": "キャンプ場は秋が一番ですよ。",
+  "note": "補足：camping spots はキャンプをする場所。fall は米語で秋（autumn ともいう）。2組目5・6枚目は重複画像として整理。",
+  "source_batch": "2026-11-30-01"
+ },
+ {
+  "id": 1452,
+  "date": "2026/11/30",
+  "en": "The flowers are the best.",
+  "ja": "花が一番ですよ。",
+  "note": "補足：the best は最もよい・最高。比較対象や具体的な季節はこの文だけでは特定できないため補っていない。",
+  "source_batch": "2026-11-30-01"
+ },
+ {
+  "id": 1453,
+  "date": "2026/11/30",
+  "en": "He tore something in his hamstring sprinting yesterday.",
+  "ja": "彼は昨日、全力疾走してハムストリングのどこかを痛めた。",
+  "note": "補足：tore は tear（裂く・損傷する）の過去形。hamstring は太ももの裏側の筋肉群を指す語。sprinting はここでは全力疾走しているときに。具体的な損傷部位は原文だけでは特定できない。",
+  "source_batch": "2026-11-30-01"
+ },
+ {
+  "id": 1454,
+  "date": "2026/11/30",
+  "en": "Wanna have a picnic together?",
+  "ja": "一緒にピクニックをしませんか？",
+  "note": "補足：Wanna は want to のくだけた表記・発音。この誘いでは Do you want to ...? に相当するカジュアルな形。have a picnic はピクニックをする。",
+  "source_batch": "2026-11-30-01"
+ },
+ {
+  "id": 1455,
+  "date": "2026/11/30",
+  "en": "Tonight's flight is cancelled, so we are driving.",
+  "ja": "今夜の便は欠航なので、私たちは車で向かいます。",
+  "note": "補足：Tonight's flight は今夜の便で、's はここでは所有格。be cancelled は中止・欠航になること。so はそのため。are driving はこの文脈では車で向かう予定を示す。原画像の cancelled のつづりを保持。",
+  "source_batch": "2026-11-30-01"
+ },
+ {
+  "id": 1456,
+  "date": "2026/11/30",
+  "en": "Her doctor appointment is cancelled without notice.",
+  "ja": "彼女の診察の予約は、何の連絡もなくキャンセルされました。",
+  "note": "補足：doctor appointment は診察の予約（doctor's appointment とも表す）。without notice は予告・連絡なしに。英文の is cancelled と画像の過去形の和訳は、どちらも原文どおり保持。",
+  "source_batch": "2026-11-30-01"
+ },
+ {
+  "id": 1457,
+  "date": "2026/11/30",
+  "en": "The concert is cancelled due to bad weather.",
+  "ja": "悪天候のため、コンサートは中止になりました。",
+  "note": "補足：due to＋名詞で〜が原因で。bad weather は悪天候。英文の is cancelled と画像の和訳の時制はそのまま保持。",
+  "source_batch": "2026-11-30-01"
+ },
+ {
+  "id": 1458,
+  "date": "2026/11/30",
+  "en": "I started freelancing two years ago.",
+  "ja": "私は2年前にフリーランスを始めました。",
+  "note": "補足：start＋動名詞で〜し始める。freelancing はフリーランスとして働くこと。two years ago は2年前。",
+  "source_batch": "2026-11-30-01"
  }
 ]
