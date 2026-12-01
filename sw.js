@@ -1,5 +1,5 @@
 /* sw.js — Service Worker（オフライン対応・アプリシェルキャッシュ） */
-const CACHE = 'speak-studio-v62';
+const CACHE = 'speak-studio-v63';
 const ASSETS = [
   './',
   './index.html',
