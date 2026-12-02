@@ -32,7 +32,8 @@ def norm(s):
     # select either Unicode mapping. Preserve source HTML, normalize for checking.
     return re.sub(r"\s+", "", s).replace("\u00ad", "").replace("\u200b", "").replace("～", "〜")
 def date_of(s):
-    return s.replace("/", "-")
+    match=re.match(r"^(\d{4})[/-](\d{1,2})[/-](\d{1,2})",s)
+    return f"{match[1]}-{int(match[2]):02}-{int(match[3]):02}" if match else s
 def md(s):
     return f"{int(s[5:7])}月{int(s[8:10])}日"
 def digest(b):
@@ -131,11 +132,11 @@ li {margin:1.5mm 0;}
 .question {break-inside:avoid;margin:0 0 5mm;padding-bottom:2.5mm;border-bottom:0.5pt solid #d4dfdf;}
 .question .q {font-size:10.5pt;margin:0 0 3mm;line-height:1.65;}
 .write {font-size:9pt;color:#63767b;letter-spacing:1px;}
-.answer {break-inside:avoid;display:flex;gap:3mm;margin-bottom:3mm;padding-bottom:3mm;border-bottom:0.5pt solid #d4dfdf;}
+.answer {break-inside:avoid;display:flex;gap:3mm;margin-bottom:2mm;padding-bottom:2mm;border-bottom:0.5pt solid #d4dfdf;}
 .answer .num {width:6mm;flex-shrink:0;color:var(--accent);font-weight:700;}
 .answer .body {flex:1;}
 .answer strong {font-size:10.7pt;color:var(--accent);}
-.answer p {font-size:9.2pt;margin:1mm 0 0;}
+.answer p {font-size:9pt;line-height:1.45;margin:1mm 0 0;}
 .appendix-intro {margin-bottom:5mm;}
 .date-group {font-size:13pt;background:#203941;color:white;padding:2.5mm 3.5mm;margin:6mm 0 4mm;}
 .entry {break-inside:avoid;margin:0 0 4mm;padding:0 0 4mm;border-bottom:0.6pt solid #d0dddd;}
@@ -148,7 +149,8 @@ li {margin:1.5mm 0;}
 .entry.long {break-inside:auto;}
 .entry.long .en {break-after:avoid;}
 .scope {background:#f3f6f6;padding:3mm 4mm;margin:4mm 0;font-size:8.8pt;line-height:1.8;}
-.source-table {font-size:8.7pt;}
+.source-table {font-size:8.4pt;line-height:1.45;}
+.source-table th,.source-table td {padding:1.3mm 2.7mm;}
 """
 
 def ref_links(keys):
@@ -170,8 +172,7 @@ def block_html(block, records):
 def build_html(m, entries, bs):
     month=m["month"]; number=int(month[-2:]); rec={r["key"]:r for r in entries}
     parts=[f'<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>2026年{H(m["title"])}</title><meta name="author" content="Speak Studio"><meta name="description" content="月別の英語学習要点・練習問題・英文と和訳の全件一覧"><style>:root{{--accent:{m["accent"]};}}{CSS}</style></head><body>']
-    parts.append(f'<p class="book-name">2026年{number}月  /  英語学習まとめ</p>')
-    parts.append(f'<section class="cover"><div class="cover-band"></div><div class="eyebrow">SPEAK STUDIO / 2026 MONTHLY REVIEW</div><div class="month-number">{number:02d}</div><h1>{number}月の<br>英語学習まとめ</h1><div class="tagline">{H(m["tagline"])}</div><p class="description">{H(m["overview"])}</p><div class="cover-stats"><div class="stat"><strong>{len(entries)}</strong><span>収録項目</span></div><div class="stat"><strong>{len(m["chapters"])}</strong><span>要点のテーマ</span></div><div class="stat"><strong>{len(m["exercises"])}</strong><span>確認問題・解答付き</span></div></div><p class="small">要点を読む → 自分で答える → 元の記録で確かめる</p><div class="cover-bottom">{H(m["dates"])}<br>対象：2026年{number}月の保存済み教材 ／ 作成：2026年12月2日<br>英文・和訳・学習メモを、出典の教材IDとともに収録</div></section>')
+    parts.append(f'<section class="cover"><p class="book-name">2026年{number}月  /  英語学習まとめ</p><div class="cover-band"></div><div class="eyebrow">SPEAK STUDIO / 2026 MONTHLY REVIEW</div><div class="month-number">{number:02d}</div><h1>{number}月の<br>英語学習まとめ</h1><div class="tagline">{H(m["tagline"])}</div><p class="description">{H(m["overview"])}</p><div class="cover-stats"><div class="stat"><strong>{len(entries)}</strong><span>収録項目</span></div><div class="stat"><strong>{len(m["chapters"])}</strong><span>要点のテーマ</span></div><div class="stat"><strong>{len(m["exercises"])}</strong><span>確認問題・解答付き</span></div></div><p class="small">要点を読む → 自分で答える → 元の記録で確かめる</p><div class="cover-bottom">{H(m["dates"])}<br>対象：2026年{number}月の保存済み教材 ／ 作成：2026年12月2日<br>英文・和訳・学習メモを、出典の教材IDとともに収録</div></section>')
     parts.append(f'<section class="chapter" id="guide"><div class="chapter-no">READING GUIDE</div><h1>この冊子の使い方</h1><p class="lead">先に要点をつかみ、間違えたところを元の記録で確認しましょう。</p><h3>今月の到達目標</h3><ul>'+''.join(f'<li>{H(x)}</li>' for x in m["goals"])+'</ul><h3>目次</h3><ul class="toc">')
     for i,c in enumerate(m["chapters"],1):
         parts.append(f'<li><a href="#chapter-{i}"><span class="label">{i:02d}</span>{H(c["title"])}</a></li>')
@@ -249,7 +250,7 @@ def upload_review_blob(path):
     token=os.environ.get("GITHUB_TOKEN")
     if not token: return None
     repo=os.environ["GITHUB_REPOSITORY"]
-    data=json.dumps({"content":base64.b64encode(path.read_bytes()).decode(),"encoding":"base64"}).encode()
+    data=json.dumps({"content":"data:image/png;base64,"+base64.b64encode(path.read_bytes()).decode(),"encoding":"utf-8"}).encode()
     req=urllib.request.Request(f"https://api.github.com/repos/{repo}/git/blobs",data=data,headers={"Authorization":f"Bearer {token}","Accept":"application/vnd.github+json","Content-Type":"application/json","X-GitHub-Api-Version":"2022-11-28"})
     with urllib.request.urlopen(req,timeout=60) as response:
         return json.load(response)["sha"]
@@ -257,7 +258,7 @@ def upload_review_blob(path):
 def check_pdf(path, m, entries, required):
     doc=fitz.open(path)
     assert len(doc)>5
-    assert all(len(p.get_text().strip())>20 for p in doc), "Blank page"
+    assert all(len(p.get_text(clip=fitz.Rect(0,48,p.rect.width,p.rect.height-48)).strip())>20 for p in doc), "Blank body page"
     text="\n".join(p.get_text(sort=True) for p in doc)
     compact=norm(text)
     assert "\ufffd" not in text, "Replacement glyph"
