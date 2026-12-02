@@ -28,7 +28,9 @@ batches = sources["data/note_batches.json"]
 by_key = {f"n{x['id']}":x for x in notes} | {f"p{x['id']}":x for x in phrases}
 H = lambda s: html.escape(str(s), quote=True)
 def norm(s):
-    return re.sub(r"\s+", "", s).replace("\u00ad", "").replace("\u200b", "")
+    # Noto CJK shares a glyph for U+FF5E and U+301C; PDF extraction may
+    # select either Unicode mapping. Preserve source HTML, normalize for checking.
+    return re.sub(r"\s+", "", s).replace("\u00ad", "").replace("\u200b", "").replace("～", "〜")
 def date_of(s):
     return s.replace("/", "-")
 def md(s):
