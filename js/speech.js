@@ -121,6 +121,16 @@
       const res = await fetch((base || 'audio/') + 'audio_index.json?v=' + Date.now(), { cache: 'no-store' });
       if (!res.ok) return false;
       clipIndex = await res.json();
+      // Apply the requested voice upgrade once, after its files are available.
+      // Later explicit device-voice choices, playback speed and progress survive.
+      if (Object.values(clipIndex).some(file => typeof file === 'string' && file.startsWith('clips/natural-v1/'))) {
+        try {
+          if (localStorage.getItem('speak.naturalVoice.v1') !== '1') {
+            setSource('clip');
+            localStorage.setItem('speak.naturalVoice.v1', '1');
+          }
+        } catch (_) {}
+      }
       return true;
     } catch (e) { return false; }
     finally { await japanese; }
@@ -333,6 +343,9 @@
     const epoch = speechEpoch;
     const fallback = (ok, options) => {
       if (ok || epoch !== speechEpoch) return true;
+      // Keep a download error visible; silently changing voices sounds like a
+      // regression and can also hang Safari after asynchronous media playback.
+      if (hasClip(opts.key || clipKeyFor(text))) return false;
       return speakTts(text, options || opts);
     };
     const start = () => {

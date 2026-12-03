@@ -1,8 +1,7 @@
 """Build/audit Japanese translations for media playback without device TTS.
 
-Requires pyopenjtalk, numpy, soundfile and FFmpeg. Open JTalk's dictionary must
-already be installed (pyopenjtalk downloads its official dictionary on first use).
-Japanese: Open JTalk / MMDAgent Mei, 24 kHz mono MP3, 112 kbps, peak -4 dBFS.
+Requires kokoro-onnx==0.6.1, misaki[ja]==0.9.4, UniDic and FFmpeg.
+Japanese: Kokoro v1.0 / jf_alpha, 24 kHz mono MP3, 96 kbps, peak -4 dBFS.
 Existing content-addressed recordings are preserved; failures never create silence.
 """
 import argparse
@@ -48,36 +47,6 @@ def source_translations():
     return texts
 
 
-def filename(normalized):
-    return 'ja/' + hashlib.sha256(normalized.encode()).hexdigest()[:24]
-
-
-def generate(item):
-    import pyopenjtalk
-    normalized, text = item
-    relative = filename(normalized)
-    target = ROOT / 'audio' / (relative + '.mp3')
-    if target.is_file():
-        scan(relative)
-        return normalized, relative
-    audio, sr = pyopenjtalk.tts(text, speed=1.0)
-    audio = np.asarray(audio, dtype=np.float32)
-    if not len(audio) or not np.isfinite(audio).all() or np.max(np.abs(audio)) < .00001:
-        raise ValueError('Invalid Japanese synthesis: ' + text)
-    audio *= 10 ** (-4 / 20) / float(np.max(np.abs(audio)))
-    with tempfile.TemporaryDirectory(prefix='.ja-', dir=ROOT / 'audio') as tmp:
-        wav = Path(tmp) / 'speech.wav'; mp3 = Path(tmp) / 'speech.mp3'
-        sf.write(wav, audio, sr)
-        subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-threads', '1',
-                        '-i', str(wav), '-filter_threads', '1', '-af', 'alimiter=limit=0.9:level=0',
-                        '-ac', '1', '-ar', '24000', '-c:a', 'libmp3lame', '-b:a', '112k',
-                        '-metadata', 'artist=MMDAgent Project Team / Mei voice',
-                        '-metadata', 'comment=Voice: CC BY 3.0; see audio/ja/README.md', str(mp3)], check=True)
-        mp3.replace(target)
-    scan(relative)
-    return normalized, relative
-
-
 def save(index):
     temp = INDEX.with_suffix('.tmp.json')
     temp.write_text(json.dumps(index, ensure_ascii=False, separators=(',', ':')) + '\n')
@@ -97,7 +66,7 @@ def audit(texts, index, report):
                 if value['sample_rate'] != 24000: problems.append({'sample_rate': value['file']})
                 if value['edge_peak'] > .01: problems.append({'edge_peak': value['file']})
             except Exception as e: problems.append({'file': tasks[task], 'error': str(e)})
-    actual = {str(p.relative_to(ROOT / 'audio').with_suffix('')) for p in (ROOT / 'audio/ja').glob('*.mp3')}
+    actual = {str(p.relative_to(ROOT / 'audio').with_suffix('')) for p in (ROOT / 'audio/ja').rglob('*.mp3')}
     for file in sorted(actual - set(files)): problems.append({'unindexed_file': file})
     result = {'engine': index['engine'], 'voice': index['voice'], 'generated_on': index['generated_on'],
               'source_translations': len(texts), 'index_count': len(clips), 'file_count': len(files),
@@ -113,25 +82,21 @@ def audit(texts, index, report):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--workers', type=int, default=2)
+    ap.add_argument('--workers', type=int, default=2, help='Compatibility option; generation uses one model process')
+    ap.add_argument('--model-dir', type=Path, default=ROOT / 'work/models')
     ap.add_argument('--audit-only', action='store_true')
     ap.add_argument('--report', type=Path, default=ROOT / 'work/japanese-audio-audit.json')
     args = ap.parse_args()
     texts = source_translations()
-    index = json.loads(INDEX.read_text()) if INDEX.exists() else {
-        'version': 1, 'engine': 'Open JTalk (pyopenjtalk 0.4.1)', 'voice': 'MMDAgent Mei normal',
-        'generated_on': datetime.date.today().isoformat(), 'clips': {}}
+    if not INDEX.exists():
+        save({'version':2,'engine':'Kokoro v1.0 (kokoro-onnx 0.6.1)','voice':'jf_alpha',
+              'generated_on':datetime.date.today().isoformat(),'clips':{}})
     if not args.audit_only:
-        pending = [(key, text) for key, text in texts.items()
-                   if key not in index['clips'] or not (ROOT / 'audio' / (index['clips'][key] + '.mp3')).is_file()]
-        (ROOT / 'audio/ja').mkdir(parents=True, exist_ok=True)
-        print(f'Generating {len(pending)} Japanese recordings', flush=True)
-        with concurrent.futures.ProcessPoolExecutor(max_workers=args.workers) as pool:
-            for i, (text, file) in enumerate(pool.map(generate, pending), 1):
-                index['clips'][text] = file
-                if i % 25 == 0 or i == len(pending):
-                    save(index); print(f'{i}/{len(pending)} complete', flush=True)
-        if not INDEX.exists(): save(index)
+        # Lazy import avoids a cycle: the generator uses source_translations.
+        from generate_natural_audio import install_missing
+        (ROOT / 'work').mkdir(exist_ok=True)
+        install_missing('ja', args.model_dir)
+    index = json.loads(INDEX.read_text())
     audit(texts, index, args.report)
 
 

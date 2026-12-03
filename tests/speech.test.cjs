@@ -5,7 +5,7 @@ const vm = require('node:vm');
 const code = fs.readFileSync('js/speech.js', 'utf8');
 const tick = () => new Promise(r => setImmediate(r));
 
-function setup({ sessionAPI = true, recording = false, storage = new Map(), synthesis = true } = {}) {
+function setup({ sessionAPI = true, recording = false, storage = new Map(), synthesis = true, natural = false } = {}) {
   const state = { contexts: [], media: [], spoken: [], recognizers: [], fetches: [], events: [], timers: [], mode: 'auto' };
   class Audio {
     constructor() { this.events = {}; this.paused = true; this.currentTime = 0; this.readyState = 4; this.dataset = {}; state.media.push(this); }
@@ -41,6 +41,9 @@ function setup({ sessionAPI = true, recording = false, storage = new Map(), synt
     resume() { this.paused = false; },
   };
   const index = { p1: 'clips/p1', 'p1@gentle': 'clips/p1_gentle', 'p1@slow': 'clips/p1_slow', 'p1@faster': 'clips/p1_faster', 'p1@fast': 'clips/p1_fast', legacy: ['legacy', 0, 1] };
+  if (natural) for (const key of Object.keys(index)) {
+    if (typeof index[key] === 'string') index[key] = index[key].replace('clips/', 'clips/natural-v1/');
+  }
   const navigator = { userAgent: 'iPad', platform: 'MacIntel', maxTouchPoints: 5 };
   if (sessionAPI) navigator.audioSession = { get type() { return state.mode; }, set type(v) { state.mode = v; } };
   const sandbox = { Audio, SpeechSynthesisUtterance: class { constructor(text) { this.text = text; } }, URL,
@@ -230,4 +233,44 @@ test('cancelling Japanese playback resolves without starting another voice', asy
   const pending = speech.speak('こんにちは', { lang: 'ja' }); await tick();
   speech.stopSpeaking(); assert.equal(await pending, true);
   assert.equal(state.media[0].paused, true); assert.equal(state.spoken.length, 0);
+});
+
+
+test('natural voice upgrade selects the new voice once and preserves saved learning settings', async () => {
+  const progress = JSON.stringify({xp:123, favorites:{p1555:true}});
+  const storage = new Map([['speak.voiceSource','device'], ['speak.playbackRate.v1','0.6'], ['speak.progress.v1',progress]]);
+  const first = setup({storage,natural:true}); await first.speech.loadClips();
+  assert.equal(first.speech.getSource(),'clip');
+  assert.equal(first.speech.getRate(),.6);
+  assert.equal(storage.get('speak.progress.v1'),progress);
+  first.speech.setSource('device');
+  const next = setup({storage,natural:true}); await next.speech.loadClips();
+  assert.equal(next.speech.getSource(),'device');
+  assert.equal(next.speech.getRate(),.6);
+  const legacyStorage = new Map([['speak.voiceSource','device']]);
+  const legacy = setup({storage:legacyStorage}); await legacy.speech.loadClips();
+  assert.equal(legacy.speech.getSource(),'device');
+  assert.equal(legacyStorage.has('speak.naturalVoice.v1'),false);
+});
+
+test('all natural-speed files and prefetches use the new URL with unmodified media speed', async () => {
+  const {speech,state}=setup({natural:true}); await speech.loadClips();
+  for(const [rate,suffix] of [[.6,'_gentle'],[.75,'_slow'],[1,''],[1.25,'_fast'],[1.5,'_faster']]){
+    speech.setRate(rate); const playing=speech.speak('Hello',{key:'p1'}); await tick();
+    assert.equal(state.media[0].src,'https://example.test/audio/clips/natural-v1/p1'+suffix+'.mp3');
+    assert.equal(state.media[0].playbackRate,1);
+    speech.prefetchClip('p1'); await tick();
+    assert.equal(state.fetches.at(-1),'audio/clips/natural-v1/p1'+suffix+'.mp3');
+    state.media[0].emit('ended'); assert.equal(await playing,true);
+  }
+  assert.equal(state.spoken.length,0);
+});
+
+test('failed English download pauses instead of unexpectedly reverting to a robotic device voice', async () => {
+  const {speech,state}=setup({natural:true}); await speech.loadClips();
+  for(const slow of [false,true]){
+    const pending=speech.speak('Hello',{key:'p1',slow});await tick();
+    state.media[0].emit('error');assert.equal(await pending,false);
+    assert.equal(state.spoken.length,0);assert.equal(state.media[0].paused,true);
+  }
 });

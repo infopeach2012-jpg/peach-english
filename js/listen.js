@@ -277,11 +277,11 @@
       <div class="mt-3 text-xs">
         <div class="text-gray-400 mb-1">声の種類</div>
         <div class="grid grid-cols-2 gap-1 bg-gray-100 rounded-xl p-1">
-          <button data-src="clip" class="ls-src rounded-lg py-2 font-bold ${src === 'clip' ? 'bg-white text-brand shadow-sm' : 'text-gray-500'}">作った音声</button>
+          <button data-src="clip" class="ls-src rounded-lg py-2 font-bold ${src === 'clip' ? 'bg-white text-brand shadow-sm' : 'text-gray-500'}">自然な声</button>
           <button data-src="device" class="ls-src rounded-lg py-2 font-bold ${src === 'device' ? 'bg-white text-brand shadow-sm' : 'text-gray-500'}">iPad の声</button>
         </div>
       </div>`;
-    if (src === 'clip' && window.Speech.clipsLoaded) return srcRow + `<div class="mt-2 text-xs text-gray-400">🎧 作った音声で再生します。無い文だけ端末の声になります。</div>`;
+    if (src === 'clip' && window.Speech.clipsLoaded) return srcRow + `<div class="mt-2 text-xs text-gray-400">🎧 英語・和訳を自然な声で再生します。未収録の文には端末の声を使います。</div>`;
     if (!vs.length) return srcRow;
     const good = vs.some((v) => v.score >= 20);
     return srcRow + `
@@ -298,7 +298,7 @@
   }
   function bindVoice(root) {
     root.querySelectorAll('.ls-src').forEach((b) => {
-      b.onclick = () => { stop(); window.Speech.setSource(b.dataset.src); window.App.toast(b.dataset.src === 'device' ? 'iPad の声にしました' : '作った音声にしました'); window.App.navigate('listen'); };
+      b.onclick = () => { stop(); window.Speech.setSource(b.dataset.src); window.App.toast(b.dataset.src === 'device' ? 'iPad の声にしました' : '自然な声にしました'); window.App.navigate('listen'); };
     });
     const sel = root.querySelector('#ls-voice');
     if (!sel) return;

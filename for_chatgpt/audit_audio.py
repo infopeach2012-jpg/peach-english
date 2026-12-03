@@ -63,7 +63,7 @@ def main():
         for future in concurrent.futures.as_completed(tasks):
             try: metrics[tasks[future]] = future.result()
             except Exception as e: problems.append({'file': tasks[future], 'error': str(e)})
-    actual = {str(f.relative_to(ROOT / 'audio').with_suffix('')) for f in (ROOT / 'audio/clips').glob('*.mp3')}
+    actual = {str(f.relative_to(ROOT / 'audio').with_suffix('')) for f in (ROOT / 'audio/clips').rglob('*.mp3')}
     for f in sorted(actual - set(files)): problems.append({'unindexed_file': f})
     duration_warnings = []
     for key in texts:
@@ -73,8 +73,9 @@ def main():
             if not suffix or index.get(key + suffix) not in metrics: continue
             duration = metrics[index[key + suffix]]['duration']
             error = duration - normal / speed
-            # Short atempo files have finite analysis-window/encoder padding.
-            if abs(error) > max(.16, normal / speed * .04):
+            # Native-rate synthesis can choose slightly different pauses.
+            native = index[key].startswith('clips/natural-v1/')
+            if abs(error) > max(.30 if native else .16, normal / speed * (.12 if native else .04)):
                 duration_warnings.append({'key': key + suffix, 'duration': round(duration, 4), 'expected': round(normal / speed, 4), 'error': round(error, 4)})
     edge_warnings = [m['file'] for m in metrics.values() if m['edge_peak'] > .01]
     groups = collections.Counter('patterns' if k.startswith('pt_') else 'freetalk' if k.startswith('ft_') else k[0] for k in texts)
@@ -84,7 +85,7 @@ def main():
               'peak_dbfs_max': max(m['peak_dbfs'] for m in metrics.values()),
               'metrics': metrics}
     Path(args.report).parent.mkdir(parents=True, exist_ok=True); Path(args.report).write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n')
-    print(json.dumps({k: v for k, v in result.items() if k != 'metrics'}, ensure_ascii=False), flush=True)
+    print(json.dumps({k: (len(v) if k.endswith('_warnings') else v) for k, v in result.items() if k != 'metrics'}, ensure_ascii=False), flush=True)
     if problems: raise SystemExit(1)
 
 if __name__ == '__main__': main()
