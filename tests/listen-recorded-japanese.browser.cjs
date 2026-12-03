@@ -43,7 +43,10 @@ const base = process.env.PEACH_BASE_URL || 'http://127.0.0.1:8017/';
       Store.content.phrases = [492, 523, 530].map(id => ({ ...Store.content.phrases.find(p => p.id === id), sit: 'shop' }));
       Store.content.dialogues = [];
     });
-    const expected = await page.evaluate(() => Store.content.phrases.flatMap(p => ['audio/clips/p' + p.id + '_slow.mp3', 'audio/' + Speech.japaneseClipFor(p.ja) + '.mp3']));
+    const expected = await page.evaluate(async () => {
+      const index = await (await fetch('audio/audio_index.json')).json();
+      return Store.content.phrases.flatMap(p => ['audio/' + index['p' + p.id + '@slow'] + '.mp3', 'audio/' + Speech.japaneseClipFor(p.ja) + '.mp3']);
+    });
     assert(expected.every(p => !p.includes('null')));
     await page.locator('[data-top="listen"]').click(); await page.locator('#ls-play').click();
     await page.waitForFunction(() => audit.ends.length >= 6, {}, { timeout: 60000 });
@@ -88,7 +91,7 @@ const base = process.env.PEACH_BASE_URL || 'http://127.0.0.1:8017/';
     assert.equal(await page.evaluate(() => audit.starts.length), leftCount);
     assert(await page.evaluate(() => audit.media.every(a => a.paused)));
     // A failed Japanese download pauses visibly, preserves the item, and can retry.
-    await context.route('**/audio/ja/*.mp3', r => r.fulfill({ status: 503, body: 'test unavailable' }));
+    await context.route('**/audio/ja/**/*.mp3', r => r.fulfill({ status: 503, body: 'test unavailable' }));
     await page.reload(); await page.waitForSelector('#notes-date'); await page.locator('#notes-q').fill('11月8日追加');
     await page.locator('#notes-listen').click();
     await page.waitForFunction(() => document.querySelector('#dr-status')?.textContent === '一時停止');
@@ -96,7 +99,7 @@ const base = process.env.PEACH_BASE_URL || 'http://127.0.0.1:8017/';
     assert.equal(await page.locator('#dr-en').textContent(), 'I use an AI system.');
     assert.equal(await page.evaluate(() => nativeCalls), 0);
     assert.equal(await page.locator('.sp-done').count(), 0);
-    await context.unroute('**/audio/ja/*.mp3');
+    await context.unroute('**/audio/ja/**/*.mp3');
     await page.locator('#dr-play').click(); await page.waitForSelector('.sp-done', { timeout: 15000 });
     // Native fallback is bounded even if a new/missing translation has no file.
     await page.locator('#dr-close').click();

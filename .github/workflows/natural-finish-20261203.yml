@@ -8,7 +8,7 @@ permissions:
   actions: read
 concurrency:
   group: natural-voice-finish
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   validate:
     runs-on: ubuntu-24.04
@@ -29,7 +29,7 @@ jobs:
           node-version: "22"
       - name: Prepare checks
         run: |
-          pip install numpy soundfile faster-whisper
+          pip install numpy soundfile faster-whisper kokoro-onnx==0.6.1
           npm install --no-save --package-lock=false playwright@1.56.1
           npx playwright install --with-deps chromium
           mkdir -p work/browser
@@ -49,6 +49,7 @@ jobs:
       - name: Install and audit every recording
         run: |
           python .github/natural-20261203/install.py
+          python for_chatgpt/generate_missing_audio.py
           python for_chatgpt/audit_audio.py --report work/audio-audit-full.json
           python for_chatgpt/generate_japanese_audio.py --audit-only --report work/japanese-audio-audit.json
           python .github/natural-20261203/summary.py

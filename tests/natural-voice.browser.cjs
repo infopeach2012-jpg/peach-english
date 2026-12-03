@@ -8,6 +8,7 @@ const base=process.env.PEACH_BASE_URL||'http://127.0.0.1:8023/';
   const context=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,serviceWorkers:'block'});
   if(process.env.PEACH_TEST_ASSETS)await context.route('https://cdn.jsdelivr.net/**',r=>r.fulfill({path:process.env.PEACH_TEST_ASSETS+'/chart.js',contentType:'text/javascript'}));
   await context.addInitScript(()=>{
+   localStorage.setItem('speak.listen.v3',JSON.stringify({auto:false,ja:true,repeat:1,gap:0,playbackRevision:1,translationRevision:1,timingRevision:1}));
    localStorage.setItem('speak.voiceSource','device');
    localStorage.setItem('speak.playbackRate.v1','.75');
    localStorage.setItem('speak.progress.v1',JSON.stringify({xp:123,favorites:{p1555:true}}));
