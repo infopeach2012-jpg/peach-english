@@ -1,0 +1,77 @@
+name: Validate natural voices and prepare v65
+on:
+  push:
+    branches: ["codex/natural-voice-build-20261203"]
+    paths: [".github/workflows/natural-finish-20261203.yml", ".github/natural-20261203/**", "tests/natural-voice.browser.cjs"]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: natural-voice-finish
+  cancel-in-progress: false
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PEACH_BASE_URL: http://127.0.0.1:8023/
+      PEACH_TEST_ASSETS: ${{ github.workspace }}/work/browser
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Prepare checks
+        run: |
+          pip install numpy soundfile faster-whisper
+          npm install --no-save --package-lock=false playwright@1.56.1
+          npx playwright install --with-deps chromium
+          mkdir -p work/browser
+          curl --fail --retry 3 -L https://cdn.jsdelivr.net/npm/chart.js -o work/browser/chart.js
+          printf '' > work/browser/tailwind.js
+          python -m compileall -q for_chatgpt
+          node --test tests/speech.test.cjs
+      - name: Wait for the 20 verified synthesis artifacts
+        run: python .github/natural-20261203/wait.py
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 47073125514
+          pattern: natural-*
+          merge-multiple: true
+          path: work/natural-input
+      - name: Install and audit every recording
+        run: |
+          python .github/natural-20261203/install.py
+          python for_chatgpt/audit_audio.py --report work/audio-audit-full.json
+          python for_chatgpt/generate_japanese_audio.py --audit-only --report work/japanese-audio-audit.json
+          python .github/natural-20261203/summary.py
+          python for_chatgpt/build_catalog.py
+          python -m unittest discover -s tests -p 'test_*.py'
+      - name: Decode and play the real files in the mobile player
+        run: |
+          python -m http.server 8023 > work/server.log 2>&1 &
+          node tests/natural-voice.browser.cjs
+          node tests/listen-recorded-japanese.browser.cjs
+          node tests/listen-imports.browser.cjs
+          node tests/study-numbers.browser.cjs
+      - name: Transcribe representative English and Japanese recordings for review
+        run: python .github/natural-20261203/transcribe.py
+      - name: Prepare checked candidate
+        run: python .github/natural-20261203/commit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: natural-voice-validation
+          path: |
+            work/*audit*.json
+            work/natural-file-hashes.json
+            work/natural-asr.json
+            work/browser/
+          retention-days: 14

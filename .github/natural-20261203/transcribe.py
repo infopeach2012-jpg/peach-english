@@ -1,0 +1,22 @@
+import json,sys
+from pathlib import Path
+sys.path.insert(0,"for_chatgpt")
+from audit_audio import source_texts
+from faster_whisper import WhisperModel
+en=json.loads(Path("audio/audio_index.json").read_text());ja=json.loads(Path("audio/ja_index.json").read_text())["clips"]
+texts=source_texts()
+wanted=["I used to love going out.","I'm glad you had a good time.","We hate getting stuck in traffic.","I'm on the mend."]
+samples=[]
+for target in wanted:
+    key=next((k for k,v in texts.items() if v.lower()==target.lower()),None)
+    if key:samples.append({"language":"en","key":key+"@slow","reference":texts[key],"file":en[key+"@slow"]})
+for target in ["昔は外出するのが大好きでした。","回復してきています。","私たちは渋滞に巻き込まれるのが嫌いです。"]:
+    if target.lower() in ja:samples.append({"language":"ja","reference":target,"file":ja[target.lower()]})
+if not any(s["language"]=="ja" for s in samples):
+    text=next(iter(ja));samples.append({"language":"ja","reference":text,"file":ja[text]})
+model=WhisperModel("small",device="cpu",compute_type="int8",cpu_threads=3)
+for sample in samples:
+    segments,info=model.transcribe("audio/"+sample["file"]+".mp3",language=sample["language"],beam_size=5,condition_on_previous_text=False)
+    sample["transcript"]="".join(s.text for s in segments).strip()
+    print(json.dumps(sample,ensure_ascii=False),flush=True)
+Path("work/natural-asr.json").write_text(json.dumps(samples,ensure_ascii=False,indent=2)+"\n")
