@@ -48,8 +48,15 @@ doc=fitz.open(path)
 # Exclude running headers and footers so an original paragraph spanning pages
 # can be compared as a single text sequence.
 text="\n".join(page.get_text(clip=fitz.Rect(0,38,page.rect.width,page.rect.height-38),sort=True) for page in doc)
-normalized=monthly.norm(text)
-missing=[v for v in required if monthly.norm(v) not in normalized]
+# Noto maps the visually shared U+2015/U+2014 dash glyph to one codepoint.
+# Keep originals in the HTML/PDF; allow that extraction-only mapping for comparison.
+compare=lambda v:monthly.norm(v).replace("―","—")
+normalized=compare(text)
+for v in required:
+    if monthly.norm(v) not in monthly.norm(text) and compare(v) in normalized:
+        at=normalized.find(compare(v))
+        print("Equivalent extracted dash: "+json.dumps({"source":v,"extracted":normalized[at:at+len(compare(v))]},ensure_ascii=False),flush=True)
+missing=[v for v in required if compare(v) not in normalized]
 if missing:
     (WORK/"missing.json").write_text(json.dumps(missing,ensure_ascii=False,indent=2))
 assert not missing, f"Missing source text: {len(missing)}; first={missing[:1]}"

@@ -85,7 +85,7 @@
       const button = result.querySelector('#ls-number-select');
       if (button) button.onclick = () => {
         if (!numberResult || !numberResult.parts || !numberResult.parts.length) return;
-        numberSelection = numberResult;
+        numberSelection = numberResult; numberResult = null;
         settings.tab = 'phrase'; saveSettings(); draw(); play();
       };
     }
@@ -186,9 +186,9 @@
         if (ticket !== numberRequest) return;
         numberResult = row;
         if (row && row.parts && row.parts.length) {
-          numberSelection = row; settings.tab = 'phrase'; saveSettings();
+          numberSelection = row; numberResult = null; settings.tab = 'phrase'; saveSettings();
         }
-      } catch (_) { /* The visible search form provides a retry. */ }
+      } catch (_) { if (ticket !== numberRequest) return; /* The visible search form provides a retry. */ }
     }
     // A shared category link must also work after visiting long texts or words.
     if (SITS.some(s => s.key === initialSituation)) {

@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          fetch-depth: 1
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -29,6 +29,7 @@ jobs:
           curl --fail --location https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js --output work/test-assets/chart.js
       - name: Build permanent registry and verify source integrity
         run: |
+          git fetch origin main
           python -m py_compile for_chatgpt/build_catalog.py scripts/build_monthly_reviews.py scripts/build_numbered_catalog.py tests/test_study_numbers.py
           for f in js/study-numbers.js js/listen.js js/dict.js js/store.js js/app.js sw.js tests/study-numbers.browser.cjs; do node --check "$f"; done
           python for_chatgpt/build_catalog.py --checked-on 2026-12-03
