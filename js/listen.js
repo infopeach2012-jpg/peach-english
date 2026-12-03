@@ -52,6 +52,72 @@
   let listenedThisRun = 0;
   let initialSituation = new URLSearchParams(location.search).get('listen');
 
+
+  let numberSelection = null, numberQuery = '', numberResult = null, numberRequest = 0;
+  let initialNumber = new URLSearchParams(location.search).get('number');
+  const numberLabel = key => window.StudyNumbers.label(key);
+  const numberEsc = value => window.App.escapeHtml(String(value ?? ''));
+  function numberResultHtml(row) {
+    if (!row) return '';
+    return '<article class="number-result" data-number-result="' + row.number + '">' +
+      '<span class="study-number">No. ' + row.number + '</span>' +
+      '<p class="number-result-en">' + numberEsc(row.en || row.sourceLabel) + '</p>' +
+      (row.ja ? '<p class="number-result-ja">' + numberEsc(row.ja) + '</p>' : '') +
+      (row.parts && row.parts.length ?
+        '<button id="ls-number-select" class="notes-secondary" type="button">この教材を再生</button>' :
+        '<p class="number-result-ja">原資料の文章を確認できます。</p>') +
+      '<a class="studio-text-link" href="?number=' + row.number + '#dict">番号の全文・メモを見る</a></article>';
+  }
+  function numberFinderHtml() {
+    return '<section class="number-finder" aria-labelledby="ls-number-title">' +
+      '<form id="ls-number-form"><label id="ls-number-title" for="ls-number-input">教材番号で探す</label>' +
+      '<div class="number-input-row"><input id="ls-number-input" type="text" inputmode="numeric" autocomplete="off" ' +
+      'value="' + numberEsc(numberQuery) + '" placeholder="例：1555" aria-describedby="ls-number-hint">' +
+      '<button type="submit" class="notes-secondary">検索</button></div>' +
+      '<p id="ls-number-hint">PDF・全教材一覧と同じ番号で選べます。</p></form>' +
+      '<div id="ls-number-result" role="status">' + numberResultHtml(numberResult) + '</div>' +
+      '<a class="studio-text-link" href="#dict">番号一覧・全教材の文章を開く</a></section>';
+  }
+  function bindNumberFinder(root) {
+    const input = root.querySelector('#ls-number-input');
+    const result = root.querySelector('#ls-number-result');
+    function bindResult() {
+      const button = result.querySelector('#ls-number-select');
+      if (button) button.onclick = () => {
+        if (!numberResult || !numberResult.parts || !numberResult.parts.length) return;
+        numberSelection = numberResult;
+        settings.tab = 'phrase'; saveSettings(); draw(); play();
+      };
+    }
+    bindResult();
+    input.oninput = () => {
+      numberQuery = input.value; numberRequest++; numberResult = null; result.textContent = '';
+    };
+    root.querySelector('#ls-number-form').onsubmit = async event => {
+      event.preventDefault(); pause();
+      const ticket = ++numberRequest, number = window.StudyNumbers.parse(input.value);
+      numberQuery = input.value; numberResult = null;
+      if (number === null || number < 1) { result.textContent = '1以上の教材番号を入力してください。'; return; }
+      result.textContent = '番号を探しています…';
+      try {
+        const row = await window.StudyNumbers.find(number);
+        if (ticket !== numberRequest || !result.isConnected) return;
+        numberResult = row;
+        result.innerHTML = row ? numberResultHtml(row) : '<p>その番号の教材は見つかりませんでした。</p>';
+        bindResult();
+      } catch (_) {
+        if (ticket !== numberRequest || !result.isConnected) return;
+        result.textContent = '番号一覧を読み込めませんでした。もう一度「検索」を押してください。';
+      }
+    };
+  }
+  function numberedQueue(row) {
+    const translations = (row.ja || '').match(/[^。！？!?]+[。！？!?]*/g) || [];
+    const paired = translations.length === row.parts.length;
+    return row.parts.map((part, i) => ({ en: part.en, key: part.key, number: row.number,
+      ja: paired ? translations[i].trim() : (i === row.parts.length - 1 ? row.ja : '') }));
+  }
+
   function recoveryItems() {
     return [1555, 1520, 1524, 1525].map(id => window.Store.content.phrases.find(p => p.id === id))
       .filter(Boolean).map(p => ({ en: p.en, ja: p.ja, key: 'p' + p.id, note: p.note, group: '体調が良くなったとき' }));
@@ -110,8 +176,20 @@
   }
 
   // ---- 描画 ----
-  function render(c) {
+  async function render(c) {
     container = c;
+    if (initialNumber !== null) {
+      const value = initialNumber; initialNumber = null; numberQuery = value;
+      const ticket = ++numberRequest, number = window.StudyNumbers.parse(value);
+      try {
+        const row = number > 0 ? await window.StudyNumbers.find(number) : null;
+        if (ticket !== numberRequest) return;
+        numberResult = row;
+        if (row && row.parts && row.parts.length) {
+          numberSelection = row; settings.tab = 'phrase'; saveSettings();
+        }
+      } catch (_) { /* The visible search form provides a retry. */ }
+    }
     // A shared category link must also work after visiting long texts or words.
     if (SITS.some(s => s.key === initialSituation)) {
       Object.assign(settings, { tab: 'phrase', sit: initialSituation, kind: 'all' });
@@ -127,9 +205,10 @@
   }
 
   function draw() {
-    stop();
+    numberRequest++; stop();
     const isPhrase = settings.tab === 'phrase';
     container.innerHTML = `
+      ${numberFinderHtml()}
       <div class="flex gap-2 mb-4">
         <button data-tab="phrase" class="flex-1 rounded-xl py-2.5 text-sm font-bold ${isPhrase ? 'brand-grad text-white' : 'bg-gray-100 text-gray-600'}">💬 フレーズ・単語</button>
         <button data-tab="text" class="flex-1 rounded-xl py-2.5 text-sm font-bold ${!isPhrase ? 'brand-grad text-white' : 'bg-gray-100 text-gray-600'}">📖 長文</button>
@@ -139,11 +218,12 @@
       </div>
       <div id="ls-body"></div>
     `;
+    bindNumberFinder(container);
     container.querySelectorAll('[data-tab]').forEach((b) => {
-      b.onclick = () => { settings.tab = b.dataset.tab; saveSettings(); draw(); };
+      b.onclick = () => { numberSelection = null; settings.tab = b.dataset.tab; saveSettings(); draw(); };
     });
     container.querySelector('#ls-health').onclick = () => {
-      const resume = playing;
+      const resume = playing; numberSelection = null;
       Object.assign(settings, { tab: 'phrase', sit: 'health', kind: 'all' });
       saveSettings(); draw();
       if (resume) play();
@@ -156,7 +236,7 @@
     return `
       <div class="listen-player bg-white border border-gray-100 rounded-2xl p-4 shadow-sm mb-4">
         <div class="flex items-center justify-between text-xs font-semibold text-gray-500 mb-1">
-          <span id="ls-pos">— / —</span><span id="ls-sub"></span>
+          <span><span id="ls-number" class="study-number"></span><span id="ls-pos">— / —</span></span><span id="ls-sub"></span>
         </div>
         <div class="h-1.5 bg-gray-100 rounded-full mb-4 overflow-hidden"><div id="ls-bar" class="h-full brand-grad rounded-full" style="width:0%"></div></div>
         <div id="ls-en" class="text-[22px] font-bold text-gray-800 leading-snug min-h-[64px]" style="text-wrap:balance">再生を押すと順に流れます</div>
@@ -249,12 +329,15 @@
   // ---- フレーズ画面 ----
   function drawPhrase(body) {
     const all = sitCount('all');
-    const recovery = settings.sit === 'health' ? recoveryItems() : [];
+    const recovery = !numberSelection && settings.sit === 'health' ? recoveryItems() : [];
     body.innerHTML = `
+      ${numberSelection ? `<div class="number-selection"><span>No. ${numberSelection.number} を選択中</span><button id="ls-number-clear" class="notes-secondary">場面別に戻る</button></div>` : ""}
+      <div ${numberSelection ? "hidden" : ""}>
       <label class="situation-label" for="ls-situation">練習する場面</label>
       <select id="ls-situation" class="situation-select"><option value="all" ${settings.sit === 'all' ? 'selected' : ''}>すべての場面 · ${all}件</option>${SITS.map(s=>`<option value="${s.key}" ${settings.sit === s.key ? 'selected' : ''}>${s.label} · ${sitCount(s.key)}件</option>`).join('')}</select>
       <div class="flex gap-2 mb-4">
         ${[['all', '文も単語も'], ['sentence', '文だけ'], ['word', '単語だけ']].map(([v, l]) => `<button data-kind="${v}" class="chip ${settings.kind === v ? 'bg-violet-100 text-brand' : 'bg-gray-50 text-gray-500'}">${l}</button>`).join('')}
+      </div>
       </div>
       ${recovery.length ? `<section class="listen-recovery" aria-labelledby="ls-recovery-title">
         <h2 id="ls-recovery-title">体調が良くなったとき</h2>
@@ -264,9 +347,11 @@
       ${player(settingsRow())}
       <div id="ls-list" class="space-y-1"></div>
     `;
-    body.querySelector('#ls-situation').onchange = (e) => { const resume = playing; settings.sit = e.target.value; saveSettings(); draw(); if (resume) play(); };
+    const clearNumber = body.querySelector('#ls-number-clear');
+    if (clearNumber) clearNumber.onclick = () => { numberSelection = null; numberResult = null; numberQuery = ''; draw(); };
+    body.querySelector('#ls-situation').onchange = (e) => { const resume = playing; numberSelection = null; settings.sit = e.target.value; saveSettings(); draw(); if (resume) play(); };
     body.querySelectorAll('[data-sit]').forEach((b) => { b.onclick = () => { settings.sit = b.dataset.sit; saveSettings(); draw(); }; });
-    body.querySelectorAll('[data-kind]').forEach((b) => { b.onclick = () => { settings.kind = b.dataset.kind; saveSettings(); draw(); }; });
+    body.querySelectorAll('[data-kind]').forEach((b) => { b.onclick = () => { numberSelection = null; settings.kind = b.dataset.kind; saveSettings(); draw(); }; });
     const recoveryButton = body.querySelector('#ls-recovery-play');
     if (recoveryButton) recoveryButton.onclick = () => {
       window.App.drill = { mode: 'listen', title: '体調が良くなったとき', back: 'listen', items: recovery };
@@ -274,17 +359,17 @@
     };
     bindSettings(body, () => drawPhrase(body));
 
-    queue = phraseItems(settings.sit);
+    queue = numberSelection ? numberedQueue(numberSelection) : phraseItems(settings.sit);
     idx = 0;
     const list = body.querySelector('#ls-list');
     list.innerHTML = queue.map((q, i) => `
-      <button data-i="${i}" data-key="${q.key}" class="ls-row w-full text-left rounded-xl px-3 py-2 bg-white border border-gray-100">
-        <div class="text-sm font-semibold text-gray-800">${window.App.escapeHtml(q.en)}</div>
+      <button data-i="${i}" data-key="${q.key}" data-number="${q.number || window.StudyNumbers.of(q.key) || ''}" class="ls-row w-full text-left rounded-xl px-3 py-2 bg-white border border-gray-100">
+        <span class="study-number">${q.number ? "No. " + q.number : numberLabel(q.key)}</span><div class="text-sm font-semibold text-gray-800">${window.App.escapeHtml(q.en)}</div>
         <div class="text-xs text-gray-400">${window.App.escapeHtml(q.ja)}</div>
       </button>`).join('');
     list.querySelectorAll('[data-i]').forEach((b) => { b.onclick = () => { idx = Number(b.dataset.i); play(); }; });
     const sitLabel = settings.sit === 'all' ? 'すべて' : (SITS.find((s) => s.key === settings.sit) || {}).label;
-    body.querySelector('#ls-sub').textContent = sitLabel;
+    body.querySelector('#ls-sub').textContent = numberSelection ? '番号で選択' : sitLabel;
     if (queue.length) { body.querySelector('#ls-en').textContent = queue[0].en; body.querySelector('#ls-ja').textContent = queue[0].ja; }
     updatePos();
     bindPlayer(body);
@@ -369,6 +454,8 @@
   function updatePos() {
     const pos = container.querySelector('#ls-pos');
     const bar = container.querySelector('#ls-bar');
+    const number = container.querySelector('#ls-number'), current = queue[idx];
+    if (number) number.textContent = current ? (current.number ? 'No. ' + current.number : numberLabel(current.key)) : '';
     if (pos) pos.textContent = queue.length ? `${idx + 1} / ${queue.length}` : '0 / 0';
     if (bar) bar.style.width = queue.length ? `${((idx + 1) / queue.length) * 100}%` : '0%';
     container.querySelectorAll('.ls-row, .ls-sent').forEach((el) => el.classList.toggle('ls-now', Number(el.dataset.i) === idx));
@@ -459,7 +546,7 @@
     draw();
   });
 
-  function onLeave() { stop(); }
+  function onLeave() { numberRequest++; stop(); }
 
   window.ListenView = { render, onLeave, SITS, onRateChange() { if (playing) { pause(); play(); } } };
 })();

@@ -22,6 +22,25 @@ LABELS = {'phrases': 'フレーズ', 'notes': 'ノート', 'dialogues': '会話'
 SITUATIONS = dict(zip(['greet','work','food','shop','health','travel','home','hobby','study','plan','feel','people','tech','grammar'],
                      ['あいさつ','仕事','食事','買い物','健康・体調','旅行','家','趣味','学校','予定','気持ち','人間関係','スマホ','単語・文法']))
 
+def assign_study_numbers(rows, registry_path):
+    registry=json.loads(registry_path.read_text()) if registry_path.exists() else {'version':1,'numbers':{}}
+    numbers=registry['numbers']
+    assert all(type(n) is int and n>0 for n in numbers.values()), 'Invalid study number'
+    assert len(numbers.values())==len(set(numbers.values())), 'Duplicate study number'
+    next_number=max(numbers.values(),default=0)+1
+    for row in rows:
+        if row['id'] not in numbers:
+            numbers[row['id']]=next_number
+            next_number+=1
+        row['number']=numbers[row['id']]
+    audio_numbers={}
+    for row in rows:
+        for part in row.get('parts',[]):
+            audio_numbers.setdefault(part['key'],row['number'])
+    registry={'version':1,'next_number':next_number,'numbers':numbers,'audio_numbers':audio_numbers}
+    registry_path.write_text(json.dumps(registry,ensure_ascii=False,indent=1)+'\n')
+    return registry
+
 def build(root=ROOT, checked_on=None):
     checked_on = checked_on or datetime.date.today().isoformat()
     datetime.date.fromisoformat(checked_on)
@@ -32,7 +51,7 @@ def build(root=ROOT, checked_on=None):
         return raw.decode()
     def read(path): return json.loads(read_text(path))
     data = {name: read('data/' + name + '.json') for name in ['phrases','notes','dialogues','reading','speeches','patterns','note_batches','situations']}
-    assert {p.stem for p in (root/'data').glob('*.json')} - {'catalog'} == set(data), 'Unreviewed data file'
+    assert {p.stem for p in (root/'data').glob('*.json')} - {'catalog', 'study_numbers'} == set(data), 'Unreviewed data file'
     expected_situations={'p'+str(r['id']) for r in data['phrases']} | {'d'+str(r['id']) for r in data['dialogues']}
     optional_notes = {'n'+str(r['id']) for r in data['notes']}
     assert expected_situations <= set(data['situations']) <= expected_situations | optional_notes, 'Missing or orphaned situation key'
@@ -128,6 +147,7 @@ def build(root=ROOT, checked_on=None):
     for row in rows:
         if row.get('parts') and row['ja']:
             assert ' '.join(row['ja'].lower().split()) in japanese, 'Missing Japanese audio: '+row['id']
+    assign_study_numbers(rows, root/'data/study_numbers.json')
     counts=dict(collections.Counter(r['kind'] for r in rows))
     base_types=['phrases','notes','dialogues','reading','speeches','patterns','freetalk']
     report={'checked_on':checked_on,'catalog_records':len(rows),'teaching_records':sum(counts.get(k,0) for k in base_types),
@@ -140,15 +160,22 @@ def build(root=ROOT, checked_on=None):
     directory=root/'docs/catalog'; directory.mkdir(exist_ok=True)
     (directory/'audit.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
     with (directory/'all-data.csv').open('w',encoding='utf-8-sig',newline='') as f:
-        writer=csv.writer(f,lineterminator='\n');writer.writerow(['記録ID','種別','英文','和訳','説明・原文','学習日','追加日','出典'])
-        for r in rows: writer.writerow([r['id'],LABELS[r['kind']],r['en'],r['ja'],r['note'],r.get('date',''),r.get('added_on',''),r['source']])
+        writer=csv.writer(f,lineterminator='\n');writer.writerow(['教材番号','記録ID','種別','英文','和訳','説明・原文','学習日','追加日','出典'])
+        for r in rows: writer.writerow([r['number'],r['id'],LABELS[r['kind']],r['en'],r['ja'],r['note'],r.get('date',''),r.get('added_on',''),r['source']])
     md=['# 全教材・原資料の一覧','',report['scope'],'',f"確認日: {report['checked_on']} / 全{len(rows)}記録",'']
     for kind,label in LABELS.items():
         md.extend(['## '+label+f"（{counts.get(kind,0)}件）",''])
         for r in rows:
             if r['kind']!=kind: continue
-            md.extend(['### '+r['id'],'',r['en'],r['ja'],r['note'],'出典: '+r['source']+' / '+r['sourceLabel'],''])
+            md.extend(['### '+r['id'],'',f"教材番号: {r['number']}",'',r['en'],r['ja'],r['note'],'出典: '+r['source']+' / '+r['sourceLabel'],''])
     (directory/'all-data.md').write_text('\n'.join(md))
+    text=['全教材・原資料の文章一覧',f"確認日: {checked_on} / {len(rows)}記録",'教材番号はアプリ・月別PDFと共通です。新しい教材を追加しても既存の番号は変わりません。',report['scope'],'']
+    for row in sorted(rows,key=lambda r:r['number']):
+        text.extend([f"No. {row['number']}  {LABELS[row['kind']]}  [{row['id']}]",
+                     '英文: '+row['en'],'和訳: '+row['ja'],'説明・原文: '+row['note'],
+                     '学習日: '+row.get('date','')+' / 追加日: '+row.get('added_on',''),
+                     '出典: '+row['source']+' / '+row['sourceLabel'],''])
+    (directory/'all-numbered.txt').write_text('\n'.join(text),encoding='utf-8')
     print(json.dumps({k:v for k,v in report.items() if k!='source_sha256'},ensure_ascii=False))
 
 if __name__=='__main__':

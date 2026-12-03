@@ -6,6 +6,7 @@
 
   const PROGRESS_KEY = 'speak.progress.v1';
   const DATA_FILES = {
+    studyNumbers: 'data/study_numbers.json',
     phrases: 'data/phrases.json',
     dialogues: 'data/dialogues.json',
     notes: 'data/notes.json',

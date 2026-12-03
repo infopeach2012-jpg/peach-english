@@ -19,6 +19,7 @@ WORK.mkdir(parents=True, exist_ok=True)
 CONFIG_PATH = OUT / "study-review-content.json"
 CFG = json.loads(CONFIG_PATH.read_text())
 SNAP = CFG["snapshot"]
+NUMBERS = json.loads((ROOT/"data/study_numbers.json").read_text())["numbers"]
 SOURCE_PATHS = ["data/notes.json", "data/phrases.json", "data/note_batches.json"]
 raw_sources = {p: subprocess.check_output(["git", "show", f"{SNAP}:{p}"], cwd=ROOT) for p in SOURCE_PATHS}
 sources = {p: json.loads(v) for p,v in raw_sources.items()}
@@ -155,7 +156,7 @@ li {margin:1.5mm 0;}
 """
 
 def ref_links(keys):
-    return " · ".join(f'<a href="#entry-{H(k)}">{H(k)}</a>' for k in keys)
+    return " · ".join(f'<a href="#entry-{H(k)}">No. {NUMBERS[k]}</a>' for k in keys)
 def block_html(block, records):
     typ=block["type"]
     if typ=="p": return f'<p>{H(block["text"])}</p>'
@@ -166,20 +167,20 @@ def block_html(block, records):
         out=[]
         for k in block["keys"]:
             r=records[k]
-            out.append(f'<div class="example"><div class="en">{H(r["en"])} <a class="ref" href="#entry-{k}">{k}</a></div><div class="ja">{H(r["variants"][0]["ja"])}</div></div>')
+            out.append(f'<div class="example"><div class="en">{H(r["en"])} <a class="ref" href="#entry-{k}">No. {NUMBERS[k]}</a></div><div class="ja">{H(r["variants"][0]["ja"])}</div></div>')
         return ''.join(out)
     raise ValueError(typ)
 
 def build_html(m, entries, bs):
     month=m["month"]; year=month[:4]; number=int(month[-2:]); rec={r["key"]:r for r in entries}
     parts=[f'<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>{year}年{H(m["title"])}</title><meta name="author" content="Speak Studio"><meta name="description" content="月別の英語学習要点・練習問題・英文と和訳の全件一覧"><style>:root{{--accent:{m["accent"]};}}{CSS}</style></head><body>']
-    parts.append(f'<section class="cover"><p class="book-name">{year}年{number}月  /  英語学習まとめ</p><div class="cover-band"></div><div class="eyebrow">SPEAK STUDIO / {year} MONTHLY REVIEW</div><div class="month-number">{number:02d}</div><h1>{number}月の<br>英語学習まとめ</h1><div class="tagline">{H(m["tagline"])}</div><p class="description">{H(m["overview"])}</p><div class="cover-stats"><div class="stat"><strong>{len(entries)}</strong><span>収録項目</span></div><div class="stat"><strong>{len(m["chapters"])}</strong><span>要点のテーマ</span></div><div class="stat"><strong>{len(m["exercises"])}</strong><span>確認問題・解答付き</span></div></div><p class="small">要点を読む → 自分で答える → 元の記録で確かめる</p><div class="cover-bottom">{H(m["dates"])}<br>対象：{year}年{number}月の保存済み教材 ／ 作成：2026年12月2日<br>英文・和訳・学習メモを、出典の教材IDとともに収録</div></section>')
+    parts.append(f'<section class="cover"><p class="book-name">{year}年{number}月  /  英語学習まとめ</p><div class="cover-band"></div><div class="eyebrow">SPEAK STUDIO / {year} MONTHLY REVIEW</div><div class="month-number">{number:02d}</div><h1>{number}月の<br>英語学習まとめ</h1><div class="tagline">{H(m["tagline"])}</div><p class="description">{H(m["overview"])}</p><div class="cover-stats"><div class="stat"><strong>{len(entries)}</strong><span>収録項目</span></div><div class="stat"><strong>{len(m["chapters"])}</strong><span>要点のテーマ</span></div><div class="stat"><strong>{len(m["exercises"])}</strong><span>確認問題・解答付き</span></div></div><p class="small">要点を読む → 自分で答える → 元の記録で確かめる</p><div class="cover-bottom">{H(m["dates"])}<br>対象：{year}年{number}月の保存済み教材 ／ 作成：2026年12月3日<br>英文・和訳・学習メモを、出典の教材IDとともに収録</div></section>')
     parts.append(f'<section class="chapter" id="guide"><div class="chapter-no">READING GUIDE</div><h1>この冊子の使い方</h1><p class="lead">先に要点をつかみ、間違えたところを元の記録で確認しましょう。</p><h3>今月の到達目標</h3><ul>'+''.join(f'<li>{H(x)}</li>' for x in m["goals"])+'</ul><h3>目次</h3><ul class="toc">')
     for i,c in enumerate(m["chapters"],1):
         parts.append(f'<li><a href="#chapter-{i}"><span class="label">{i:02d}</span>{H(c["title"])}</a></li>')
     for idx,title in [("practice","確認問題"),("answers","解答と考え方"),("appendix","英文・和訳・メモの全件一覧"),("sources","収録範囲と出典")]:
         parts.append(f'<li><a href="#{idx}">{title}</a></li>')
-    parts.append('</ul><div class="scope"><strong>収録日の考え方</strong><br>学習日が明記された記録は学習月で分類。学習日が未記録の画像は追加月で分類しました。日付不明の共通教材・未確定OCR・12月分は対象にしていません。同じ月の同じ教材IDは1項目にまとめ、再登場日や異なるメモを残しています。<br><strong>要点・確認問題は復習用に再編集した補足です。</strong>後半の一覧は保存された英文・和訳・メモを保持しています。原文の不自然さや訳のずれも、元の補足とあわせて読んでください。</div><p class="small">目次・教材IDはPDF内リンクです。PDFビューアーの「しおり」からも移動できます。日本語訳を隠して音読し、翌日もう一度答える使い方がおすすめです。</p></section>')
+    parts.append('</ul><div class="scope"><strong>収録日の考え方</strong><br>学習日が明記された記録は学習月で分類。学習日が未記録の画像は追加月で分類しました。日付不明の共通教材・未確定OCR・12月分は対象にしていません。同じ月の同じ教材IDは1項目にまとめ、再登場日や異なるメモを残しています。<br><strong>要点・確認問題は復習用に再編集した補足です。</strong>後半の一覧は保存された英文・和訳・メモを保持しています。原文の不自然さや訳のずれも、元の補足とあわせて読んでください。</div><p class="small">目次と参照番号はPDF内リンクです。一覧のNo.からアプリの教材も開けます。PDFビューアーの「しおり」からも移動できます。日本語訳を隠して音読し、翌日もう一度答える使い方がおすすめです。</p></section>')
     for i,c in enumerate(m["chapters"],1):
         parts.append(f'<section class="chapter" id="chapter-{i}"><div class="chapter-no">REVIEW / {i:02d}</div><h1>{H(c["title"])}</h1><p class="lead">{H(c["subtitle"])}</p>')
         parts.extend(block_html(b,rec) for b in c["blocks"])
@@ -197,7 +198,7 @@ def build_html(m, entries, bs):
     for i,e in enumerate(qs,1):
         parts.append(f'<div class="answer"><div class="num">{i:02d}</div><div class="body"><strong>{H(e["answer"])}</strong><p>{H(e["why"])} <span class="ref">{ref_links(e["refs"])}</span></p></div></div>')
     parts.append('</div></section>')
-    parts.append(f'<section class="chapter" id="appendix"><div class="chapter-no">COMPLETE NOTES / {len(entries)} ITEMS</div><h1>英文・和訳・メモの全件一覧</h1><div class="appendix-intro"><p>日付順に掲載しています。英文・和訳・メモは保存済みの内容です。文法の見出しや語句だけの教材も、元の形で収録しています。</p><p class="small">各項目の n / p で始まる記号は教材IDです。別の日に同じ教材が登場した場合は末尾に記録し、同じ文やメモの繰り返しを省いています。「保存データ」は既存教材の和訳・メモに差がある場合の併記です。</p></div>')
+    parts.append(f'<section class="chapter" id="appendix"><div class="chapter-no">COMPLETE NOTES / {len(entries)} ITEMS</div><h1>英文・和訳・メモの全件一覧</h1><div class="appendix-intro"><p>日付順に掲載しています。英文・和訳・メモは保存済みの内容です。文法の見出しや語句だけの教材も、元の形で収録しています。</p><p class="small">No. の番号はアプリの「教材番号で探す」と共通です。n / p で始まる記号は保存用の教材IDです。別の日に同じ教材が登場した場合は末尾に記録し、同じ文やメモの繰り返しを省いています。「保存データ」は既存教材の和訳・メモに差がある場合の併記です。</p></div>')
     groups=OrderedDict()
     for r in entries: groups.setdefault((r["date"],r["date_kind"]),[]).append(r)
     parts.append('<table class="source-table"><thead><tr><th>日付</th><th>分類</th><th>初出項目数</th></tr></thead><tbody>')
@@ -214,7 +215,7 @@ def build_html(m, entries, bs):
             cls="entry long" if chars>1800 else "entry"
             section=r.get("section","")
             section=re.sub(r"^\d+月\d+日追加\s*·\s*", "", section)
-            parts.append(f'<article class="{cls}" id="entry-{k}"><div class="entry-head">{num:03d} / {len(entries)}　<strong>{k}</strong>'+ (f'　{H(section)}' if section else '')+f'</div><div class="en">{H(r["en"])}</div>')
+            parts.append(f'<article class="{cls}" id="entry-{k}"><div class="entry-head">{num:03d} / {len(entries)}　<strong><a href="{CFG['site']}?number={NUMBERS[k]}#listen">No. {NUMBERS[k]}</a></strong>　({k})'+ (f'　{H(section)}' if section else '')+f'</div><div class="en">{H(r["en"])}</div>')
             seen_ja=set();seen_note=set()
             for vi,v in enumerate(r["variants"]):
                 texts=[]
@@ -244,7 +245,7 @@ def build_html(m, entries, bs):
             num=sum(r["date"]==date for r in standalone)
             parts.append(f'<tr><td>{md(date)} 学習</td><td>日付付きの学習ノート</td><td>{num}</td></tr>')
     parts.append('</tbody></table><h3>原文と補足の扱い</h3><p class="small">一覧の原文は、文法見出し・短い語句・添削前後の記録を含みます。保存済みメモに「補足」「推定」「原文どおり」などの注記がある場合は、その区別を残しています。要点の表、練習問題、解答の説明は、この冊子のための復習用の編集です。教材中の個人的な例文や見解を、一般的事実として保証するものではありません。</p>')
-    parts.append(f'<p class="small">読み取り元：data/notes.json、data/phrases.json、data/note_batches.json<br>保存時点：{H(SNAP[:12])} ／ 作成日：2026年12月2日<br><a href="{CFG["site"]}">Speak Studio を開く</a>　｜　<a href="https://github.com/infopeach2012-jpg/peach-english/tree/{SNAP}/data">元データを確認する</a></p></section></body></html>')
+    parts.append(f'<p class="small">読み取り元：data/notes.json、data/phrases.json、data/note_batches.json<br>保存時点：{H(SNAP[:12])} ／ 作成日：2026年12月3日<br><a href="{CFG["site"]}">Speak Studio を開く</a>　｜　<a href="https://github.com/infopeach2012-jpg/peach-english/tree/{SNAP}/data">元データを確認する</a></p></section></body></html>')
     return ''.join(parts),required
 
 def upload_review_blob(path):
@@ -288,7 +289,8 @@ def check_pdf(path, m, entries, required):
         assert data, f"Unembedded font {name}"
         embedded.append(name)
     links=sum(len(p.get_links()) for p in doc)
-    assert links>len(entries)
+    assert links >= len(m["chapters"])+4, "Missing navigation links"
+    assert all(0 <= link["page"] < len(doc) for p in doc for link in p.get_links() if link["kind"] == fitz.LINK_GOTO), "Broken internal link"
     toc=doc.get_toc()
     assert len(toc)>=len(m["chapters"])+5
     # Render one overview sheet of every page and selected readable single pages.

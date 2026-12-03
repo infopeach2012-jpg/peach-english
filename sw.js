@@ -1,5 +1,5 @@
 /* sw.js — Service Worker（オフライン対応・アプリシェルキャッシュ） */
-const CACHE = 'speak-studio-v63';
+const CACHE = 'speak-studio-v64';
 const ASSETS = [
   './',
   './index.html',
@@ -16,6 +16,7 @@ const ASSETS = [
   './js/cards.js',
   './js/shadow.js',
   './js/listen.js',
+  './js/study-numbers.js',
   './js/lesson.js',
   './js/practice.js',
   './js/patterns.js',
@@ -39,6 +40,7 @@ const ASSETS = [
   './data/speeches.json',
   './data/situations.json',
   './data/catalog.json',
+  './data/study_numbers.json',
   './audio/ja_index.json',
 ];
 
