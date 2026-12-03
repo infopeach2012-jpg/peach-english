@@ -51,9 +51,10 @@ text="\n".join(page.get_text(clip=fitz.Rect(0,38,page.rect.width,page.rect.heigh
 # Noto maps the visually shared U+2015/U+2014 dash glyph to one codepoint.
 # Keep originals in the HTML/PDF; allow that extraction-only mapping for comparison.
 compare=lambda v:monthly.norm(v).replace("―","—")
-normalized=compare(text)
+raw_normalized=monthly.norm(text)
+normalized=raw_normalized.replace("―","—")
 for v in required:
-    if monthly.norm(v) not in monthly.norm(text) and compare(v) in normalized:
+    if monthly.norm(v) not in raw_normalized and compare(v) in normalized:
         at=normalized.find(compare(v))
         print("Equivalent extracted dash: "+json.dumps({"source":v,"extracted":normalized[at:at+len(compare(v))]},ensure_ascii=False),flush=True)
 missing=[v for v in required if compare(v) not in normalized]

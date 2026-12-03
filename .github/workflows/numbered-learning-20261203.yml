@@ -4,11 +4,19 @@ on:
     branches: ["codex/numbered-learning-20261203"]
 permissions:
   contents: write
+  actions: write
+concurrency:
+  group: numbered-learning-review
+  cancel-in-progress: true
 jobs:
   validate-build:
     runs-on: ubuntu-24.04
     timeout-minutes: 70
     steps:
+      - name: Stop superseded validation
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST repos/infopeach2012-jpg/peach-english/actions/runs/47020000718/cancel || true
       - uses: actions/checkout@v4
         with:
           fetch-depth: 1
