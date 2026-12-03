@@ -1,0 +1,95 @@
+{
+  "created": "2026-12-03",
+  "snapshot": "cbf8c6391b9dc6525e13142355cad71107f912e3",
+  "scope_note": "1〜7月・10〜11月は2026年、8〜9月は保存されている2025年の記録。各PDFに年を明記。",
+  "books": [
+    {
+      "month": "2026-01",
+      "file": "docs/monthly/2026-01-review.pdf",
+      "pages": 22,
+      "bytes": 510039,
+      "sha256": "aa0dea8d9ca96e179caa8c3281f88c384e6d394728e81d2fe953a575fcdaa9f8",
+      "entry_count": 95
+    },
+    {
+      "month": "2026-02",
+      "file": "docs/monthly/2026-02-review.pdf",
+      "pages": 20,
+      "bytes": 497297,
+      "sha256": "d9ef69462dde277b296563d8ef612e9e26b46a52e1021d63f5dd7312fa190875",
+      "entry_count": 86
+    },
+    {
+      "month": "2026-03",
+      "file": "docs/monthly/2026-03-review.pdf",
+      "pages": 19,
+      "bytes": 479586,
+      "sha256": "35b080926076554d1ed5961ac97c715eab05eee6ba06cd587bc299c24db9b159",
+      "entry_count": 74
+    },
+    {
+      "month": "2026-04",
+      "file": "docs/monthly/2026-04-review.pdf",
+      "pages": 26,
+      "bytes": 542059,
+      "sha256": "4c287aaf401b8c660f00591020ce7111a630b4fffff3e83dcf323170c83c2902",
+      "entry_count": 119
+    },
+    {
+      "month": "2026-05",
+      "file": "docs/monthly/2026-05-review.pdf",
+      "pages": 15,
+      "bytes": 465644,
+      "sha256": "6a1a803085a5875fcbb31a6b115105309fe148b1cb67c0ea4e5262792555e84e",
+      "entry_count": 47
+    },
+    {
+      "month": "2026-06",
+      "file": "docs/monthly/2026-06-review.pdf",
+      "pages": 13,
+      "bytes": 441443,
+      "sha256": "336698192920c0977d9a90b5abb66062524ff9897c56743a133a4d90b7c96d0f",
+      "entry_count": 35
+    },
+    {
+      "month": "2026-07",
+      "file": "docs/monthly/2026-07-review.pdf",
+      "pages": 30,
+      "bytes": 557736,
+      "sha256": "8ce86039f1cf26a5c0eb4b5c3a242979acb0a7fa84f3ec467b06589e0a222548",
+      "entry_count": 143
+    },
+    {
+      "month": "2025-08",
+      "file": "docs/monthly/2025-08-review.pdf",
+      "pages": 14,
+      "bytes": 445964,
+      "sha256": "78ffa8729f99eab7599c5547a2a688987c49ddf250c42c8f5e7e2d34ea048841",
+      "entry_count": 40
+    },
+    {
+      "month": "2025-09",
+      "file": "docs/monthly/2025-09-review.pdf",
+      "pages": 12,
+      "bytes": 427221,
+      "sha256": "818230b57d935cdf02a5f86920712c3716f5aaa5db1a500bf86b9f7c564e92e0",
+      "entry_count": 22
+    },
+    {
+      "month": "2026-10",
+      "file": "docs/monthly/2026-10-review.pdf",
+      "pages": 27,
+      "bytes": 536636,
+      "sha256": "0fcf0b87429e49ceba9f25205184aa9b95b7c7e766e8067550a23cc70807ec7c",
+      "entry_count": 104
+    },
+    {
+      "month": "2026-11",
+      "file": "docs/monthly/2026-11-review.pdf",
+      "pages": 65,
+      "bytes": 795772,
+      "sha256": "8495133a4fac9dd27a8c3e0d2e25d62357458762270937ef8d602946ae70c370",
+      "entry_count": 305
+    }
+  ]
+}
