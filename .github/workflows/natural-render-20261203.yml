@@ -1,0 +1,108 @@
+name: Build natural lesson voices
+on:
+  push:
+    branches: ["codex/natural-voice-build-20261203"]
+    paths: [".github/workflows/natural-render-20261203.yml", "for_chatgpt/generate_natural_audio.py"]
+permissions:
+  contents: write
+concurrency:
+  group: natural-voice-build
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - language: en
+            shard: 0
+            shards: 16
+          - language: en
+            shard: 1
+            shards: 16
+          - language: en
+            shard: 2
+            shards: 16
+          - language: en
+            shard: 3
+            shards: 16
+          - language: en
+            shard: 4
+            shards: 16
+          - language: en
+            shard: 5
+            shards: 16
+          - language: en
+            shard: 6
+            shards: 16
+          - language: en
+            shard: 7
+            shards: 16
+          - language: en
+            shard: 8
+            shards: 16
+          - language: en
+            shard: 9
+            shards: 16
+          - language: en
+            shard: 10
+            shards: 16
+          - language: en
+            shard: 11
+            shards: 16
+          - language: en
+            shard: 12
+            shards: 16
+          - language: en
+            shard: 13
+            shards: 16
+          - language: en
+            shard: 14
+            shards: 16
+          - language: en
+            shard: 15
+            shards: 16
+          - language: ja
+            shard: 0
+            shards: 4
+          - language: ja
+            shard: 1
+            shards: 4
+          - language: ja
+            shard: 2
+            shards: 4
+          - language: ja
+            shard: 3
+            shards: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            for_chatgpt
+            data
+            js/freetalk.js
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install neural voice engine
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg espeak-ng
+          pip install kokoro-onnx==0.6.1 soundfile
+      - name: Install Japanese pronunciation dictionary
+        if: matrix.language == 'ja'
+        run: |
+          pip install 'misaki[ja]==0.9.4'
+          python -m unidic download
+      - name: Synthesize and validate native-speed recordings
+        run: python for_chatgpt/generate_natural_audio.py --language ${{ matrix.language }} --shard ${{ matrix.shard }} --shards ${{ matrix.shards }} --output work/voice-output
+      - uses: actions/upload-artifact@v4
+        with:
+          name: natural-${{ matrix.language }}-${{ matrix.shard }}
+          path: work/voice-output/
+          compression-level: 0
+          retention-days: 14
