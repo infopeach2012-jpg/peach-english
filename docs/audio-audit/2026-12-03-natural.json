@@ -1,0 +1,280 @@
+{
+  "generated_on": "2026-12-03",
+  "validated_on": "2026-12-11",
+  "version": "v65",
+  "profile": {
+    "version": 1,
+    "revision": "natural-v1",
+    "generated_on": "2026-12-03",
+    "model": "Kokoro v1.0",
+    "runtime": "kokoro-onnx 0.6.1",
+    "english": {
+      "voice": "af_heart",
+      "native_rates": [
+        0.6,
+        0.75,
+        1,
+        1.25,
+        1.5
+      ],
+      "utterances": 3377,
+      "files": 16885
+    },
+    "japanese": {
+      "voice": "jf_alpha",
+      "pronunciation": "Misaki JAG2P 0.9.4 / UniDic",
+      "native_rate": 1,
+      "utterances": 3351,
+      "files": 3351
+    },
+    "encoding": {
+      "format": "MP3",
+      "sample_rate": 24000,
+      "channels": 1,
+      "bitrate_kbps": 96,
+      "synthesis_peak_dbfs": -4
+    },
+    "file_hashes_sha256": "1dfc9383b2d06d3d8b9c9b1cf52490abe6f3a6080c42fd0d15ec77e6e3c400ad"
+  },
+  "english": {
+    "source_text_count": 3377,
+    "index_count": 16885,
+    "file_count": 16885,
+    "decoded_files": 16885,
+    "groups": {
+      "p": 1686,
+      "n": 1466,
+      "d": 86,
+      "r": 69,
+      "s": 24,
+      "patterns": 40,
+      "freetalk": 6
+    },
+    "problems": [],
+    "edge_warnings": [],
+    "sample_rates": [
+      24000
+    ],
+    "peak_dbfs_max": -2.799039975960717
+  },
+  "japanese": {
+    "engine": "Kokoro v1.0 (kokoro-onnx 0.6.1)",
+    "voice": "jf_alpha",
+    "generated_on": "2026-12-03",
+    "source_translations": 3351,
+    "index_count": 3351,
+    "file_count": 3351,
+    "decoded_files": 3351,
+    "problems": [],
+    "duration_seconds": 9684.37,
+    "peak_dbfs_max": -4.134998178249677,
+    "sample_rates": [
+      24000
+    ]
+  },
+  "duration_warning_count": 30,
+  "duration_warnings": [
+    {
+      "key": "p904@fast",
+      "duration": 2.5797,
+      "expected": 2.2685,
+      "error": 0.3111
+    },
+    {
+      "key": "p977@fast",
+      "duration": 2.3663,
+      "expected": 2.0467,
+      "error": 0.3197
+    },
+    {
+      "key": "p992@fast",
+      "duration": 2.6223,
+      "expected": 2.3027,
+      "error": 0.3197
+    },
+    {
+      "key": "p999@fast",
+      "duration": 2.8783,
+      "expected": 2.5587,
+      "error": 0.3197
+    },
+    {
+      "key": "p1036@fast",
+      "duration": 3.2197,
+      "expected": 2.8659,
+      "error": 0.3538
+    },
+    {
+      "key": "p1114@fast",
+      "duration": 2.858,
+      "expected": 2.5245,
+      "error": 0.3334
+    },
+    {
+      "key": "p1201@fast",
+      "duration": 2.537,
+      "expected": 2.2173,
+      "error": 0.3197
+    },
+    {
+      "key": "p1476@fast",
+      "duration": 2.729,
+      "expected": 2.4221,
+      "error": 0.3069
+    },
+    {
+      "key": "n584@fast",
+      "duration": 3.497,
+      "expected": 3.1219,
+      "error": 0.3751
+    },
+    {
+      "key": "n683@fast",
+      "duration": 2.5797,
+      "expected": 2.2685,
+      "error": 0.3111
+    },
+    {
+      "key": "n688@fast",
+      "duration": 3.05,
+      "expected": 2.7123,
+      "error": 0.3377
+    },
+    {
+      "key": "n743@fast",
+      "duration": 2.8783,
+      "expected": 2.5587,
+      "error": 0.3197
+    },
+    {
+      "key": "n771@fast",
+      "duration": 2.5583,
+      "expected": 2.2344,
+      "error": 0.3239
+    },
+    {
+      "key": "n784@fast",
+      "duration": 2.7717,
+      "expected": 2.4563,
+      "error": 0.3154
+    },
+    {
+      "key": "n789@fast",
+      "duration": 2.6437,
+      "expected": 2.3368,
+      "error": 0.3069
+    },
+    {
+      "key": "n850@fast",
+      "duration": 3.497,
+      "expected": 3.1219,
+      "error": 0.3751
+    },
+    {
+      "key": "n915@fast",
+      "duration": 2.8357,
+      "expected": 2.5245,
+      "error": 0.3111
+    },
+    {
+      "key": "n917@fast",
+      "duration": 3.4543,
+      "expected": 3.0707,
+      "error": 0.3837
+    },
+    {
+      "key": "n938@fast",
+      "duration": 4.97,
+      "expected": 4.4368,
+      "error": 0.5332
+    },
+    {
+      "key": "n961@fast",
+      "duration": 4.1583,
+      "expected": 3.7021,
+      "error": 0.4562
+    },
+    {
+      "key": "n996@fast",
+      "duration": 3.8597,
+      "expected": 3.3779,
+      "error": 0.4818
+    },
+    {
+      "key": "n1013@fast",
+      "duration": 6.185,
+      "expected": 5.512,
+      "error": 0.673
+    },
+    {
+      "key": "n1101@fast",
+      "duration": 3.0277,
+      "expected": 2.6611,
+      "error": 0.3666
+    },
+    {
+      "key": "n1148@fast",
+      "duration": 3.6037,
+      "expected": 3.156,
+      "error": 0.4477
+    },
+    {
+      "key": "n1199@fast",
+      "duration": 2.8783,
+      "expected": 2.5416,
+      "error": 0.3367
+    },
+    {
+      "key": "n1224@fast",
+      "duration": 2.8357,
+      "expected": 2.4733,
+      "error": 0.3623
+    },
+    {
+      "key": "n1348@fast",
+      "duration": 2.9637,
+      "expected": 2.6099,
+      "error": 0.3538
+    },
+    {
+      "key": "d28a@fast",
+      "duration": 2.5797,
+      "expected": 2.2685,
+      "error": 0.3111
+    },
+    {
+      "key": "d42b@fast",
+      "duration": 3.1983,
+      "expected": 2.8317,
+      "error": 0.3666
+    },
+    {
+      "key": "s1_8@fast",
+      "duration": 2.5583,
+      "expected": 2.2515,
+      "error": 0.3069
+    }
+  ],
+  "published_bytes_estimate": 662562717,
+  "subsecond_native_variations": [
+    {
+      "key": "p3",
+      "text": "the",
+      "rates": [
+        1.25,
+        1.5
+      ],
+      "durations": [
+        0.489,
+        0.5666666666666667
+      ]
+    }
+  ],
+  "validation": {
+    "source_text_sha256": "Every source text matched its generation manifest",
+    "stable_keys": "English and Japanese key sets exactly preserved",
+    "native_speed_order": "All five English rates checked; up to 100 ms prosody variation allowed for files shorter than one second",
+    "all_files": "Every file decoded; mono 24 kHz, non-silent and no clipping",
+    "listening": "Not a human listening review of all files"
+  }
+}
