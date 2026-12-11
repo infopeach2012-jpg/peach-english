@@ -1,5 +1,7 @@
 import json,sys,subprocess
 import numpy as np
+import soundfile as sf
+from scipy.signal import resample_poly
 from pathlib import Path
 sys.path.insert(0,"for_chatgpt")
 from audit_audio import source_texts
@@ -21,8 +23,9 @@ for warning in sorted(warnings,key=lambda w:abs(w["error"])/w["expected"],revers
     samples.append({"language":"en","key":key,"reference":text,"file":en[key]})
 model=WhisperModel("small",device="cpu",compute_type="int8",cpu_threads=3)
 for sample in samples:
-    pcm=subprocess.check_output(["ffmpeg","-v","error","-i","audio/"+sample["file"]+".mp3","-f","f32le","-ac","1","-ar","16000","pipe:1"])
-    samples16=np.frombuffer(pcm,dtype=np.float32)
+    pcm,sr=sf.read("audio/"+sample["file"]+".mp3",dtype="float32")
+    assert sr==24000 and pcm.ndim==1
+    samples16=resample_poly(pcm,2,3).astype(np.float32)
     segments,info=model.transcribe(samples16,language=sample["language"],beam_size=5,condition_on_previous_text=False)
     sample["transcript"]="".join(s.text for s in segments).strip()
     print(json.dumps(sample,ensure_ascii=False),flush=True)
