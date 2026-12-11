@@ -276,5 +276,111 @@
     "native_speed_order": "All five English rates checked; up to 100 ms prosody variation allowed for files shorter than one second",
     "all_files": "Every file decoded; mono 24 kHz, non-silent and no clipping",
     "listening": "Not a human listening review of all files"
-  }
+  },
+  "browser_checks": [
+    "natural voices",
+    "English/Japanese alternation",
+    "imported lessons",
+    "exact numbered selection"
+  ],
+  "asr_review": [
+    {
+      "language": "en",
+      "key": "n1406@slow",
+      "reference": "I used to love going out.",
+      "file": "clips/natural-v1/n1406_slow",
+      "transcript": "I used to love going out."
+    },
+    {
+      "language": "en",
+      "key": "n1463@slow",
+      "reference": "I'm glad you had a good time.",
+      "file": "clips/natural-v1/n1463_slow",
+      "transcript": "I'm glad you had a good time."
+    },
+    {
+      "language": "en",
+      "key": "n1434@slow",
+      "reference": "We hate getting stuck in traffic.",
+      "file": "clips/natural-v1/n1434_slow",
+      "transcript": "We hate getting stuck in traffic."
+    },
+    {
+      "language": "en",
+      "key": "p1555@slow",
+      "reference": "I'm on the mend.",
+      "file": "clips/natural-v1/p1555_slow",
+      "transcript": "I'm on the mend"
+    },
+    {
+      "language": "ja",
+      "reference": "昔は外出するのが大好きでした。",
+      "file": "ja/natural-v1/cd4a67011fe7d6e5be7f7baf",
+      "transcript": "昔は外出するのが大好きでした。"
+    },
+    {
+      "language": "ja",
+      "reference": "回復してきています。",
+      "file": "ja/natural-v1/be33146df0acbfa2caf388f5",
+      "transcript": "回復してきています"
+    },
+    {
+      "language": "ja",
+      "reference": "私たちは渋滞に巻き込まれるのが嫌いです。",
+      "file": "ja/natural-v1/f1e1fc50ca255180fdf5c901",
+      "transcript": "私たちは渋滞に巻き込まれるのが嫌いです"
+    },
+    {
+      "language": "en",
+      "key": "p977@fast",
+      "reference": "I usually get up at 6 AM to go to work.",
+      "file": "clips/natural-v1/p977_fast",
+      "transcript": "I usually get up at 6am to go to work."
+    },
+    {
+      "language": "en",
+      "key": "n1224@fast",
+      "reference": "The products are high quality, yet reasonably priced.",
+      "file": "clips/natural-v1/n1224_fast",
+      "transcript": "The products are high quality, yet reasonably priced."
+    },
+    {
+      "language": "en",
+      "key": "n771@fast",
+      "reference": "Can (Could) you tell me the difference between A and B?",
+      "file": "clips/natural-v1/n771_fast",
+      "transcript": "Can could you tell me the difference between R&B?"
+    },
+    {
+      "language": "en",
+      "key": "p1201@fast",
+      "reference": "She didn't go to the seminar because of car trouble.",
+      "file": "clips/natural-v1/p1201_fast",
+      "transcript": "She didn't go to the seminar because of car trouble."
+    },
+    {
+      "language": "en",
+      "key": "n996@fast",
+      "reference": "Even if he goes to a private school, it is hard to catch up with other students.",
+      "file": "clips/natural-v1/n996_fast",
+      "transcript": "Even if he goes to a private school, it is hard to catch up with other students."
+    },
+    {
+      "language": "en",
+      "key": "n1148@fast",
+      "reference": "The system provides many different practice scenarios for my employees.",
+      "file": "clips/natural-v1/n1148_fast",
+      "transcript": "The system provides many different practice scenarios for my employees."
+    }
+  ],
+  "reused_browser_validation": {
+    "run": 48717579396,
+    "job": 149755780250,
+    "tested_commit": "9f60c19f4947ac570dcd3baeec7d36634044ea6b",
+    "checks": "22 audio control tests, 13 Python tests, all four real-audio mobile browser suites",
+    "same_app_and_audio": true
+  },
+  "asr_review_notes": [
+    "12 of 13 samples match the source apart from punctuation/case/spacing. n771@fast was recognized as R&B instead of A and B; speech recognition alone cannot determine whether this is an audio pronunciation problem. The original source wording and all five voice files are retained."
+  ]
 }

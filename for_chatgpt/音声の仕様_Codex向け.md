@@ -3,7 +3,7 @@
 このアプリ（Speak Studio）は、`audio/` に入っている音声を **本文ごとに** 再生する。
 音声を別の声・別のエンジンで作り直すときは、下の形に合わせて `audio/` を置き換えればよい。**JavaScript は変えなくてよい。**
 
-## 現行の声（v65・2026-12-03）
+## 現行の声（v65・2026-12-11）
 
 英語はKokoro v1.0 / af_heart、和訳はKokoro v1.0 / jf_alpha。
 `generate_missing_audio.py` と `generate_japanese_audio.py` が
