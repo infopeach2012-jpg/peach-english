@@ -53,7 +53,7 @@ jobs:
           python for_chatgpt/audit_audio.py --report work/audio-audit-full.json
           python for_chatgpt/generate_japanese_audio.py --audit-only --report work/japanese-audio-audit.json
           python .github/natural-20261203/summary.py
-          python for_chatgpt/build_catalog.py
+          python for_chatgpt/build_catalog.py --checked-on 2026-12-03
           python -m unittest discover -s tests -p 'test_*.py'
       - name: Decode and play the real files in the mobile player
         run: |

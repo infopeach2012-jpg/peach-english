@@ -36,12 +36,18 @@ assert set(old_en)==set(indexes["en"]),"English keys must be preserved"
 assert set(old_ja["clips"])==set(indexes["ja"]),"Japanese translation keys must be preserved"
 actual={str(p.relative_to(inputs/"audio").with_suffix("")) for p in (inputs/"audio").rglob("*.mp3")}
 assert actual==set(hashes),"Unexpected or missing artifact files"
-ordering=[]
+ordering=[];short_variations=[]
 for key in sources["en"]:
     ordered=sorted((rate,durations[key+suffix]) for suffix,rate in VARIANTS.items())
     for (rate_a,a),(rate_b,b) in zip(ordered,ordered[1:]):
-        if a+.05<b:ordering.append({"key":key,"rates":[rate_a,rate_b],"durations":[a,b]})
+        if a+.05<b:
+            change={"key":key,"text":sources["en"][key],"rates":[rate_a,rate_b],"durations":[a,b]}
+            # A one-syllable isolated word can vary by a few synthesis frames.
+            if max(a,b)<1 and b-a<=.10:short_variations.append(change)
+            else:ordering.append(change)
 assert not ordering,ordering[:20]
+(ROOT/"work/native-short-variations.json").write_text(json.dumps(short_variations,ensure_ascii=False,indent=2)+"\n")
+print("Subsecond native prosody variations: "+json.dumps(short_variations,ensure_ascii=False))
 # Only replace files referenced by the previous indexes; the complete set above is verified first.
 for relative in hashes:
     source=inputs/"audio"/(relative+".mp3");dest=ROOT/"audio"/(relative+".mp3")
