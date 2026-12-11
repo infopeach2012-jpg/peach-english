@@ -14,6 +14,10 @@ for target in ["昔は外出するのが大好きでした。","回復してき�
     if target.lower() in ja:samples.append({"language":"ja","reference":target,"file":ja[target.lower()]})
 if not any(s["language"]=="ja" for s in samples):
     text=next(iter(ja));samples.append({"language":"ja","reference":text,"file":ja[text]})
+warnings=json.loads(Path("work/audio-audit-full.json").read_text())["duration_warnings"]
+for warning in sorted(warnings,key=lambda w:abs(w["error"])/w["expected"],reverse=True)[:6]:
+    key=warning["key"];text=texts[key.split("@")[0]]
+    samples.append({"language":"en","key":key,"reference":text,"file":en[key]})
 model=WhisperModel("small",device="cpu",compute_type="int8",cpu_threads=3)
 for sample in samples:
     segments,info=model.transcribe("audio/"+sample["file"]+".mp3",language=sample["language"],beam_size=5,condition_on_previous_text=False)

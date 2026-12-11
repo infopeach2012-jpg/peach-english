@@ -6,9 +6,9 @@ ja=json.loads((root/"work/japanese-audio-audit.json").read_text())
 assert not en["problems"] and not ja["problems"]
 assert not en["edge_warnings"] and en["sample_rates"]==[24000]
 profile=json.loads((root/"audio/natural-profile.json").read_text())
-files=[root/p for p in subprocess.check_output(["git","ls-files"],text=True).splitlines()]
+files=[root/p for p in subprocess.check_output(["git","ls-files","-z"]).decode().split("\0") if p]
 old_missing=[p for p in files if not p.exists()]
-assert all(p.suffix==".mp3" and "/audio/" in str(p) for p in old_missing)
+assert all(p.suffix==".mp3" and "/audio/" in str(p) for p in old_missing),[str(p) for p in old_missing if p.suffix!=".mp3"]
 allsite=[p for p in files if p.is_file()]+[p for p in (root/"audio/clips/natural-v1").glob("*.mp3")]+[p for p in (root/"audio/ja/natural-v1").glob("*.mp3")]
 size=sum(p.stat().st_size for p in set(allsite))
 assert size<950_000_000,("Published files too large",size)
@@ -26,3 +26,5 @@ result={"generated_on":"2026-12-03","validated_on":"2026-12-11","version":"v65",
 target=root/"docs/audio-audit/2026-12-03-natural.json";target.parent.mkdir(exist_ok=True)
 target.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n")
 print(json.dumps({k:v for k,v in result.items() if k not in ["duration_warnings"]},ensure_ascii=False))
+
+print("DURATION_WARNINGS="+json.dumps(warnings,ensure_ascii=False),flush=True)
