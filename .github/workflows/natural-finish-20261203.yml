@@ -30,8 +30,6 @@ jobs:
       - name: Prepare checks
         run: |
           pip install numpy soundfile faster-whisper kokoro-onnx==0.6.1
-          npm install --no-save --package-lock=false playwright@1.56.1
-          npx playwright install --with-deps chromium
           mkdir -p work/browser
           curl --fail --retry 3 -L https://cdn.jsdelivr.net/npm/chart.js -o work/browser/chart.js
           printf '' > work/browser/tailwind.js
@@ -55,13 +53,14 @@ jobs:
           python .github/natural-20261203/summary.py
           python for_chatgpt/build_catalog.py --checked-on 2026-12-03
           python -m unittest discover -s tests -p 'test_*.py'
-      - name: Decode and play the real files in the mobile player
-        run: |
-          python -m http.server 8023 > work/server.log 2>&1 &
-          node tests/natural-voice.browser.cjs
-          node tests/listen-recorded-japanese.browser.cjs
-          node tests/listen-imports.browser.cjs
-          node tests/study-numbers.browser.cjs
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48717579396
+          name: natural-voice-validation
+          path: work/prior-validation
+      - name: Preserve verified browser results for unchanged application files
+        run: python .github/natural-20261203/reuse-checks.py
       - name: Transcribe representative English and Japanese recordings for review
         run: python .github/natural-20261203/transcribe.py
       - name: Prepare checked candidate

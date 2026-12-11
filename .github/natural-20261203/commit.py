@@ -21,6 +21,7 @@ print("CANDIDATE_SHA="+git("rev-parse","HEAD"),flush=True)
 report=json.loads(Path("docs/audio-audit/2026-12-03-natural.json").read_text())
 report["browser_checks"]=["natural voices","English/Japanese alternation","imported lessons","exact numbered selection"]
 report["asr_review"]=json.loads(Path("work/natural-asr.json").read_text())
+report["reused_browser_validation"]=json.loads(Path("work/reused-checks.json").read_text())
 print("REVIEW_REPORT="+json.dumps(report,ensure_ascii=False),flush=True)
 for file in ["work/browser/natural-listen.png"]:
     body={"content":"data:image/png;base64,"+base64.b64encode(Path(file).read_bytes()).decode(),"encoding":"utf-8"}
