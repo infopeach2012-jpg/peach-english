@@ -26,7 +26,7 @@ def run(language,model_dir,output,shard=0,shards=1):
     output=Path(output);output.mkdir(parents=True,exist_ok=True)
     texts=source_texts() if language=="en" else source_translations()
     items=[item for i,item in enumerate(sorted(texts.items())) if i%shards==shard]
-    pronunciation_path=ROOT/"data/audio_pronunciations.json"
+    pronunciation_path=ROOT/"audio/pronunciations.json"
     overrides=json.loads(pronunciation_path.read_text()) if language=="en" and pronunciation_path.exists() else {}
     model=setup(Path(model_dir));g2p=None
     if language=="ja":
