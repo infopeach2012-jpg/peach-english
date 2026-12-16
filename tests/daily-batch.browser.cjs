@@ -63,7 +63,10 @@ const expected=Object.fromEntries(batch.items.map((i,n)=>[i.key,manifest.entries
   await page.locator('#ls-number-select').click();
   await page.waitForFunction(()=>ends.some(s=>s.includes('/audio/ja/')),{},{timeout:30000});
   await page.locator('#ls-play').click();
-  assert.deepEqual(await page.evaluate(()=>({favorites:Store.progress.favorites,srs:Store.progress.srs})),saved);
+  const progress=await page.evaluate(()=>({favorites:Store.progress.favorites,srs:Store.progress.srs}));
+  assert.deepEqual(progress.favorites,saved.favorites);
+  for(const [key,value] of Object.entries(saved.srs))assert.deepEqual(progress.srs[key],value);
+  for(const item of batch.items)assert.equal(progress.srs[item.key].reps,1);
   await page.evaluate(()=>App.navigate('notes'));await page.waitForSelector('.note-entry');
   for(const width of [320,390,768,1024]){await page.setViewportSize({width,height:844});assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));}
   await page.setViewportSize({width:390,height:844});

@@ -1,4 +1,5 @@
 name: Add December 16 screenshot lessons
+# Preserve old review history while allowing new listening reviews.
 on:
   push:
     branches: ["codex/lessons-20261216-v66"]
