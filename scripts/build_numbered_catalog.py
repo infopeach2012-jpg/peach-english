@@ -10,6 +10,8 @@ OUT=ROOT/"docs/catalog"
 WORK=ROOT/"work/numbered-catalog";WORK.mkdir(parents=True,exist_ok=True)
 cat=json.loads((ROOT/"data/catalog.json").read_text()); rows=cat["items"]
 H=lambda v:html.escape(str(v),quote=True)
+year,month,day=cat["audit"]["checked_on"].split("-")
+created=f"{year}年{int(month)}月{int(day)}日"
 CSS=monthly.CSS+"""
 @page { @top-left{content:"これまでの学習・原資料 / 全文"} }
 .cover .month-number {font-size:78pt;letter-spacing:-3px;}
@@ -19,7 +21,7 @@ CSS=monthly.CSS+"""
 .source-code {font-size:8.6pt;white-space:pre-wrap;line-height:1.7;overflow-wrap:anywhere;}
 """
 p=['<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>教材番号付き 全学習内容・原資料</title><meta name="author" content="Speak Studio"><style>:root{--accent:#087c78;}'+CSS+'</style></head><body>']
-p.append('<section class="cover"><div class="cover-band"></div><div class="eyebrow">SPEAK STUDIO / COMPLETE COLLECTION</div><div class="month-number">'+str(len(rows))+'</div><h1>これまでの学習・原資料<br>番号付きの全文</h1><p class="tagline">英文・和訳・説明を、共通の番号で探せる一冊。</p><p class="description">学習日が分かる教材も、日付未記録の教材も収録しています。2025年・2026年の保存済みノート、フレーズ、会話、長文、スピーチ、パターン練習に加え、提出記録と原資料も後半にまとめています。</p><div class="cover-stats"><div class="stat"><strong>'+str(cat["audit"]["teaching_records"])+'</strong><span>学習教材</span></div><div class="stat"><strong>'+str(len(rows)-cat["audit"]["teaching_records"])+'</strong><span>提出記録・原資料など</span></div></div><p>アプリの「教材番号で探す」に、No.の数字を入力してください。</p><div class="cover-bottom">保存済みデータの文章化 ／ 作成：2026年12月3日<br>未確認OCR・旧版は出典記録として区別しています。<br>固定の教材番号は、月別PDF・アプリ・テキスト版で共通です。</div></section>')
+p.append('<section class="cover"><div class="cover-band"></div><div class="eyebrow">SPEAK STUDIO / COMPLETE COLLECTION</div><div class="month-number">'+str(len(rows))+'</div><h1>これまでの学習・原資料<br>番号付きの全文</h1><p class="tagline">英文・和訳・説明を、共通の番号で探せる一冊。</p><p class="description">学習日が分かる教材も、日付未記録の教材も収録しています。2025年・2026年の保存済みノート、フレーズ、会話、長文、スピーチ、パターン練習に加え、提出記録と原資料も後半にまとめています。</p><div class="cover-stats"><div class="stat"><strong>'+str(cat["audit"]["teaching_records"])+'</strong><span>学習教材</span></div><div class="stat"><strong>'+str(len(rows)-cat["audit"]["teaching_records"])+'</strong><span>提出記録・原資料など</span></div></div><p>アプリの「教材番号で探す」に、No.の数字を入力してください。</p><div class="cover-bottom">保存済みデータの文章化 ／ 作成：'+created+'<br>未確認OCR・旧版は出典記録として区別しています。<br>固定の教材番号は、月別PDF・アプリ・テキスト版で共通です。</div></section>')
 p.append('<section class="chapter" id="guide"><div class="chapter-no">CONTENTS</div><h1>収録内容と使い方</h1><p>番号をクリックすると、アプリで該当する全文・和訳・メモを開けます。PDF内では検索機能やしおりも使えます。学習教材と、その提出履歴は別の記録として番号を付けています。</p><ul class="toc">')
 for kind,label in cat["labels"].items():
     p.append(f'<li><a href="#kind-{kind}">{H(label)}（{cat["audit"]["counts"][kind]}件）</a></li>')

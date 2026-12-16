@@ -26,6 +26,8 @@ def run(language,model_dir,output,shard=0,shards=1):
     output=Path(output);output.mkdir(parents=True,exist_ok=True)
     texts=source_texts() if language=="en" else source_translations()
     items=[item for i,item in enumerate(sorted(texts.items())) if i%shards==shard]
+    pronunciation_path=ROOT/"data/audio_pronunciations.json"
+    overrides=json.loads(pronunciation_path.read_text()) if language=="en" and pronunciation_path.exists() else {}
     model=setup(Path(model_dir));g2p=None
     if language=="ja":
         from misaki.ja import JAG2P
@@ -34,6 +36,12 @@ def run(language,model_dir,output,shard=0,shards=1):
     report={"language":language,"voice":voice,"shard":shard,"shards":shards,"source_count":len(texts),"items":[]}
     started=time.monotonic()
     for i,(key,text) in enumerate(items,1):
+        spoken=text
+        if key in overrides:
+            entry=overrides[key]
+            if entry.get("source")!=text or not str(entry.get("spoken","")).strip():
+                raise ValueError("Stale or empty pronunciation override: "+key)
+            spoken=entry["spoken"]
         phonemes=g2p(text)[0] if g2p else None
         if g2p and not phonemes.strip():raise ValueError("Empty pronunciation: "+repr(text))
         variants=[]
@@ -42,7 +50,7 @@ def run(language,model_dir,output,shard=0,shards=1):
             relative=("clips/" if language=="en" else "ja/")+PREFIX+"/"+stem
             target=output/"audio"/(relative+".mp3");target.parent.mkdir(parents=True,exist_ok=True)
             if not target.exists():
-                samples,sr=model.create(phonemes if g2p else text,voice=voice,speed=speed,lang="en-us",is_phonemes=bool(g2p))
+                samples,sr=model.create(phonemes if g2p else spoken,voice=voice,speed=speed,lang="en-us",is_phonemes=bool(g2p))
                 samples=np.asarray(samples,dtype=np.float32)
                 if len(samples)<200 or not np.isfinite(samples).all() or np.max(np.abs(samples))<.00001:raise ValueError("Invalid synthesis: "+key)
                 samples*=10**(-4/20)/float(np.max(np.abs(samples)))
@@ -57,7 +65,7 @@ def run(language,model_dir,output,shard=0,shards=1):
             peak=float(np.max(np.abs(decoded)));rms=float(np.sqrt(np.mean(decoded*decoded)))
             assert sr==24000 and decoded.ndim==1 and np.isfinite(decoded).all() and .00001<rms and peak<.999,(key,suffix)
             variants.append({"key":key+suffix,"file":relative,"speed":speed,"sha256":digest(target.read_bytes()),"duration":len(decoded)/sr,"peak_dbfs":float(20*np.log10(peak))})
-        report["items"].append({"key":key,"text_sha256":digest(text.encode()),"variants":variants})
+        report["items"].append({"key":key,"text_sha256":digest(text.encode()),"synthesis_text":spoken,"variants":variants})
         if i%20==0 or i==len(items):print(json.dumps({"language":language,"shard":shard,"complete":i,"total":len(items),"seconds":round(time.monotonic()-started)},ensure_ascii=False),flush=True)
     directory=output/"manifests";directory.mkdir(exist_ok=True)
     (directory/f"{language}-{shard}.json").write_text(json.dumps(report,ensure_ascii=False,separators=(",",":"))+"\n")
