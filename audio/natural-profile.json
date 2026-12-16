@@ -13,15 +13,15 @@
       1.25,
       1.5
     ],
-    "utterances": 3377,
-    "files": 16885
+    "utterances": 3386,
+    "files": 16930
   },
   "japanese": {
     "voice": "jf_alpha",
     "pronunciation": "Misaki JAG2P 0.9.4 / UniDic",
     "native_rate": 1,
-    "utterances": 3351,
-    "files": 3351
+    "utterances": 3360,
+    "files": 3360
   },
   "encoding": {
     "format": "MP3",
@@ -30,5 +30,6 @@
     "bitrate_kbps": 96,
     "synthesis_peak_dbfs": -4
   },
-  "file_hashes_sha256": "1dfc9383b2d06d3d8b9c9b1cf52490abe6f3a6080c42fd0d15ec77e6e3c400ad"
+  "file_hashes_sha256": "8e2039e187ea579ae194c7416f1aa72684e9c06bd1ef1d8ca8860e3c99549aa9",
+  "updated_on": "2026-12-16"
 }

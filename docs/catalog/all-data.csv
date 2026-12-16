@@ -3151,6 +3151,15 @@
 3150,n1464,ノート,I'm glad you liked it.,(あなたに)気に入ってもらえて (私は) 嬉しいです。,補足：liked it はそれを気に入った。it が指すものは贈り物・料理・体験など、前の会話によって決まる。画像だけでは特定しない。,,,data/notes.json
 3151,n1465,ノート,I'm glad you had fun.,(あなたに)楽しんでもらえて (私は) 嬉しいです。,補足：have fun は楽しむ。had は have の過去形。7枚目の英文・和訳を本文に使用。8枚目の「I'm glad you had fun!」「(あなたに)楽しんでもらえて (私は) 嬉しいです！」は句読点違いとして保存し、同じ学習項目にまとめた。,,,data/notes.json
 3152,n1466,ノート,Come back anytime!,またいつでも来てください！,補足：anytime はいつでも。相手の都合のよいときにまた来てほしいと歓迎する表現。sometime soon（近いうちのいつか）との違いも確認する。,,,data/notes.json
+4226,n1467,ノート,The kitchen is so cramped.,キッチンがとても狭苦しいです。,補足：cramped は、場所が狭くて動きにくい・窮屈な様子。単に small（小さい）というより、狭苦しさを表す。so はここでは「とても」と程度を強めている。,,,data/notes.json
+4227,n1468,ノート,I worked in construction for a decade.,私は建設業界で10年働きました。,補足：work in＋業界で「〜業界で働く」。construction は建設業、a decade は10年間。for＋期間で働いた長さを示す。worked は過去形で、今も続いていることを表す現在完了形とは区別する。2枚目と3枚目は同一内容として整理。,,,data/notes.json
+4228,n1469,ノート,resume,履歴書,補足：ここでは履歴書を意味する名詞で、résumé とも綴る。発音は /ˈrezəmeɪ/。同じ綴りの動詞 resume（再開する、/rɪˈzuːm/）とは意味・発音が異なる。画像の表記 resume を本文に保持し、音声は名詞の読み方に合わせる。,,,data/notes.json
+4229,n1470,ノート,I worked in education for a year.,私は教育業界で1年働きました。,補足：education は教育で、work in education は教育分野・教育業界で働くという意味。for a year は1年間。業界を表す in と、期間を表す for の役割を区別する。,,,data/notes.json
+4230,n1471,ノート,I worked in hospitality for a couple of years.,私はホスピタリティ業界で2年ほど働きました。,補足：hospitality はホテル・飲食・観光など、おもてなしに関わる業界を指す。a couple of years は通常「2年ほど」で、文脈によってはおよそ2〜3年を指すこともある。ここでは画像の訳「2年ほど」を保持。,,,data/notes.json
+4231,n1472,ノート,"Wow, impressive!",わあ、すごいですね！,補足：Wow は驚きや感心を表す間投詞。impressive は「感心させる・すばらしい」。相手の経験や成果などを聞いたときの短い反応で、That's impressive! とも言える。,,,data/notes.json
+4232,n1473,ノート,I majored in computer science.,私は情報工学を専攻しました。,補足：major in＋学問分野で「〜を専攻する」。majored は過去形。computer science はコンピューター科学・情報科学を指し、ここでは画像の和訳「情報工学」を保持している。,,,data/notes.json
+4233,n1474,ノート,I'm a grad student.,私は大学院生です。,補足：grad student は graduate student の略で大学院生。a は1人の学生を表す。学部生は undergraduate student と呼ぶ。,,,data/notes.json
+4234,n1475,ノート,I handle customer complaints.,私は (顧客の) クレーム対応をしています。,補足：handle はここでは「対処する・対応する」。customer complaints は顧客からの苦情・クレーム。普段担当している業務なので現在形を使っている。,,,data/notes.json
 3153,d1a,会話,Are there any tickets left?,チケットはまだありますか?,tickets left=残りのチケット / sold out=売り切れ,,,data/dialogues.json
 3154,d1b,会話,We're sold out.,完売です。,tickets left=残りのチケット / sold out=売り切れ,,,data/dialogues.json
 3155,d2a,会話,It's my treat.,ここは私がおごるよ。,It's my treat=私のおごり / split the bill=割り勘にする,,,data/dialogues.json
@@ -3302,6 +3311,15 @@
 3301,ft_business,AI会話の開始文,Nice to meet you! I don't think we've met before. Could you tell me a little about yourself and your company?,,AI会話の開始文。和訳は未登録。,,,js/freetalk.js
 3302,ft_shopping,AI会話の開始文,Hi there! Welcome. Are you looking for anything in particular today?,,AI会話の開始文。和訳は未登録。,,,js/freetalk.js
 3303,ft_meat,AI会話の開始文,Hello! I run a restaurant and I'm looking for a new meat supplier. What kind of products do you offer?,,AI会話の開始文。和訳は未登録。,,,js/freetalk.js
+4235,2026-12-16-01:0,提出ごとの記録,The kitchen is so cramped.,キッチンがとても狭苦しいです。,補足：cramped は、場所が狭くて動きにくい・窮屈な様子。単に small（小さい）というより、狭苦しさを表す。so はここでは「とても」と程度を強めている。,,2026-12-16,data/imports/2026-12-16-01.json
+4236,2026-12-16-01:1,提出ごとの記録,I worked in construction for a decade.,私は建設業界で10年働きました。,補足：work in＋業界で「〜業界で働く」。construction は建設業、a decade は10年間。for＋期間で働いた長さを示す。worked は過去形で、今も続いていることを表す現在完了形とは区別する。2枚目と3枚目は同一内容として整理。,,2026-12-16,data/imports/2026-12-16-01.json
+4237,2026-12-16-01:2,提出ごとの記録,resume,履歴書,補足：ここでは履歴書を意味する名詞で、résumé とも綴る。発音は /ˈrezəmeɪ/。同じ綴りの動詞 resume（再開する、/rɪˈzuːm/）とは意味・発音が異なる。画像の表記 resume を本文に保持し、音声は名詞の読み方に合わせる。,,2026-12-16,data/imports/2026-12-16-01.json
+4238,2026-12-16-01:3,提出ごとの記録,I worked in education for a year.,私は教育業界で1年働きました。,補足：education は教育で、work in education は教育分野・教育業界で働くという意味。for a year は1年間。業界を表す in と、期間を表す for の役割を区別する。,,2026-12-16,data/imports/2026-12-16-01.json
+4239,2026-12-16-01:4,提出ごとの記録,I worked in hospitality for a couple of years.,私はホスピタリティ業界で2年ほど働きました。,補足：hospitality はホテル・飲食・観光など、おもてなしに関わる業界を指す。a couple of years は通常「2年ほど」で、文脈によってはおよそ2〜3年を指すこともある。ここでは画像の訳「2年ほど」を保持。,,2026-12-16,data/imports/2026-12-16-01.json
+4240,2026-12-16-01:5,提出ごとの記録,"Wow, impressive!",わあ、すごいですね！,補足：Wow は驚きや感心を表す間投詞。impressive は「感心させる・すばらしい」。相手の経験や成果などを聞いたときの短い反応で、That's impressive! とも言える。,,2026-12-16,data/imports/2026-12-16-01.json
+4241,2026-12-16-01:6,提出ごとの記録,I majored in computer science.,私は情報工学を専攻しました。,補足：major in＋学問分野で「〜を専攻する」。majored は過去形。computer science はコンピューター科学・情報科学を指し、ここでは画像の和訳「情報工学」を保持している。,,2026-12-16,data/imports/2026-12-16-01.json
+4242,2026-12-16-01:7,提出ごとの記録,I'm a grad student.,私は大学院生です。,補足：grad student は graduate student の略で大学院生。a は1人の学生を表す。学部生は undergraduate student と呼ぶ。,,2026-12-16,data/imports/2026-12-16-01.json
+4243,2026-12-16-01:8,提出ごとの記録,I handle customer complaints.,私は (顧客の) クレーム対応をしています。,補足：handle はここでは「対処する・対応する」。customer complaints は顧客からの苦情・クレーム。普段担当している業務なので現在形を使っている。,,2026-12-16,data/imports/2026-12-16-01.json
 3304,2026-12-01-01:0,提出ごとの記録,I'm glad you found it helpful.,あなたが役に立つと感じてくれてうれしいです。,補足：I'm glad (that) ... は〜で嬉しい。found は find の過去形で、find＋目的語＋形容詞は「〜を…だと感じる・思う」。found it helpful はそれが役に立つと感じたという意味。,,2026-12-01,data/imports/2026-12-01-01.json
 3305,2026-12-01-01:1,提出ごとの記録,I'm glad you liked the day trip.,(あなたに)(その)日帰り旅行を気に入ってもらえて (私は) 嬉しいです。,補足：liked は like の過去形。day trip は宿泊を伴わない日帰り旅行。I'm glad の後ろの that は省略できる。,,2026-12-01,data/imports/2026-12-01-01.json
 3306,2026-12-01-01:2,提出ごとの記録,Come back sometime soon!,またそのうちすぐに来てくださいね！,補足：come back は戻ってくる・また来る。sometime soon は近いうちのいつかで、具体的な日時を決めず再訪を歓迎する言い方。sometime（いつか）は sometimes（時々）とは異なる。,,2026-12-01,data/imports/2026-12-01-01.json
@@ -6576,3 +6594,63 @@ CHAPTER 07
   - 和訳: またいつでも来てください！
   - メモ: 補足：anytime はいつでも。相手の都合のよいときにまた来てほしいと歓迎する表現。sometime soon（近いうちのいつか）との違いも確認する。
 ",,,docs/lesson-notes/2026-12-01-01.md
+4244,doc:2026-12-16-01,教材の原資料,,,"# Speak画像：職歴・専攻・学業・顧客対応と住まい（9項目）
+
+追加日: 2026-12-16 / 教材の日付: 記載なし
+
+出典: 2026-12-16受領の画像10枚。主カードの英文と和訳を転記。2枚目と3枚目の I worked in construction for a decade. は同じ英文・和訳のため1項目に整理し、計9項目を収録。画像にない語句・文法・発音の説明は補足と明記。学習日は画像に記載なし。時刻・人数表示・アプリの操作表示・画面端の別カードは教材に含めない。resume は画像の和訳「履歴書」に基づく名詞として扱い、表示する原文を保持したまま音声用に同じ単語の綴り résumé を指定。
+
+英文・和訳は画像の主カードから転記。文法・語句・発音の説明は補足です。画像10枚のうち同一内容の1枚をまとめ、9項目を収録しています。
+
+## 住まいの広さ
+
+- **The kitchen is so cramped.**
+  - 和訳: キッチンがとても狭苦しいです。
+  - メモ: 補足：cramped は、場所が狭くて動きにくい・窮屈な様子。単に small（小さい）というより、狭苦しさを表す。so はここでは「とても」と程度を強めている。
+
+## 職歴を伝える
+
+- **I worked in construction for a decade.**
+  - 和訳: 私は建設業界で10年働きました。
+  - メモ: 補足：work in＋業界で「〜業界で働く」。construction は建設業、a decade は10年間。for＋期間で働いた長さを示す。worked は過去形で、今も続いていることを表す現在完了形とは区別する。2枚目と3枚目は同一内容として整理。
+
+## 仕事の語彙
+
+- **resume**
+  - 和訳: 履歴書
+  - メモ: 補足：ここでは履歴書を意味する名詞で、résumé とも綴る。発音は /ˈrezəmeɪ/。同じ綴りの動詞 resume（再開する、/rɪˈzuːm/）とは意味・発音が異なる。画像の表記 resume を本文に保持し、音声は名詞の読み方に合わせる。
+
+## 職歴を伝える
+
+- **I worked in education for a year.**
+  - 和訳: 私は教育業界で1年働きました。
+  - メモ: 補足：education は教育で、work in education は教育分野・教育業界で働くという意味。for a year は1年間。業界を表す in と、期間を表す for の役割を区別する。
+
+- **I worked in hospitality for a couple of years.**
+  - 和訳: 私はホスピタリティ業界で2年ほど働きました。
+  - メモ: 補足：hospitality はホテル・飲食・観光など、おもてなしに関わる業界を指す。a couple of years は通常「2年ほど」で、文脈によってはおよそ2〜3年を指すこともある。ここでは画像の訳「2年ほど」を保持。
+
+## 相手への反応
+
+- **Wow, impressive!**
+  - 和訳: わあ、すごいですね！
+  - メモ: 補足：Wow は驚きや感心を表す間投詞。impressive は「感心させる・すばらしい」。相手の経験や成果などを聞いたときの短い反応で、That's impressive! とも言える。
+
+## 専攻を伝える
+
+- **I majored in computer science.**
+  - 和訳: 私は情報工学を専攻しました。
+  - メモ: 補足：major in＋学問分野で「〜を専攻する」。majored は過去形。computer science はコンピューター科学・情報科学を指し、ここでは画像の和訳「情報工学」を保持している。
+
+## 学業について話す
+
+- **I'm a grad student.**
+  - 和訳: 私は大学院生です。
+  - メモ: 補足：grad student は graduate student の略で大学院生。a は1人の学生を表す。学部生は undergraduate student と呼ぶ。
+
+## 日常業務を伝える
+
+- **I handle customer complaints.**
+  - 和訳: 私は (顧客の) クレーム対応をしています。
+  - メモ: 補足：handle はここでは「対処する・対応する」。customer complaints は顧客からの苦情・クレーム。普段担当している業務なので現在形を使っている。
+",,,docs/lesson-notes/2026-12-16-01.md

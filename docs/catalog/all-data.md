@@ -2,7 +2,7 @@
 
 保存中の教材JSON・全提出記録・教材文書・旧単一ファイル版・未確認OCR原文を照合。追加画像は提出ごとの記録に枚数・転記範囲を保存。過去の元画像・Excel・PDFファイル自体はこの環境にないため、保存済みの転記との照合であり、元画像全点の再読取ではない。端末内の学習履歴とAI生成会話は個人のブラウザ内にあり、この公開教材一覧には含めない。件数は表現の重複を含む記録数。
 
-確認日: 2026-12-03 / 全4225記録
+確認日: 2026-12-16 / 全4244記録
 
 ## フレーズ（1686件）
 
@@ -15180,7 +15180,7 @@ messy
 既存例文 My room is so messy. と関連
 出典: data/phrases.json / Excel 2026-10-29 #1369
 
-## ノート（1466件）
+## ノート（1475件）
 
 ### n1
 
@@ -28376,6 +28376,87 @@ Come back anytime!
 補足：anytime はいつでも。相手の都合のよいときにまた来てほしいと歓迎する表現。sometime soon（近いうちのいつか）との違いも確認する。
 出典: data/notes.json / ノート
 
+### n1467
+
+教材番号: 4226
+
+The kitchen is so cramped.
+キッチンがとても狭苦しいです。
+補足：cramped は、場所が狭くて動きにくい・窮屈な様子。単に small（小さい）というより、狭苦しさを表す。so はここでは「とても」と程度を強めている。
+出典: data/notes.json / ノート
+
+### n1468
+
+教材番号: 4227
+
+I worked in construction for a decade.
+私は建設業界で10年働きました。
+補足：work in＋業界で「〜業界で働く」。construction は建設業、a decade は10年間。for＋期間で働いた長さを示す。worked は過去形で、今も続いていることを表す現在完了形とは区別する。2枚目と3枚目は同一内容として整理。
+出典: data/notes.json / ノート
+
+### n1469
+
+教材番号: 4228
+
+resume
+履歴書
+補足：ここでは履歴書を意味する名詞で、résumé とも綴る。発音は /ˈrezəmeɪ/。同じ綴りの動詞 resume（再開する、/rɪˈzuːm/）とは意味・発音が異なる。画像の表記 resume を本文に保持し、音声は名詞の読み方に合わせる。
+出典: data/notes.json / ノート
+
+### n1470
+
+教材番号: 4229
+
+I worked in education for a year.
+私は教育業界で1年働きました。
+補足：education は教育で、work in education は教育分野・教育業界で働くという意味。for a year は1年間。業界を表す in と、期間を表す for の役割を区別する。
+出典: data/notes.json / ノート
+
+### n1471
+
+教材番号: 4230
+
+I worked in hospitality for a couple of years.
+私はホスピタリティ業界で2年ほど働きました。
+補足：hospitality はホテル・飲食・観光など、おもてなしに関わる業界を指す。a couple of years は通常「2年ほど」で、文脈によってはおよそ2〜3年を指すこともある。ここでは画像の訳「2年ほど」を保持。
+出典: data/notes.json / ノート
+
+### n1472
+
+教材番号: 4231
+
+Wow, impressive!
+わあ、すごいですね！
+補足：Wow は驚きや感心を表す間投詞。impressive は「感心させる・すばらしい」。相手の経験や成果などを聞いたときの短い反応で、That's impressive! とも言える。
+出典: data/notes.json / ノート
+
+### n1473
+
+教材番号: 4232
+
+I majored in computer science.
+私は情報工学を専攻しました。
+補足：major in＋学問分野で「〜を専攻する」。majored は過去形。computer science はコンピューター科学・情報科学を指し、ここでは画像の和訳「情報工学」を保持している。
+出典: data/notes.json / ノート
+
+### n1474
+
+教材番号: 4233
+
+I'm a grad student.
+私は大学院生です。
+補足：grad student は graduate student の略で大学院生。a は1人の学生を表す。学部生は undergraduate student と呼ぶ。
+出典: data/notes.json / ノート
+
+### n1475
+
+教材番号: 4234
+
+I handle customer complaints.
+私は (顧客の) クレーム対応をしています。
+補足：handle はここでは「対処する・対応する」。customer complaints は顧客からの苦情・クレーム。普段担当している業務なので現在形を使っている。
+出典: data/notes.json / ノート
+
 ## 会話（86件）
 
 ### d1a
@@ -29745,7 +29826,88 @@ Hello! I run a restaurant and I'm looking for a new meat supplier. What kind of 
 AI会話の開始文。和訳は未登録。
 出典: js/freetalk.js / AI会話 · meat
 
-## 提出ごとの記録（378件）
+## 提出ごとの記録（387件）
+
+### 2026-12-16-01:0
+
+教材番号: 4235
+
+The kitchen is so cramped.
+キッチンがとても狭苦しいです。
+補足：cramped は、場所が狭くて動きにくい・窮屈な様子。単に small（小さい）というより、狭苦しさを表す。so はここでは「とても」と程度を強めている。
+出典: data/imports/2026-12-16-01.json / Speak画像：職歴・専攻・学業・顧客対応と住まい（9項目）
+
+### 2026-12-16-01:1
+
+教材番号: 4236
+
+I worked in construction for a decade.
+私は建設業界で10年働きました。
+補足：work in＋業界で「〜業界で働く」。construction は建設業、a decade は10年間。for＋期間で働いた長さを示す。worked は過去形で、今も続いていることを表す現在完了形とは区別する。2枚目と3枚目は同一内容として整理。
+出典: data/imports/2026-12-16-01.json / Speak画像：職歴・専攻・学業・顧客対応と住まい（9項目）
+
+### 2026-12-16-01:2
+
+教材番号: 4237
+
+resume
+履歴書
+補足：ここでは履歴書を意味する名詞で、résumé とも綴る。発音は /ˈrezəmeɪ/。同じ綴りの動詞 resume（再開する、/rɪˈzuːm/）とは意味・発音が異なる。画像の表記 resume を本文に保持し、音声は名詞の読み方に合わせる。
+出典: data/imports/2026-12-16-01.json / Speak画像：職歴・専攻・学業・顧客対応と住まい（9項目）
+
+### 2026-12-16-01:3
+
+教材番号: 4238
+
+I worked in education for a year.
+私は教育業界で1年働きました。
+補足：education は教育で、work in education は教育分野・教育業界で働くという意味。for a year は1年間。業界を表す in と、期間を表す for の役割を区別する。
+出典: data/imports/2026-12-16-01.json / Speak画像：職歴・専攻・学業・顧客対応と住まい（9項目）
+
+### 2026-12-16-01:4
+
+教材番号: 4239
+
+I worked in hospitality for a couple of years.
+私はホスピタリティ業界で2年ほど働きました。
+補足：hospitality はホテル・飲食・観光など、おもてなしに関わる業界を指す。a couple of years は通常「2年ほど」で、文脈によってはおよそ2〜3年を指すこともある。ここでは画像の訳「2年ほど」を保持。
+出典: data/imports/2026-12-16-01.json / Speak画像：職歴・専攻・学業・顧客対応と住まい（9項目）
+
+### 2026-12-16-01:5
+
+教材番号: 4240
+
+Wow, impressive!
+わあ、すごいですね！
+補足：Wow は驚きや感心を表す間投詞。impressive は「感心させる・すばらしい」。相手の経験や成果などを聞いたときの短い反応で、That's impressive! とも言える。
+出典: data/imports/2026-12-16-01.json / Speak画像：職歴・専攻・学業・顧客対応と住まい（9項目）
+
+### 2026-12-16-01:6
+
+教材番号: 4241
+
+I majored in computer science.
+私は情報工学を専攻しました。
+補足：major in＋学問分野で「〜を専攻する」。majored は過去形。computer science はコンピューター科学・情報科学を指し、ここでは画像の和訳「情報工学」を保持している。
+出典: data/imports/2026-12-16-01.json / Speak画像：職歴・専攻・学業・顧客対応と住まい（9項目）
+
+### 2026-12-16-01:7
+
+教材番号: 4242
+
+I'm a grad student.
+私は大学院生です。
+補足：grad student は graduate student の略で大学院生。a は1人の学生を表す。学部生は undergraduate student と呼ぶ。
+出典: data/imports/2026-12-16-01.json / Speak画像：職歴・専攻・学業・顧客対応と住まい（9項目）
+
+### 2026-12-16-01:8
+
+教材番号: 4243
+
+I handle customer complaints.
+私は (顧客の) クレーム対応をしています。
+補足：handle はここでは「対処する・対応する」。customer complaints は顧客からの苦情・クレーム。普段担当している業務なので現在形を使っている。
+出典: data/imports/2026-12-16-01.json / Speak画像：職歴・専攻・学業・顧客対応と住まい（9項目）
 
 ### 2026-12-01-01:0
 
@@ -37869,7 +38031,7 @@ Try not to interrupt her next time.
 旧版保存用の原文。現在の教材では修正されています。型: Try not to ___ next time／interrupt＝話を遮る
 出典: SpeakStudio.html / 単一ファイル旧版 · フレーズ
 
-## 教材の原資料（20件）
+## 教材の原資料（21件）
 
 ### doc:2026-10-30-01
 
@@ -40402,3 +40564,71 @@ CHAPTER 07
   - メモ: 補足：anytime はいつでも。相手の都合のよいときにまた来てほしいと歓迎する表現。sometime soon（近いうちのいつか）との違いも確認する。
 
 出典: docs/lesson-notes/2026-12-01-01.md / Speak画像：相手の体験を喜ぶ・次回の訪問を歓迎する（8項目）
+
+### doc:2026-12-16-01
+
+教材番号: 4244
+
+
+
+# Speak画像：職歴・専攻・学業・顧客対応と住まい（9項目）
+
+追加日: 2026-12-16 / 教材の日付: 記載なし
+
+出典: 2026-12-16受領の画像10枚。主カードの英文と和訳を転記。2枚目と3枚目の I worked in construction for a decade. は同じ英文・和訳のため1項目に整理し、計9項目を収録。画像にない語句・文法・発音の説明は補足と明記。学習日は画像に記載なし。時刻・人数表示・アプリの操作表示・画面端の別カードは教材に含めない。resume は画像の和訳「履歴書」に基づく名詞として扱い、表示する原文を保持したまま音声用に同じ単語の綴り résumé を指定。
+
+英文・和訳は画像の主カードから転記。文法・語句・発音の説明は補足です。画像10枚のうち同一内容の1枚をまとめ、9項目を収録しています。
+
+## 住まいの広さ
+
+- **The kitchen is so cramped.**
+  - 和訳: キッチンがとても狭苦しいです。
+  - メモ: 補足：cramped は、場所が狭くて動きにくい・窮屈な様子。単に small（小さい）というより、狭苦しさを表す。so はここでは「とても」と程度を強めている。
+
+## 職歴を伝える
+
+- **I worked in construction for a decade.**
+  - 和訳: 私は建設業界で10年働きました。
+  - メモ: 補足：work in＋業界で「〜業界で働く」。construction は建設業、a decade は10年間。for＋期間で働いた長さを示す。worked は過去形で、今も続いていることを表す現在完了形とは区別する。2枚目と3枚目は同一内容として整理。
+
+## 仕事の語彙
+
+- **resume**
+  - 和訳: 履歴書
+  - メモ: 補足：ここでは履歴書を意味する名詞で、résumé とも綴る。発音は /ˈrezəmeɪ/。同じ綴りの動詞 resume（再開する、/rɪˈzuːm/）とは意味・発音が異なる。画像の表記 resume を本文に保持し、音声は名詞の読み方に合わせる。
+
+## 職歴を伝える
+
+- **I worked in education for a year.**
+  - 和訳: 私は教育業界で1年働きました。
+  - メモ: 補足：education は教育で、work in education は教育分野・教育業界で働くという意味。for a year は1年間。業界を表す in と、期間を表す for の役割を区別する。
+
+- **I worked in hospitality for a couple of years.**
+  - 和訳: 私はホスピタリティ業界で2年ほど働きました。
+  - メモ: 補足：hospitality はホテル・飲食・観光など、おもてなしに関わる業界を指す。a couple of years は通常「2年ほど」で、文脈によってはおよそ2〜3年を指すこともある。ここでは画像の訳「2年ほど」を保持。
+
+## 相手への反応
+
+- **Wow, impressive!**
+  - 和訳: わあ、すごいですね！
+  - メモ: 補足：Wow は驚きや感心を表す間投詞。impressive は「感心させる・すばらしい」。相手の経験や成果などを聞いたときの短い反応で、That's impressive! とも言える。
+
+## 専攻を伝える
+
+- **I majored in computer science.**
+  - 和訳: 私は情報工学を専攻しました。
+  - メモ: 補足：major in＋学問分野で「〜を専攻する」。majored は過去形。computer science はコンピューター科学・情報科学を指し、ここでは画像の和訳「情報工学」を保持している。
+
+## 学業について話す
+
+- **I'm a grad student.**
+  - 和訳: 私は大学院生です。
+  - メモ: 補足：grad student は graduate student の略で大学院生。a は1人の学生を表す。学部生は undergraduate student と呼ぶ。
+
+## 日常業務を伝える
+
+- **I handle customer complaints.**
+  - 和訳: 私は (顧客の) クレーム対応をしています。
+  - メモ: 補足：handle はここでは「対処する・対応する」。customer complaints は顧客からの苦情・クレーム。普段担当している業務なので現在形を使っている。
+
+出典: docs/lesson-notes/2026-12-16-01.md / Speak画像：職歴・専攻・学業・顧客対応と住まい（9項目）

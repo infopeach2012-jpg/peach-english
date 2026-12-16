@@ -1,0 +1,376 @@
+{
+  "date": "2026-12-16",
+  "batch": "2026-12-16-01",
+  "version": "v66",
+  "screenshots": 10,
+  "duplicate_screenshots": 1,
+  "new_notes": 9,
+  "reused_notes": 0,
+  "numbered_items": [
+    {
+      "key": "n1467",
+      "number": 4226,
+      "en": "The kitchen is so cramped."
+    },
+    {
+      "key": "n1468",
+      "number": 4227,
+      "en": "I worked in construction for a decade."
+    },
+    {
+      "key": "n1469",
+      "number": 4228,
+      "en": "resume"
+    },
+    {
+      "key": "n1470",
+      "number": 4229,
+      "en": "I worked in education for a year."
+    },
+    {
+      "key": "n1471",
+      "number": 4230,
+      "en": "I worked in hospitality for a couple of years."
+    },
+    {
+      "key": "n1472",
+      "number": 4231,
+      "en": "Wow, impressive!"
+    },
+    {
+      "key": "n1473",
+      "number": 4232,
+      "en": "I majored in computer science."
+    },
+    {
+      "key": "n1474",
+      "number": 4233,
+      "en": "I'm a grad student."
+    },
+    {
+      "key": "n1475",
+      "number": 4234,
+      "en": "I handle customer complaints."
+    }
+  ],
+  "notes_total": 1475,
+  "catalog_total": 4244,
+  "added_english_files": 45,
+  "added_japanese_files": 9,
+  "english": {
+    "source_text_count": 3386,
+    "index_count": 16930,
+    "file_count": 16930,
+    "decoded_files": 16930,
+    "groups": {
+      "p": 1686,
+      "n": 1475,
+      "d": 86,
+      "r": 69,
+      "s": 24,
+      "patterns": 40,
+      "freetalk": 6
+    },
+    "problems": [],
+    "duration_warnings": [
+      {
+        "key": "p904@fast",
+        "duration": 2.5797,
+        "expected": 2.2685,
+        "error": 0.3111
+      },
+      {
+        "key": "p977@fast",
+        "duration": 2.3663,
+        "expected": 2.0467,
+        "error": 0.3197
+      },
+      {
+        "key": "p992@fast",
+        "duration": 2.6223,
+        "expected": 2.3027,
+        "error": 0.3197
+      },
+      {
+        "key": "p999@fast",
+        "duration": 2.8783,
+        "expected": 2.5587,
+        "error": 0.3197
+      },
+      {
+        "key": "p1036@fast",
+        "duration": 3.2197,
+        "expected": 2.8659,
+        "error": 0.3538
+      },
+      {
+        "key": "p1114@fast",
+        "duration": 2.858,
+        "expected": 2.5245,
+        "error": 0.3334
+      },
+      {
+        "key": "p1201@fast",
+        "duration": 2.537,
+        "expected": 2.2173,
+        "error": 0.3197
+      },
+      {
+        "key": "p1476@fast",
+        "duration": 2.729,
+        "expected": 2.4221,
+        "error": 0.3069
+      },
+      {
+        "key": "n584@fast",
+        "duration": 3.497,
+        "expected": 3.1219,
+        "error": 0.3751
+      },
+      {
+        "key": "n683@fast",
+        "duration": 2.5797,
+        "expected": 2.2685,
+        "error": 0.3111
+      },
+      {
+        "key": "n688@fast",
+        "duration": 3.05,
+        "expected": 2.7123,
+        "error": 0.3377
+      },
+      {
+        "key": "n743@fast",
+        "duration": 2.8783,
+        "expected": 2.5587,
+        "error": 0.3197
+      },
+      {
+        "key": "n771@fast",
+        "duration": 2.5583,
+        "expected": 2.2344,
+        "error": 0.3239
+      },
+      {
+        "key": "n784@fast",
+        "duration": 2.7717,
+        "expected": 2.4563,
+        "error": 0.3154
+      },
+      {
+        "key": "n789@fast",
+        "duration": 2.6437,
+        "expected": 2.3368,
+        "error": 0.3069
+      },
+      {
+        "key": "n850@fast",
+        "duration": 3.497,
+        "expected": 3.1219,
+        "error": 0.3751
+      },
+      {
+        "key": "n915@fast",
+        "duration": 2.8357,
+        "expected": 2.5245,
+        "error": 0.3111
+      },
+      {
+        "key": "n917@fast",
+        "duration": 3.4543,
+        "expected": 3.0707,
+        "error": 0.3837
+      },
+      {
+        "key": "n938@fast",
+        "duration": 4.97,
+        "expected": 4.4368,
+        "error": 0.5332
+      },
+      {
+        "key": "n961@fast",
+        "duration": 4.1583,
+        "expected": 3.7021,
+        "error": 0.4562
+      },
+      {
+        "key": "n996@fast",
+        "duration": 3.8597,
+        "expected": 3.3779,
+        "error": 0.4818
+      },
+      {
+        "key": "n1013@fast",
+        "duration": 6.185,
+        "expected": 5.512,
+        "error": 0.673
+      },
+      {
+        "key": "n1101@fast",
+        "duration": 3.0277,
+        "expected": 2.6611,
+        "error": 0.3666
+      },
+      {
+        "key": "n1148@fast",
+        "duration": 3.6037,
+        "expected": 3.156,
+        "error": 0.4477
+      },
+      {
+        "key": "n1199@fast",
+        "duration": 2.8783,
+        "expected": 2.5416,
+        "error": 0.3367
+      },
+      {
+        "key": "n1224@fast",
+        "duration": 2.8357,
+        "expected": 2.4733,
+        "error": 0.3623
+      },
+      {
+        "key": "n1348@fast",
+        "duration": 2.9637,
+        "expected": 2.6099,
+        "error": 0.3538
+      },
+      {
+        "key": "d28a@fast",
+        "duration": 2.5797,
+        "expected": 2.2685,
+        "error": 0.3111
+      },
+      {
+        "key": "d42b@fast",
+        "duration": 3.1983,
+        "expected": 2.8317,
+        "error": 0.3666
+      },
+      {
+        "key": "s1_8@fast",
+        "duration": 2.5583,
+        "expected": 2.2515,
+        "error": 0.3069
+      }
+    ],
+    "edge_warnings": [],
+    "sample_rates": [
+      24000
+    ],
+    "peak_dbfs_max": -2.7990399759607163
+  },
+  "japanese": {
+    "engine": "Kokoro v1.0 (kokoro-onnx 0.6.1)",
+    "voice": "jf_alpha",
+    "generated_on": "2026-12-03",
+    "source_translations": 3360,
+    "index_count": 3360,
+    "file_count": 3360,
+    "decoded_files": 3360,
+    "problems": [],
+    "duration_seconds": 9707.44,
+    "peak_dbfs_max": -4.134998178249678,
+    "sample_rates": [
+      24000
+    ]
+  },
+  "all_existing_audio_sha256_unchanged": true,
+  "all_existing_numbers_unchanged": true,
+  "pronunciation": {
+    "source": "resume",
+    "meaning": "履歴書",
+    "spoken": "résumé",
+    "espeak_ipa": "ɹˈɛzuːmˌeɪ"
+  },
+  "new_file_sha256": {
+    "clips/natural-v1/n1468_faster": "24eeb80281df3d9f3cadf2260feeb7dee1d58e628842196288825bfeed24c44c",
+    "ja/natural-v1/64847b51d7dc95231ecce2c0": "315922699e0537e78e3298ce68478a8727bdadcb902ecd85878fce064f770fa9",
+    "clips/natural-v1/n1471_slow": "21c3e1bc70cf063a58f6201b4872a3e3d035e36c8d6770c00841175a01d413ad",
+    "clips/natural-v1/n1472_fast": "4282f333a133b2873ac3d166ae5011a5f0a55210301c9df0e8a55d4b0c6bf074",
+    "clips/natural-v1/n1475_faster": "82a2cb68ce96caa13b25de7771fdb02987c047d2ea08802e13cceb6852f3ebd5",
+    "clips/natural-v1/n1467_gentle": "5a1e2a3aaeb39ebb0ad6b4ec311b1aeee0f55b544c7cc06fc460598a6db8f166",
+    "clips/natural-v1/n1469_gentle": "fc77b72a217827dc0bb2dcacabdba9544b58f27e921a21a98f244ffb67bdcdf3",
+    "clips/natural-v1/n1473": "a78eb4aa29b1993865b55fd35b0f6d46823408a8a61a5269738cf391285d0ee5",
+    "ja/natural-v1/5af709c57f035f27e41b14c2": "7e6be9b6557b85054a4ba610014a194c8ae20cd7ec29ad381a9d88bd5397ddce",
+    "clips/natural-v1/n1474_gentle": "7cc8d752a91df3357966741e6786d6da2e255b509a4283d74eedaf688114c43c",
+    "clips/natural-v1/n1474": "af8159dfc7e9508b1c183e356b6204578bdcd6e19b6891f5c5f466bfe392c9f3",
+    "ja/natural-v1/1dde1409434c8d057eb1b1e1": "d0a03a7af3d8c917582668d3303f1553196fba4475395fa16d0d6a18dda32a93",
+    "clips/natural-v1/n1468_gentle": "faadcdb588a52ba2c753a3cfb889974a6652468e0f1754076da26a89a2b18a4c",
+    "clips/natural-v1/n1472": "e6c1688d4c8d68a663fb1c5047e5c7ade89b4a08ac94e6bf5aabb5f9909dff91",
+    "clips/natural-v1/n1468": "30f5ef9528bd29b52113621145811cd7aaa9bcce941299698c1f01cdd1fe35d8",
+    "clips/natural-v1/n1473_gentle": "29d73f789bfefd3dae3e7774dea71a8835e35add2774db87ec1b501ffd0df581",
+    "clips/natural-v1/n1472_slow": "110469913da1d5206108b62e456b5382447460dd3e84380020ce3d00b14d4967",
+    "clips/natural-v1/n1470": "ba24cf3311b3e09094ea13afa48bebad784d1091491daeac6a2459440d4796ab",
+    "clips/natural-v1/n1470_gentle": "0fa2c71b654d78369b47ed7ff8d31295044fd73a66ca52261cdcbe6714069f06",
+    "clips/natural-v1/n1471_fast": "df9433cb871e27ab13038b226b0c6c12f298ce6211e7c057eac6e9b408a20420",
+    "clips/natural-v1/n1474_fast": "cae2c351d0c666a22222ed633a633855b37ce67b4b2509ebd37399fb2028db48",
+    "clips/natural-v1/n1467": "0dd9d36dc40bfc51a45103fa439278e5db058944396120c0d2feb3f0c9fb3576",
+    "ja/natural-v1/d2b3cdae5d7ee1bd6c798af7": "134b949fc4fa57c40991dd4b58a97146eb7e3a7a9758eabf008d9eed7b0537af",
+    "clips/natural-v1/n1469_fast": "cfc556ae6b4e3feacbe53abcab7a83fe4f2c7c298e6ef93a834eb1ff1487216b",
+    "clips/natural-v1/n1473_slow": "48c7d96e323f1533704695523e1907848501fb7f7adff13b846c2c2056819114",
+    "ja/natural-v1/3a25f47b9e07484a00c6cf94": "3bde879d19aa562a6daf4059ac8f9ca3ef5a10832d8132625333da099f6856c5",
+    "clips/natural-v1/n1475": "89f9b781e31763092b18047794b21dbe410e00b31d905e0ce5ec17d0208ee405",
+    "ja/natural-v1/e9e19ddd15885e0550cd401e": "3bd49f31ed88d0eeb6944933d2fc095c04ad46d39a94c127f2204294d346af5d",
+    "clips/natural-v1/n1471": "aa8ca97ec2aaf7c47abe160b8ba711ffae242da4f521df2d71f3fdc6612b32ad",
+    "clips/natural-v1/n1473_fast": "92ed0a45a2eada6212fec8009c1e46bb65d6bd22af5ca8d9bb4c49f586d6f6cb",
+    "clips/natural-v1/n1472_faster": "6088eecd9f7df8eee9f4ace73746fd145f2d10955ffc24022885ea837a1657f1",
+    "ja/natural-v1/8ce462c8d7f1529cf45f903e": "7699bcba1f3f3b4553a66df8d3b6de794a31b04ef0efc28acd7c9204de870c7b",
+    "clips/natural-v1/n1467_fast": "584e37d437c9501090977fd5077a69fb9ba62fdf581631bd51be7a7cd5c9a0e1",
+    "clips/natural-v1/n1473_faster": "8cad56552183198c9fa893f6c51947ad27230d987c94a71f5f929fe4424c0e7f",
+    "clips/natural-v1/n1474_faster": "c0cb292ab1cb0321b7268e30309e26c2d8a686276a84f3b9f760a3ec7f56d8bd",
+    "clips/natural-v1/n1469_faster": "c183a9fdfe7a7c39ca6f79819f01c0a74a9b635141cdc3e891899b43c468f495",
+    "clips/natural-v1/n1470_faster": "3ca90b95261f1e5b94fde4585614323e1e01aa0a2c940de96b9d6195912c402a",
+    "clips/natural-v1/n1468_slow": "f9c1e09f00384af48bcd32df84858ddb09dc109961d359be4f0cb1b643192c3f",
+    "clips/natural-v1/n1467_slow": "9110e26c78c9f72d1db28561e3a2b7980e338a0581335ee5880bdb9de0b2fd7a",
+    "ja/natural-v1/0afad403d4ef2119070300e8": "1de405efbdda5289f8129871c99a2ecf0880df8218ef84b5a3148566f0a4cee0",
+    "clips/natural-v1/n1474_slow": "268419273dcd4216efc07870e1ff82b7e0e4190a5f188419de2403a5492b2875",
+    "clips/natural-v1/n1475_gentle": "d89a438c480d20791537391ee76be1eb1c0cae4159af21bd27b669d08d0dad28",
+    "clips/natural-v1/n1471_faster": "78246660722541492f324f5dbcbc4c305581053d7b70111e790542d9bb68141d",
+    "clips/natural-v1/n1470_slow": "09f25d2390a118c395829ef7381ae76e7f59eb8c25fa8ace575e983bfca80aaf",
+    "clips/natural-v1/n1467_faster": "ec15c293861ab2e944a1e7dd281b27c8c7407ba3c952f79aaae34479055d8cdf",
+    "clips/natural-v1/n1475_slow": "4a0c553e58aef91c30d12b7465dbed3f396a17b4c5f4bd6a81dd94d7ab2f540a",
+    "clips/natural-v1/n1470_fast": "8b468f1a5b78bb2080df8063b86f0b662ffefd77ded87c01d075c93ddcff661f",
+    "clips/natural-v1/n1472_gentle": "6abacc7e37233594ef8c632c1cfaad73ee4e9914db22fe1cae96bc568d51e762",
+    "ja/natural-v1/a294eecee32492edfd4ed796": "54ae6dd5116624013ea681f6fef83ef9ec11887e0548facf15a19569a3ff7245",
+    "clips/natural-v1/n1469": "616434d577302e3675b2d591ae57c616991db8c2910695f2294bda4e7f3f8f4c",
+    "clips/natural-v1/n1469_slow": "86389b7356016ff7afdcc8aa3f3ef8855b03734da1f25f90a2ea8eeae85df8ab",
+    "clips/natural-v1/n1471_gentle": "c72890456d3dd79b3f9ca08fe45a9436550efd07ae418e54c6ebaefdcfd4a2fd",
+    "clips/natural-v1/n1475_fast": "5a9ff987aa64af70655c9b74be9cb563141e422b922a29b4a77fab40d0b840a2",
+    "clips/natural-v1/n1468_fast": "c14a261e3b36bcb8c70f4939b75f4418ee86cc3b13aea9b1fd2f709dc3de4c8f"
+  },
+  "browser_checks": "All nine English/Japanese pairs; all five English rates; situation lists; exact study numbers; 320-1024px layout; saved favorites and SRS",
+  "pdf": {
+    "file": "docs/catalog/all-numbered.pdf",
+    "records": 4244,
+    "teaching_records": 3312,
+    "pages": 671,
+    "bytes": 3205564,
+    "sha256": "9a0818af309c6be25dab2b121b1f5890ad892e03ae45423770d6fa8db0f10f2c",
+    "all_source_text_present": true,
+    "all_fonts_embedded": true,
+    "all_numbers_present": true,
+    "review_images": [
+      {
+        "page": 1,
+        "blob": "f0de16cb46a9bf7fbbcfc5101667ca9f3b3b8fa2"
+      },
+      {
+        "page": 2,
+        "blob": "719fb87435e71a548b534f7b966d551d5c98e345"
+      },
+      {
+        "page": 3,
+        "blob": "a68fd498ff9420d8df90687993c4b620577937d4"
+      },
+      {
+        "page": 336,
+        "blob": "c527f73f9068a103cf2ffec1a1b6e1e6954f9e9b"
+      },
+      {
+        "page": 671,
+        "blob": "e14ff7a343f66e31f9ae49a1d27185411432416f"
+      }
+    ]
+  }
+}

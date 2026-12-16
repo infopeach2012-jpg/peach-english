@@ -1,22 +1,22 @@
 {
-  "checked_on": "2026-12-03",
-  "catalog_records": 4225,
-  "teaching_records": 3303,
+  "checked_on": "2026-12-16",
+  "catalog_records": 4244,
+  "teaching_records": 3312,
   "counts": {
     "phrases": 1686,
-    "notes": 1466,
+    "notes": 1475,
     "dialogues": 86,
     "reading": 12,
     "speeches": 7,
     "patterns": 40,
     "freetalk": 6,
-    "batches": 378,
+    "batches": 387,
     "ocr": 512,
     "legacy": 12,
-    "documents": 20
+    "documents": 21
   },
-  "manifests_checked": 19,
-  "batch_occurrences": 378,
+  "manifests_checked": 20,
+  "batch_occurrences": 387,
   "legacy_counts": {
     "dialogues": 43,
     "notes": 1124,
@@ -27,16 +27,17 @@
   "legacy_differences": 12,
   "source_sha256": {
     "data/phrases.json": "3ec19280e6d6cab8c820325d6027db2e4349844948938a8c8fcd091257270358",
-    "data/notes.json": "5d768dd3c6b9ed7aa8b777a8b20be623fb6f291ffd1b8e56ded1cf2228d8ab89",
+    "data/notes.json": "0c1ad6d5bff6c92cf4e3fbc70a5c2599f8dde6a07102004e81ed64eb3212b92b",
     "data/dialogues.json": "0da63a5178c222d507a5b1d25e8de4092396650aceb9540eebfdd0d26d40bc87",
     "data/reading.json": "349187befd459adc4824a3fc15856bca09b9b3ffa9578689565d6458f0d4088c",
     "data/speeches.json": "0b8ff5cac9826718622d5059ac18d4481b2f9daf7ea0f2223200be673a37f3d2",
     "data/patterns.json": "3bc88e0ea207b1f3f8de23b8fde891b53f17d092ac6a90517e882c25b05cfa6c",
-    "data/note_batches.json": "a0390a57a37a87568a036aea17fa4ad76c2888d63d5ad001041f06610d9be1c2",
-    "data/situations.json": "ad9b8466675c433cd783949f51491825d3d42c12a9a31e8e53e93bb144e8d41c",
-    "audio/audio_index.json": "c88f7f2fc4bf40336e274c208030f09e5659d8ba9c2a97ff51d11d1ff3e0688a",
-    "audio/ja_index.json": "f8f2a36205bf0b44e6781c3b7f354597824959959a617c4bdab89b195149f396",
+    "data/note_batches.json": "969700b0dcbdb3331e6e0edca5cfdafb9013a534a45b74ac6f3a882a0a7242ac",
+    "data/situations.json": "f44c18b5b0d558606d834aa0126a125d6bcefdbaa9a636b50ccda7e2c80fe634",
+    "audio/audio_index.json": "e7f38bfdd7d85c0bb4bd3834386017c8f12359afeb4258e18545d8bd8409cbda",
+    "audio/ja_index.json": "afbaf7214c9705946c1e5a9b21a8676729508f56695812ca17d07c77ce768d47",
     "js/freetalk.js": "3bdceb840bd4977a24fb852381f0b8cb34370b62e681310b10c862b1e2062e5e",
+    "data/imports/2026-12-16-01.json": "688ff6da7ffe8dc6a592806db954382a4e2a434a833efd13b120a4bd0c30fe88",
     "data/imports/2026-12-01-01.json": "5eb32a5d0f4b8dc51e4d5ca0b8f08c9b32bbd6a8019a69f05840b28f68fd95aa",
     "data/imports/2026-11-30-01.json": "145b08296717b9b795dfd2b2d8e5f840d44b7bf16028e39c3a5d97fef1740899",
     "data/imports/2026-11-27-01.json": "78fe137bcfb5fe955ea4591debee878c7105258b21601c3452709f8bf104497e",
@@ -77,7 +78,8 @@
     "docs/lesson-notes/2026-11-25-01.md": "16c070ecc4f820f8a9f8409f3aa2a3f9e946c3f84e239e017cbbfe74e16c0ff5",
     "docs/lesson-notes/2026-11-27-01.md": "3a2498727d2e4ebc9e7552ebbe8b0c97f0bcc68cf7449dbcea9bd437a30a57eb",
     "docs/lesson-notes/2026-11-30-01.md": "ead18b0df72eabd818c5688c57e9aa6be068495bcf54644839bbac260e3ecc35",
-    "docs/lesson-notes/2026-12-01-01.md": "760eff3d3eaacf5edb72f369d0d47b1ccbfa2e8a1603be95465757f426d14ca1"
+    "docs/lesson-notes/2026-12-01-01.md": "760eff3d3eaacf5edb72f369d0d47b1ccbfa2e8a1603be95465757f426d14ca1",
+    "docs/lesson-notes/2026-12-16-01.md": "51f2876279394e4fc39ef35fa545c11f20cdc07a3d5fd8877dd5d95bfef98158"
   },
   "problems": [],
   "scope": "保存中の教材JSON・全提出記録・教材文書・旧単一ファイル版・未確認OCR原文を照合。追加画像は提出ごとの記録に枚数・転記範囲を保存。過去の元画像・Excel・PDFファイル自体はこの環境にないため、保存済みの転記との照合であり、元画像全点の再読取ではない。端末内の学習履歴とAI生成会話は個人のブラウザ内にあり、この公開教材一覧には含めない。件数は表現の重複を含む記録数。"
