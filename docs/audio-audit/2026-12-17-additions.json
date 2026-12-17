@@ -1,0 +1,441 @@
+{
+  "date": "2026-12-17",
+  "batch": "2026-12-17-01",
+  "version": "v67",
+  "screenshots": 17,
+  "duplicate_screenshots": 1,
+  "new_notes": 15,
+  "reused_notes": 1,
+  "numbered_items": [
+    {
+      "key": "n1473",
+      "number": 4232,
+      "en": "I majored in computer science."
+    },
+    {
+      "key": "n1476",
+      "number": 4245,
+      "en": "She's thinking of switching to decaf."
+    },
+    {
+      "key": "n1477",
+      "number": 4246,
+      "en": "They're thinking of switching to a plant-based diet."
+    },
+    {
+      "key": "n1478",
+      "number": 4247,
+      "en": "We're thinking of switching to a different internet provider."
+    },
+    {
+      "key": "n1479",
+      "number": 4248,
+      "en": "They're thinking of searching for better flight deals."
+    },
+    {
+      "key": "n1480",
+      "number": 4249,
+      "en": "We're thinking of searching for the nearest gas station."
+    },
+    {
+      "key": "n1481",
+      "number": 4250,
+      "en": "She's thinking of searching for a quiet apartment."
+    },
+    {
+      "key": "n1482",
+      "number": 4251,
+      "en": "I'm thinking of searching for a new job."
+    },
+    {
+      "key": "n1483",
+      "number": 4252,
+      "en": "She's switching to a remote job next month."
+    },
+    {
+      "key": "n1484",
+      "number": 4253,
+      "en": "I'm thinking of switching to a new field."
+    },
+    {
+      "key": "n1485",
+      "number": 4254,
+      "en": "I'm thinking of going to grad school."
+    },
+    {
+      "key": "n1486",
+      "number": 4255,
+      "en": "It's fast-paced sometimes."
+    },
+    {
+      "key": "n1487",
+      "number": 4256,
+      "en": "It's tedious sometimes."
+    },
+    {
+      "key": "n1488",
+      "number": 4257,
+      "en": "It's challenging sometimes."
+    },
+    {
+      "key": "n1489",
+      "number": 4258,
+      "en": "It's rewarding."
+    },
+    {
+      "key": "n1490",
+      "number": 4259,
+      "en": "a love-hate relationship"
+    }
+  ],
+  "notes_total": 1490,
+  "catalog_total": 4276,
+  "added_english_files": 75,
+  "added_japanese_files": 15,
+  "english": {
+    "source_text_count": 3401,
+    "index_count": 17005,
+    "file_count": 17005,
+    "decoded_files": 17005,
+    "groups": {
+      "p": 1686,
+      "n": 1490,
+      "d": 86,
+      "r": 69,
+      "s": 24,
+      "patterns": 40,
+      "freetalk": 6
+    },
+    "problems": [],
+    "duration_warnings": [
+      {
+        "key": "p904@fast",
+        "duration": 2.5797,
+        "expected": 2.2685,
+        "error": 0.3111
+      },
+      {
+        "key": "p977@fast",
+        "duration": 2.3663,
+        "expected": 2.0467,
+        "error": 0.3197
+      },
+      {
+        "key": "p992@fast",
+        "duration": 2.6223,
+        "expected": 2.3027,
+        "error": 0.3197
+      },
+      {
+        "key": "p999@fast",
+        "duration": 2.8783,
+        "expected": 2.5587,
+        "error": 0.3197
+      },
+      {
+        "key": "p1036@fast",
+        "duration": 3.2197,
+        "expected": 2.8659,
+        "error": 0.3538
+      },
+      {
+        "key": "p1114@fast",
+        "duration": 2.858,
+        "expected": 2.5245,
+        "error": 0.3334
+      },
+      {
+        "key": "p1201@fast",
+        "duration": 2.537,
+        "expected": 2.2173,
+        "error": 0.3197
+      },
+      {
+        "key": "p1476@fast",
+        "duration": 2.729,
+        "expected": 2.4221,
+        "error": 0.3069
+      },
+      {
+        "key": "n584@fast",
+        "duration": 3.497,
+        "expected": 3.1219,
+        "error": 0.3751
+      },
+      {
+        "key": "n683@fast",
+        "duration": 2.5797,
+        "expected": 2.2685,
+        "error": 0.3111
+      },
+      {
+        "key": "n688@fast",
+        "duration": 3.05,
+        "expected": 2.7123,
+        "error": 0.3377
+      },
+      {
+        "key": "n743@fast",
+        "duration": 2.8783,
+        "expected": 2.5587,
+        "error": 0.3197
+      },
+      {
+        "key": "n771@fast",
+        "duration": 2.5583,
+        "expected": 2.2344,
+        "error": 0.3239
+      },
+      {
+        "key": "n784@fast",
+        "duration": 2.7717,
+        "expected": 2.4563,
+        "error": 0.3154
+      },
+      {
+        "key": "n789@fast",
+        "duration": 2.6437,
+        "expected": 2.3368,
+        "error": 0.3069
+      },
+      {
+        "key": "n850@fast",
+        "duration": 3.497,
+        "expected": 3.1219,
+        "error": 0.3751
+      },
+      {
+        "key": "n915@fast",
+        "duration": 2.8357,
+        "expected": 2.5245,
+        "error": 0.3111
+      },
+      {
+        "key": "n917@fast",
+        "duration": 3.4543,
+        "expected": 3.0707,
+        "error": 0.3837
+      },
+      {
+        "key": "n938@fast",
+        "duration": 4.97,
+        "expected": 4.4368,
+        "error": 0.5332
+      },
+      {
+        "key": "n961@fast",
+        "duration": 4.1583,
+        "expected": 3.7021,
+        "error": 0.4562
+      },
+      {
+        "key": "n996@fast",
+        "duration": 3.8597,
+        "expected": 3.3779,
+        "error": 0.4818
+      },
+      {
+        "key": "n1013@fast",
+        "duration": 6.185,
+        "expected": 5.512,
+        "error": 0.673
+      },
+      {
+        "key": "n1101@fast",
+        "duration": 3.0277,
+        "expected": 2.6611,
+        "error": 0.3666
+      },
+      {
+        "key": "n1148@fast",
+        "duration": 3.6037,
+        "expected": 3.156,
+        "error": 0.4477
+      },
+      {
+        "key": "n1199@fast",
+        "duration": 2.8783,
+        "expected": 2.5416,
+        "error": 0.3367
+      },
+      {
+        "key": "n1224@fast",
+        "duration": 2.8357,
+        "expected": 2.4733,
+        "error": 0.3623
+      },
+      {
+        "key": "n1348@fast",
+        "duration": 2.9637,
+        "expected": 2.6099,
+        "error": 0.3538
+      },
+      {
+        "key": "d28a@fast",
+        "duration": 2.5797,
+        "expected": 2.2685,
+        "error": 0.3111
+      },
+      {
+        "key": "d42b@fast",
+        "duration": 3.1983,
+        "expected": 2.8317,
+        "error": 0.3666
+      },
+      {
+        "key": "s1_8@fast",
+        "duration": 2.5583,
+        "expected": 2.2515,
+        "error": 0.3069
+      }
+    ],
+    "edge_warnings": [],
+    "sample_rates": [
+      24000
+    ],
+    "peak_dbfs_max": -2.799039975960717
+  },
+  "japanese": {
+    "engine": "Kokoro v1.0 (kokoro-onnx 0.6.1)",
+    "voice": "jf_alpha",
+    "generated_on": "2026-12-03",
+    "source_translations": 3375,
+    "index_count": 3375,
+    "file_count": 3375,
+    "decoded_files": 3375,
+    "problems": [],
+    "duration_seconds": 9758.92,
+    "peak_dbfs_max": -4.134998178249677,
+    "sample_rates": [
+      24000
+    ]
+  },
+  "all_existing_audio_sha256_unchanged": true,
+  "all_existing_numbers_unchanged": true,
+  "new_file_sha256": {
+    "clips/natural-v1/n1479_slow": "b353f101f6b61f3ac1470c196dd394ee557965a568cb3ec6f16ab69de2ade76e",
+    "clips/natural-v1/n1478": "a58c4a7083062d440151cbba21df8645def8ba0522ea42bf088e4d56a6a696e6",
+    "clips/natural-v1/n1478_faster": "a0817699ec9c3e35a751320fe634f140c457f12e2dade929039ee0a800ddaaec",
+    "clips/natural-v1/n1482_gentle": "b9d4d8f40ea7eefccd047086a60a244f01749fc1474163621f5f1559abce807b",
+    "clips/natural-v1/n1481": "c77738c11891d3b46db8dbb6c95ed4772f54b2ce5a425db1c3f95da26859c1aa",
+    "ja/natural-v1/df007e253b3a2de1e84658a6": "fa603e176070d871c772d9c2989ca2fc1f2d2b18541e850f18f39ea60567fa94",
+    "clips/natural-v1/n1479_fast": "738cc8801e2cc3a95f3f07c31f8fc7cf0ca8c05a1c78fcd9073fd7bbc7781c60",
+    "clips/natural-v1/n1482_faster": "093f5bb81f475c888f698927c62f0be1e0ae554ac8b4398e16052210a0ab68a6",
+    "clips/natural-v1/n1481_faster": "c631dd57432d4b05822a5a51d09a543cbc677d777956942d7e2c3bc97f7fc95e",
+    "clips/natural-v1/n1480_fast": "fbdcc12e19b9a3a1b7f3b0ac1da3997d279b533f4c2148f1f97113aa082ea60d",
+    "ja/natural-v1/6e6ce861da7f617a04cd3855": "9cf53864443b80b3b2073a65ad2a6aa8fcbe824502659433a2ce036b021c57b9",
+    "ja/natural-v1/9df70b24ad396cceb25daaa8": "79c4cae9fd0e9d4d6e4a4ca801cd522119469d91b346b25e88ccfc8509230032",
+    "ja/natural-v1/0e285f4f2f6c05203b2bc467": "ac4bec12df72d0895d02b6ad8988dba26070e0de5cbb3c3cd82797c865f86cff",
+    "clips/natural-v1/n1484_fast": "f55616ae590944dc1e974293c36b4799fd254ece676ea11530b896a5016c0d5c",
+    "clips/natural-v1/n1487_gentle": "3276a8b13deddbedce39abb30449601de6a7b9957e04b3f195aad264de72a10e",
+    "ja/natural-v1/dd7289ec420fdab52e1d9a4f": "ce5db1a96aac0ac13cd3ec6c2a1d4511c828c78bef53cbf26fdc93a73e83b8a7",
+    "clips/natural-v1/n1490": "b040bbf26aa85d319a2ec3bc8025152e8eda6dc58ccdabd242ac32ecf430d2cf",
+    "clips/natural-v1/n1488": "616a9e75cb31b4eba605ca996fd0933f39810452275164edf5fb7732fc7cf857",
+    "clips/natural-v1/n1482_fast": "10f3fd3d8485492240ed29d78a3a4a13533537b6cfcc6aa88f6bdf5ea0c9bb38",
+    "ja/natural-v1/edf24c3fa12022af86e5d099": "8ebb01d6a1da3a29e5a64adb3d16dd268a35ec9d0c860ab4b503eb7f50c8191e",
+    "ja/natural-v1/16a7f167a9ef82db9290fdbc": "c0b690c28c9e1fddec8cc9405e475316e34ff26e2aa511f4ec2036d65dc87a6c",
+    "clips/natural-v1/n1488_slow": "4eb68fa5faf3bd12372dfa7a99a9d289e4693459ebbeff77522845d5db11dd2d",
+    "clips/natural-v1/n1488_fast": "a381398eb19d4c73f7933839591f65ba3df01e747de19db5b08dbee440dec6b4",
+    "clips/natural-v1/n1485_faster": "db274ddf9f4c367f44cf9c627e3b7a282c7b25223c4421a19f90e7521abf8984",
+    "clips/natural-v1/n1476_faster": "a9718972129ae75795664a795c3cc7cc09bb47ee46238fd5c3e436aac7ba9220",
+    "clips/natural-v1/n1480": "5124e1b1f08c82879eba5e585adc0e7f1b966cd4479797346fba582d27b4b12f",
+    "clips/natural-v1/n1489_slow": "79e672336ab245329fa9585d0b2739b19021842884394ac42c32eaed075b982a",
+    "clips/natural-v1/n1484_faster": "b38abd02308dc93984c4ff60efd3bcf9c8dff4ec5b21beb0e7d70d7378b830a6",
+    "ja/natural-v1/9343d3fcb49f44ff905eb956": "35ea740248d3525ee99f06c9d0313e0d88e0659990e22a718d36c303d1dbbf87",
+    "ja/natural-v1/303d2c447ef0aed5ad6f219d": "99105282658677b5bb279a9d409f7858f163540766aa487d54b807fd7233a793",
+    "clips/natural-v1/n1483_slow": "6b34a54e79d66898c5b39a1b81bb3aa01b6dfd80a5e3fb37bede06233dcad79c",
+    "clips/natural-v1/n1479_gentle": "42d5ab8807dc460c0fcfe897df7396248f5e8387f5c0b447fcdb7281fd17c437",
+    "clips/natural-v1/n1481_slow": "ab8d53acf4ee4e1fa9edafcc0ff0bfd85eeb58355aecfefd9390ea6599ff5997",
+    "clips/natural-v1/n1484": "9673688d14bc1fc724203f15aa44debe2fc750e20532a09b742ae17379260939",
+    "ja/natural-v1/f7ce36d94d11ccea3ede0162": "586788b26e574f3f5ba0bf849b745f0ec721057bb0739c8fed1d515e2ef152b2",
+    "clips/natural-v1/n1485_fast": "df7a570abcfd25d69d4664303f42ceb22ec4923736d2519c5e96661186fa59ca",
+    "clips/natural-v1/n1489_gentle": "a22cccddb57dcddf2553b9fc7cad675c0c18aca6f15458265fd295e912be723b",
+    "clips/natural-v1/n1477_fast": "33db1b7645f5278f7981350c72b58fbc783d3cccf627d44b14a1e43ab1bd08cd",
+    "clips/natural-v1/n1482": "942ca5f92c82f9ad728a6c57c52a2115794ca7211a5a1ef95c9d2d06cd738de2",
+    "clips/natural-v1/n1477_faster": "ba49e93d4380d475bf4d6993368ca5d92d5022f3782f179cb47e399fbac5fb94",
+    "clips/natural-v1/n1481_gentle": "d148e5242192adbc98606e23bf89879661b287896f3fe424ea2cf070b3abe3f1",
+    "clips/natural-v1/n1489_fast": "ef9f023e746f9c00fe9a5f76fca4b3ee6d4bba2fe232fe1908639f0dc4a9312f",
+    "clips/natural-v1/n1488_faster": "5c6c17095b8a2abd02aa6ef1169a66941916b6405cbd4ee6230997dd12293ec7",
+    "clips/natural-v1/n1485_gentle": "4690199efc42161599ccee68db27f250864a95c257142e2b2c071e431b68b526",
+    "clips/natural-v1/n1489_faster": "2377207cf78a1a4931ace69ca56dae2d063a6c3f96d8fd3aa2e3e639720761c0",
+    "clips/natural-v1/n1483_faster": "2321a391e33e3514eca15b32fbb5b67cdc9f8b5e44312a294d909de63ac8c0fe",
+    "clips/natural-v1/n1488_gentle": "0000a1dfe840d9e357f4c908b5a6dcf2259540b533c53144ad11739dabfb44c1",
+    "clips/natural-v1/n1486_gentle": "300d0b892aca8c5499ae1d523dce3ac5b51f5197e0c436d79a47e20046013979",
+    "clips/natural-v1/n1484_slow": "9f87bb24af470c9d34c1582f3c4fedd3659af87e96d6144b62cc84e28685befd",
+    "clips/natural-v1/n1486_faster": "26d6fb258ff6a86518a1163e98ff5158de55158526738e8f6bcdcd0e953f0ad9",
+    "clips/natural-v1/n1477": "6fe1fb5a8c37184a2f84d8ebc2c03cb8dc46958c5e228eb74dfe1896e7323d50",
+    "clips/natural-v1/n1483": "f1f0e7fc16059dc572af7b1621e32ae1657a8dcef54e67ae8b3b810744602b80",
+    "clips/natural-v1/n1486_slow": "0a88d881a2acec895e88abc573898300abd5b71ff7d2c15f72acd5062eb5cd94",
+    "clips/natural-v1/n1490_fast": "e7e684535d03be952d6a478835b7bb44ea8e52735423de437fa1436c90a262bf",
+    "clips/natural-v1/n1478_fast": "75581cea6e3c3d83d0ac724a9e827ec6de33674a131d7c4ef08a37e2c29276dd",
+    "clips/natural-v1/n1487_faster": "56a99a2eaf8a3582f69776b1f9fef5b3ce4d9a00a38dc8e2135a154653e932fd",
+    "clips/natural-v1/n1484_gentle": "7abf5203a697d554b30551bc00b24b36b9a8be519cd12846139778d5834817dd",
+    "clips/natural-v1/n1486": "8a29cfab2d5adba6051ac4f9095f9699ee8d0a5b8160b8ae0e93660bb9540a0d",
+    "ja/natural-v1/14539f500ec37dea77496aef": "634c4abd5e482db7743a7c3d02a47ff8e747bff050828f81d75280305af87d78",
+    "clips/natural-v1/n1487": "c56d31a472f563368c0bea422fd16335126c3afee1453f4ab2df5e47878d86bf",
+    "clips/natural-v1/n1479": "0befa7f5f30069df21df06a3064c3543772268e94ffb9a9afe2dc240fc0fde32",
+    "clips/natural-v1/n1476_gentle": "c81dc9da92cb9bc5dda6369b9aad341c7f4c4fb9e8e129cc93c8c96d6a6563af",
+    "clips/natural-v1/n1477_gentle": "68ae589e77d10c66819e172ad3e015d522f388df49053c3435660c743d478047",
+    "ja/natural-v1/44ccfc9ac2f5cff5d86d56eb": "dcd230405879d73987a823d6113d1c6b04f448d592d043b1b24905baf99aa740",
+    "clips/natural-v1/n1483_fast": "8a63b27a68c99ece8e114d5564dda1db50dd1a134a760493e379d8c3d78eef2f",
+    "clips/natural-v1/n1477_slow": "42c94d3413d66f62067042ca5a67180805e1286aafd3b8fa7c81fee0e99f97a0",
+    "clips/natural-v1/n1478_slow": "5ae3fd1531ae8235d87d1e0ec57b2b22ac6a26e9d6140c13cab633c0db812544",
+    "clips/natural-v1/n1478_gentle": "5f1d7dd2373cdcccf4a48e72b04ecdb59b1b366a570b37ae134acdcf71fea26b",
+    "clips/natural-v1/n1486_fast": "bdb42e19964c1236c8abff20fd2688033246790226ade8375c83b5aa0558a421",
+    "ja/natural-v1/2fd8e797f9960682e6eabb91": "03c7c85494d076841c93db5ed0279fabd67efaa78d37adede708a22a387af2e1",
+    "ja/natural-v1/98e8d7069608fb2cda02f77b": "2e83473cddd73155adf711ebf90003e38fa12e6352beb2a9d4d84cda88c268bb",
+    "clips/natural-v1/n1480_faster": "a8831e7c85371fa5324c24b6a494d54fb751a223fbf98cecd74e8618e1e4400b",
+    "clips/natural-v1/n1487_fast": "1281219d92455d642a04828e60fa73d2c27e9694ecdc8671b467b6a56d606971",
+    "clips/natural-v1/n1476_fast": "86057d6aaf57f16e3a0f65021b200006e2be1beb84a84b930808eb03c40f167e",
+    "clips/natural-v1/n1485": "3f4238816b8845383c71c5ac2dcc7e041dd9e84a01ee446837ab468d0f80467d",
+    "clips/natural-v1/n1476_slow": "46d1378904f76d3b5d823dd977b443cf627bdcec3c6e95ddd885dd58cd185b21",
+    "clips/natural-v1/n1490_faster": "d55bb2085e6091d99f8796714a67c23c5c5a345ceb26728055ca4c4e772ec1d8",
+    "clips/natural-v1/n1482_slow": "19ed4f65cdf26f3afe3f3761948c482590b9605d69b85aa9d60e02ad09154077",
+    "clips/natural-v1/n1490_slow": "82f4a93d40d49bfa6300f1c303fb46bcad5759dfd18a1d14c622a20512be7716",
+    "clips/natural-v1/n1480_gentle": "34bc6062c319215d19c13852deab5593f633978ec4aca79792be71a4c5f11543",
+    "clips/natural-v1/n1490_gentle": "61767a84ea938c0ff52e10c94e44f5ee3902ac2628aba591edb3c86654b69fd8",
+    "clips/natural-v1/n1483_gentle": "c108ea52ee87fa1f129a8219f21e552c1e1aeb1ccc9b3357c1b0f3e8b16e7181",
+    "clips/natural-v1/n1476": "6658dd7d428fb2e5f58cad02a64dcda3ef84dd60852d5852fc4604ba16771191",
+    "clips/natural-v1/n1479_faster": "49a359dc065b0fa1bedc03f7437aeae2877e6f9a5b8696c6f65f5756bee71914",
+    "clips/natural-v1/n1489": "bd59de28e5044722f3271c986a1e7d690c2bb4258c62a593065f73631deadcb7",
+    "clips/natural-v1/n1481_fast": "d560c49cac3b018e460a56bd22ea86ecc2bc7e4a3a3ef8a06705001e36b078b0",
+    "ja/natural-v1/9b3db52b899831cdf4e48600": "2cc4d7ed10cb9106a643762cbbb824a2562e1d5cebdf07c56c5489aac351f848",
+    "clips/natural-v1/n1485_slow": "dfbc92059c569ad46fa7ca481cb55a197c4647542ebaa9ca2023d276b31e3474",
+    "clips/natural-v1/n1487_slow": "2e8590cd1c4746a16c99f9d603e256fe693c04958ec0448fa4a280d5b9cb0207",
+    "clips/natural-v1/n1480_slow": "9b78058ad7953de54d9ace3d8567383e0ad5bac6c5392bdb471e09f43eb6ca97"
+  },
+  "browser_checks": "All sixteen English/Japanese pairs; all five English rates; situation lists; exact study numbers; 320-1024px layout; saved favorites and SRS",
+  "pdf": {
+    "file": "docs/catalog/all-numbered.pdf",
+    "records": 4276,
+    "teaching_records": 3327,
+    "pages": 679,
+    "bytes": 3234853,
+    "sha256": "aad21766081298bb1b12efe6230001e0a224e77780e3eb339414c8289d84b55b",
+    "all_source_text_present": true,
+    "all_fonts_embedded": true,
+    "all_numbers_present": true,
+    "review_images": [
+      {
+        "page": 1,
+        "blob": "563c979ffacd8a82b7b86e58f29563702014dd8d"
+      },
+      {
+        "page": 2,
+        "blob": "e47f6ce49865cc4275afd96a065fed651c0d4e42"
+      },
+      {
+        "page": 3,
+        "blob": "f474b18ab86f9db06a09a48c0af8bb2fb4ed5942"
+      },
+      {
+        "page": 340,
+        "blob": "5ff8a5e9adcd1043b3f04e3df9b53351258bd0d6"
+      },
+      {
+        "page": 679,
+        "blob": "0ebdd36c8a099a85a5c9e2bb8fd7fe6a41c24405"
+      }
+    ]
+  }
+}

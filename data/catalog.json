@@ -13,24 +13,24 @@
   "documents": "教材の原資料"
  },
  "audit": {
-  "checked_on": "2026-12-16",
-  "catalog_records": 4244,
-  "teaching_records": 3312,
+  "checked_on": "2026-12-17",
+  "catalog_records": 4276,
+  "teaching_records": 3327,
   "counts": {
    "phrases": 1686,
-   "notes": 1475,
+   "notes": 1490,
    "dialogues": 86,
    "reading": 12,
    "speeches": 7,
    "patterns": 40,
    "freetalk": 6,
-   "batches": 387,
+   "batches": 403,
    "ocr": 512,
    "legacy": 12,
-   "documents": 21
+   "documents": 22
   },
-  "manifests_checked": 20,
-  "batch_occurrences": 387,
+  "manifests_checked": 21,
+  "batch_occurrences": 403,
   "legacy_counts": {
    "dialogues": 43,
    "notes": 1124,
@@ -60103,6 +60103,291 @@
    "number": 4234
   },
   {
+   "id": "n1476",
+   "kind": "notes",
+   "en": "She's thinking of switching to decaf.",
+   "ja": "彼女はカフェインレスに切り替えようかと考えている。",
+   "note": "補足：She's は She is の短縮形。be thinking of ＋ 動詞の -ing 形で「〜しようかと考えている」。decaf はカフェインを減らしたコーヒーなどを指す。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "食事",
+   "favoriteKey": "n1476",
+   "parts": [
+    {
+     "key": "n1476",
+     "en": "She's thinking of switching to decaf."
+    }
+   ],
+   "number": 4245
+  },
+  {
+   "id": "n1477",
+   "kind": "notes",
+   "en": "They're thinking of switching to a plant-based diet.",
+   "ja": "彼らは植物ベースの食生活に切り替えようと考えています。",
+   "note": "補足：switch to の後ろに切り替え先を置く。plant-based は「植物性の食品を中心とした」、diet はここでは「普段の食生活」を表す。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "食事",
+   "favoriteKey": "n1477",
+   "parts": [
+    {
+     "key": "n1477",
+     "en": "They're thinking of switching to a plant-based diet."
+    }
+   ],
+   "number": 4246
+  },
+  {
+   "id": "n1478",
+   "kind": "notes",
+   "en": "We're thinking of switching to a different internet provider.",
+   "ja": "私たちは別のインターネットプロバイダーに乗り換えようかと考えています。",
+   "note": "補足：a different internet provider は「今とは別のインターネット接続業者」。契約先を乗り換えるときにも switch to が使える。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "スマホ",
+   "favoriteKey": "n1478",
+   "parts": [
+    {
+     "key": "n1478",
+     "en": "We're thinking of switching to a different internet provider."
+    }
+   ],
+   "number": 4247
+  },
+  {
+   "id": "n1479",
+   "kind": "notes",
+   "en": "They're thinking of searching for better flight deals.",
+   "ja": "彼らはもっとお得な航空券を探そうと考えています。",
+   "note": "補足：thinking of の後ろは searching、searching for の後ろは探す対象。better flight deals は今見つけているものより条件のよい航空券を指す。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "旅行",
+   "favoriteKey": "n1479",
+   "parts": [
+    {
+     "key": "n1479",
+     "en": "They're thinking of searching for better flight deals."
+    }
+   ],
+   "number": 4248
+  },
+  {
+   "id": "n1480",
+   "kind": "notes",
+   "en": "We're thinking of searching for the nearest gas station.",
+   "ja": "私たちは最寄りのガソリンスタンドを探してみようと考えています。",
+   "note": "補足：near の最上級 nearest に the を付けて「いちばん近い」。gas station はアメリカ英語でガソリンスタンドを指す。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "旅行",
+   "favoriteKey": "n1480",
+   "parts": [
+    {
+     "key": "n1480",
+     "en": "We're thinking of searching for the nearest gas station."
+    }
+   ],
+   "number": 4249
+  },
+  {
+   "id": "n1481",
+   "kind": "notes",
+   "en": "She's thinking of searching for a quiet apartment.",
+   "ja": "彼女は静かなアパートを探そうと考えています。",
+   "note": "補足：search for は「〜を探す」。静かな部屋を一つ探すので a quiet apartment と言う。quiet は「静かな」、quite は「かなり」。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "家",
+   "favoriteKey": "n1481",
+   "parts": [
+    {
+     "key": "n1481",
+     "en": "She's thinking of searching for a quiet apartment."
+    }
+   ],
+   "number": 4250
+  },
+  {
+   "id": "n1482",
+   "kind": "notes",
+   "en": "I'm thinking of searching for a new job.",
+   "ja": "新しい仕事を探してみようかと思っています。",
+   "note": "補足：I'm thinking of searching for … は探し始めようか考えている段階。すでに探している場合は I'm looking for a new job. と言える。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "仕事",
+   "favoriteKey": "n1482",
+   "parts": [
+    {
+     "key": "n1482",
+     "en": "I'm thinking of searching for a new job."
+    }
+   ],
+   "number": 4251
+  },
+  {
+   "id": "n1483",
+   "kind": "notes",
+   "en": "She's switching to a remote job next month.",
+   "ja": "彼女は来月、リモートワークの仕事に切り替える。",
+   "note": "補足：現在進行形と next month を組み合わせると、決まっている今後の予定を表せる。a remote job は離れた場所から働ける仕事。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "仕事",
+   "favoriteKey": "n1483",
+   "parts": [
+    {
+     "key": "n1483",
+     "en": "She's switching to a remote job next month."
+    }
+   ],
+   "number": 4252
+  },
+  {
+   "id": "n1484",
+   "kind": "notes",
+   "en": "I'm thinking of switching to a new field.",
+   "ja": "私は新しい分野に転職しようかと考えています。",
+   "note": "補足：画像の空欄は見出しの I'm thinking of … に合わせて of を補った。ここでの field は仕事の分野。switching to a new field は別分野の仕事に移ること。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "仕事",
+   "favoriteKey": "n1484",
+   "parts": [
+    {
+     "key": "n1484",
+     "en": "I'm thinking of switching to a new field."
+    }
+   ],
+   "number": 4253
+  },
+  {
+   "id": "n1485",
+   "kind": "notes",
+   "en": "I'm thinking of going to grad school.",
+   "ja": "私は大学院に進もうかと考えています。",
+   "note": "補足：grad school は graduate school（大学院）の略。go to grad school で「大学院に進む」。前置詞 of の後ろでは go が going になる。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "学校",
+   "favoriteKey": "n1485",
+   "parts": [
+    {
+     "key": "n1485",
+     "en": "I'm thinking of going to grad school."
+    }
+   ],
+   "number": 4254
+  },
+  {
+   "id": "n1486",
+   "kind": "notes",
+   "en": "It's fast-paced sometimes.",
+   "ja": "(それは) 時々ペースが速いです。",
+   "note": "補足：fast-paced は物事が次々と速く進む様子を表す形容詞。文末の sometimes は「時々」で、いつもそうとは限らないことを伝える。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "仕事",
+   "favoriteKey": "n1486",
+   "parts": [
+    {
+     "key": "n1486",
+     "en": "It's fast-paced sometimes."
+    }
+   ],
+   "number": 4255
+  },
+  {
+   "id": "n1487",
+   "kind": "notes",
+   "en": "It's tedious sometimes.",
+   "ja": "(それは) 時々退屈です。",
+   "note": "補足：tedious は単調な作業が長く続き、退屈さや面倒さを感じさせるときに使う。作業そのものの性質を説明している。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "仕事",
+   "favoriteKey": "n1487",
+   "parts": [
+    {
+     "key": "n1487",
+     "en": "It's tedious sometimes."
+    }
+   ],
+   "number": 4256
+  },
+  {
+   "id": "n1488",
+   "kind": "notes",
+   "en": "It's challenging sometimes.",
+   "ja": "(それは) 時々大変・難しいです。",
+   "note": "補足：challenging は努力や工夫が必要な難しさを表す。文脈によっては「挑戦しがいがある」という前向きな響きもある。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "仕事",
+   "favoriteKey": "n1488",
+   "parts": [
+    {
+     "key": "n1488",
+     "en": "It's challenging sometimes."
+    }
+   ],
+   "number": 4257
+  },
+  {
+   "id": "n1489",
+   "kind": "notes",
+   "en": "It's rewarding.",
+   "ja": "(それは) やりがいがあります。",
+   "note": "補足：rewarding は努力した結果、満足感や達成感を得られること。It's challenging but rewarding. とつなげると「大変だけれどやりがいがあります」。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "仕事",
+   "favoriteKey": "n1489",
+   "parts": [
+    {
+     "key": "n1489",
+     "en": "It's rewarding."
+    }
+   ],
+   "number": 4258
+  },
+  {
+   "id": "n1490",
+   "kind": "notes",
+   "en": "a love-hate relationship",
+   "ja": "好きでもあり嫌いでもある関係",
+   "note": "補足：have a love-hate relationship with … で「〜には好きな面も嫌いな面もある」。人のほか、仕事や趣味についても使える。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "気持ち",
+   "favoriteKey": "n1490",
+   "parts": [
+    {
+     "key": "n1490",
+     "en": "a love-hate relationship"
+    }
+   ],
+   "number": 4259
+  },
+  {
    "id": "d1a",
    "kind": "dialogues",
    "en": "Are there any tickets left?",
@@ -62942,6 +63227,342 @@
     }
    ],
    "number": 3303
+  },
+  {
+   "id": "2026-12-17-01:0",
+   "kind": "batches",
+   "en": "I majored in computer science.",
+   "ja": "私は情報工学を専攻しました。",
+   "note": "補足：major in の後ろに専攻分野を置く。卒業後に専攻を振り返るときは過去形の majored を使う。computer science は「情報科学」とも訳す。",
+   "source": "data/imports/2026-12-17-01.json",
+   "sourceLabel": "Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）",
+   "section": "専攻を伝える",
+   "date": "",
+   "added_on": "2026-12-17",
+   "tags": "学校",
+   "favoriteKey": "n1473",
+   "parts": [
+    {
+     "key": "n1473",
+     "en": "I majored in computer science."
+    }
+   ],
+   "number": 4260
+  },
+  {
+   "id": "2026-12-17-01:1",
+   "kind": "batches",
+   "en": "She's thinking of switching to decaf.",
+   "ja": "彼女はカフェインレスに切り替えようかと考えている。",
+   "note": "補足：She's は She is の短縮形。be thinking of ＋ 動詞の -ing 形で「〜しようかと考えている」。decaf はカフェインを減らしたコーヒーなどを指す。",
+   "source": "data/imports/2026-12-17-01.json",
+   "sourceLabel": "Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）",
+   "section": "切り替えを検討する",
+   "date": "",
+   "added_on": "2026-12-17",
+   "tags": "食事",
+   "favoriteKey": "n1476",
+   "parts": [
+    {
+     "key": "n1476",
+     "en": "She's thinking of switching to decaf."
+    }
+   ],
+   "number": 4261
+  },
+  {
+   "id": "2026-12-17-01:2",
+   "kind": "batches",
+   "en": "They're thinking of switching to a plant-based diet.",
+   "ja": "彼らは植物ベースの食生活に切り替えようと考えています。",
+   "note": "補足：switch to の後ろに切り替え先を置く。plant-based は「植物性の食品を中心とした」、diet はここでは「普段の食生活」を表す。",
+   "source": "data/imports/2026-12-17-01.json",
+   "sourceLabel": "Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）",
+   "section": "切り替えを検討する",
+   "date": "",
+   "added_on": "2026-12-17",
+   "tags": "食事",
+   "favoriteKey": "n1477",
+   "parts": [
+    {
+     "key": "n1477",
+     "en": "They're thinking of switching to a plant-based diet."
+    }
+   ],
+   "number": 4262
+  },
+  {
+   "id": "2026-12-17-01:3",
+   "kind": "batches",
+   "en": "We're thinking of switching to a different internet provider.",
+   "ja": "私たちは別のインターネットプロバイダーに乗り換えようかと考えています。",
+   "note": "補足：a different internet provider は「今とは別のインターネット接続業者」。契約先を乗り換えるときにも switch to が使える。",
+   "source": "data/imports/2026-12-17-01.json",
+   "sourceLabel": "Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）",
+   "section": "切り替えを検討する",
+   "date": "",
+   "added_on": "2026-12-17",
+   "tags": "スマホ",
+   "favoriteKey": "n1478",
+   "parts": [
+    {
+     "key": "n1478",
+     "en": "We're thinking of switching to a different internet provider."
+    }
+   ],
+   "number": 4263
+  },
+  {
+   "id": "2026-12-17-01:4",
+   "kind": "batches",
+   "en": "They're thinking of searching for better flight deals.",
+   "ja": "彼らはもっとお得な航空券を探そうと考えています。",
+   "note": "補足：thinking of の後ろは searching、searching for の後ろは探す対象。better flight deals は今見つけているものより条件のよい航空券を指す。",
+   "source": "data/imports/2026-12-17-01.json",
+   "sourceLabel": "Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）",
+   "section": "探そうと考えているもの",
+   "date": "",
+   "added_on": "2026-12-17",
+   "tags": "旅行",
+   "favoriteKey": "n1479",
+   "parts": [
+    {
+     "key": "n1479",
+     "en": "They're thinking of searching for better flight deals."
+    }
+   ],
+   "number": 4264
+  },
+  {
+   "id": "2026-12-17-01:5",
+   "kind": "batches",
+   "en": "We're thinking of searching for the nearest gas station.",
+   "ja": "私たちは最寄りのガソリンスタンドを探してみようと考えています。",
+   "note": "補足：near の最上級 nearest に the を付けて「いちばん近い」。gas station はアメリカ英語でガソリンスタンドを指す。",
+   "source": "data/imports/2026-12-17-01.json",
+   "sourceLabel": "Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）",
+   "section": "探そうと考えているもの",
+   "date": "",
+   "added_on": "2026-12-17",
+   "tags": "旅行",
+   "favoriteKey": "n1480",
+   "parts": [
+    {
+     "key": "n1480",
+     "en": "We're thinking of searching for the nearest gas station."
+    }
+   ],
+   "number": 4265
+  },
+  {
+   "id": "2026-12-17-01:6",
+   "kind": "batches",
+   "en": "She's thinking of searching for a quiet apartment.",
+   "ja": "彼女は静かなアパートを探そうと考えています。",
+   "note": "補足：search for は「〜を探す」。静かな部屋を一つ探すので a quiet apartment と言う。quiet は「静かな」、quite は「かなり」。",
+   "source": "data/imports/2026-12-17-01.json",
+   "sourceLabel": "Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）",
+   "section": "探そうと考えているもの",
+   "date": "",
+   "added_on": "2026-12-17",
+   "tags": "家",
+   "favoriteKey": "n1481",
+   "parts": [
+    {
+     "key": "n1481",
+     "en": "She's thinking of searching for a quiet apartment."
+    }
+   ],
+   "number": 4266
+  },
+  {
+   "id": "2026-12-17-01:7",
+   "kind": "batches",
+   "en": "I'm thinking of searching for a new job.",
+   "ja": "新しい仕事を探してみようかと思っています。",
+   "note": "補足：I'm thinking of searching for … は探し始めようか考えている段階。すでに探している場合は I'm looking for a new job. と言える。",
+   "source": "data/imports/2026-12-17-01.json",
+   "sourceLabel": "Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）",
+   "section": "探そうと考えているもの",
+   "date": "",
+   "added_on": "2026-12-17",
+   "tags": "仕事",
+   "favoriteKey": "n1482",
+   "parts": [
+    {
+     "key": "n1482",
+     "en": "I'm thinking of searching for a new job."
+    }
+   ],
+   "number": 4267
+  },
+  {
+   "id": "2026-12-17-01:8",
+   "kind": "batches",
+   "en": "She's switching to a remote job next month.",
+   "ja": "彼女は来月、リモートワークの仕事に切り替える。",
+   "note": "補足：現在進行形と next month を組み合わせると、決まっている今後の予定を表せる。a remote job は離れた場所から働ける仕事。",
+   "source": "data/imports/2026-12-17-01.json",
+   "sourceLabel": "Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）",
+   "section": "転職の予定",
+   "date": "",
+   "added_on": "2026-12-17",
+   "tags": "仕事",
+   "favoriteKey": "n1483",
+   "parts": [
+    {
+     "key": "n1483",
+     "en": "She's switching to a remote job next month."
+    }
+   ],
+   "number": 4268
+  },
+  {
+   "id": "2026-12-17-01:9",
+   "kind": "batches",
+   "en": "I'm thinking of switching to a new field.",
+   "ja": "私は新しい分野に転職しようかと考えています。",
+   "note": "補足：画像の空欄は見出しの I'm thinking of … に合わせて of を補った。ここでの field は仕事の分野。switching to a new field は別分野の仕事に移ること。",
+   "source": "data/imports/2026-12-17-01.json",
+   "sourceLabel": "Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）",
+   "section": "転職を検討する",
+   "date": "",
+   "added_on": "2026-12-17",
+   "tags": "仕事",
+   "favoriteKey": "n1484",
+   "parts": [
+    {
+     "key": "n1484",
+     "en": "I'm thinking of switching to a new field."
+    }
+   ],
+   "number": 4269
+  },
+  {
+   "id": "2026-12-17-01:10",
+   "kind": "batches",
+   "en": "I'm thinking of going to grad school.",
+   "ja": "私は大学院に進もうかと考えています。",
+   "note": "補足：grad school は graduate school（大学院）の略。go to grad school で「大学院に進む」。前置詞 of の後ろでは go が going になる。",
+   "source": "data/imports/2026-12-17-01.json",
+   "sourceLabel": "Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）",
+   "section": "進学を検討する",
+   "date": "",
+   "added_on": "2026-12-17",
+   "tags": "学校",
+   "favoriteKey": "n1485",
+   "parts": [
+    {
+     "key": "n1485",
+     "en": "I'm thinking of going to grad school."
+    }
+   ],
+   "number": 4270
+  },
+  {
+   "id": "2026-12-17-01:11",
+   "kind": "batches",
+   "en": "It's fast-paced sometimes.",
+   "ja": "(それは) 時々ペースが速いです。",
+   "note": "補足：fast-paced は物事が次々と速く進む様子を表す形容詞。文末の sometimes は「時々」で、いつもそうとは限らないことを伝える。",
+   "source": "data/imports/2026-12-17-01.json",
+   "sourceLabel": "Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）",
+   "section": "仕事のペースと感想",
+   "date": "",
+   "added_on": "2026-12-17",
+   "tags": "仕事",
+   "favoriteKey": "n1486",
+   "parts": [
+    {
+     "key": "n1486",
+     "en": "It's fast-paced sometimes."
+    }
+   ],
+   "number": 4271
+  },
+  {
+   "id": "2026-12-17-01:12",
+   "kind": "batches",
+   "en": "It's tedious sometimes.",
+   "ja": "(それは) 時々退屈です。",
+   "note": "補足：tedious は単調な作業が長く続き、退屈さや面倒さを感じさせるときに使う。作業そのものの性質を説明している。",
+   "source": "data/imports/2026-12-17-01.json",
+   "sourceLabel": "Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）",
+   "section": "仕事のペースと感想",
+   "date": "",
+   "added_on": "2026-12-17",
+   "tags": "仕事",
+   "favoriteKey": "n1487",
+   "parts": [
+    {
+     "key": "n1487",
+     "en": "It's tedious sometimes."
+    }
+   ],
+   "number": 4272
+  },
+  {
+   "id": "2026-12-17-01:13",
+   "kind": "batches",
+   "en": "It's challenging sometimes.",
+   "ja": "(それは) 時々大変・難しいです。",
+   "note": "補足：challenging は努力や工夫が必要な難しさを表す。文脈によっては「挑戦しがいがある」という前向きな響きもある。",
+   "source": "data/imports/2026-12-17-01.json",
+   "sourceLabel": "Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）",
+   "section": "仕事のペースと感想",
+   "date": "",
+   "added_on": "2026-12-17",
+   "tags": "仕事",
+   "favoriteKey": "n1488",
+   "parts": [
+    {
+     "key": "n1488",
+     "en": "It's challenging sometimes."
+    }
+   ],
+   "number": 4273
+  },
+  {
+   "id": "2026-12-17-01:14",
+   "kind": "batches",
+   "en": "It's rewarding.",
+   "ja": "(それは) やりがいがあります。",
+   "note": "補足：rewarding は努力した結果、満足感や達成感を得られること。It's challenging but rewarding. とつなげると「大変だけれどやりがいがあります」。",
+   "source": "data/imports/2026-12-17-01.json",
+   "sourceLabel": "Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）",
+   "section": "仕事のペースと感想",
+   "date": "",
+   "added_on": "2026-12-17",
+   "tags": "仕事",
+   "favoriteKey": "n1489",
+   "parts": [
+    {
+     "key": "n1489",
+     "en": "It's rewarding."
+    }
+   ],
+   "number": 4274
+  },
+  {
+   "id": "2026-12-17-01:15",
+   "kind": "batches",
+   "en": "a love-hate relationship",
+   "ja": "好きでもあり嫌いでもある関係",
+   "note": "補足：have a love-hate relationship with … で「〜には好きな面も嫌いな面もある」。人のほか、仕事や趣味についても使える。",
+   "source": "data/imports/2026-12-17-01.json",
+   "sourceLabel": "Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）",
+   "section": "相反する気持ち",
+   "date": "",
+   "added_on": "2026-12-17",
+   "tags": "気持ち",
+   "favoriteKey": "n1490",
+   "parts": [
+    {
+     "key": "n1490",
+     "en": "a love-hate relationship"
+    }
+   ],
+   "number": 4275
   },
   {
    "id": "2026-12-16-01:0",
@@ -76519,6 +77140,16 @@
    "source": "docs/lesson-notes/2026-12-16-01.md",
    "sourceLabel": "Speak画像：職歴・専攻・学業・顧客対応と住まい（9項目）",
    "number": 4244
+  },
+  {
+   "id": "doc:2026-12-17-01",
+   "kind": "documents",
+   "en": "",
+   "ja": "",
+   "note": "# Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）\n\n追加日: 2026-12-17 / 教材の日付: 記載なし\n\n出典: 2026-12-17に受け取った画像17枚の主カードを掲載。2枚目と5枚目の decaf の例文は同じため1件に統合。11枚目は見出しに基づき空欄に of を補完。画像に学習日の記載なし。\n\n画像の英文・和訳を収録し、空欄を補った箇所と語句・文法の説明には「補足」と記載しました。\n\n## 専攻を伝える\n\n- **I majored in computer science.**\n  - 和訳: 私は情報工学を専攻しました。\n  - メモ: 補足：major in の後ろに専攻分野を置く。卒業後に専攻を振り返るときは過去形の majored を使う。computer science は「情報科学」とも訳す。\n\n## 切り替えを検討する\n\n- **She's thinking of switching to decaf.**\n  - 和訳: 彼女はカフェインレスに切り替えようかと考えている。\n  - メモ: 補足：She's は She is の短縮形。be thinking of ＋ 動詞の -ing 形で「〜しようかと考えている」。decaf はカフェインを減らしたコーヒーなどを指す。\n\n- **They're thinking of switching to a plant-based diet.**\n  - 和訳: 彼らは植物ベースの食生活に切り替えようと考えています。\n  - メモ: 補足：switch to の後ろに切り替え先を置く。plant-based は「植物性の食品を中心とした」、diet はここでは「普段の食生活」を表す。\n\n- **We're thinking of switching to a different internet provider.**\n  - 和訳: 私たちは別のインターネットプロバイダーに乗り換えようかと考えています。\n  - メモ: 補足：a different internet provider は「今とは別のインターネット接続業者」。契約先を乗り換えるときにも switch to が使える。\n\n## 探そうと考えているもの\n\n- **They're thinking of searching for better flight deals.**\n  - 和訳: 彼らはもっとお得な航空券を探そうと考えています。\n  - メモ: 補足：thinking of の後ろは searching、searching for の後ろは探す対象。better flight deals は今見つけているものより条件のよい航空券を指す。\n\n- **We're thinking of searching for the nearest gas station.**\n  - 和訳: 私たちは最寄りのガソリンスタンドを探してみようと考えています。\n  - メモ: 補足：near の最上級 nearest に the を付けて「いちばん近い」。gas station はアメリカ英語でガソリンスタンドを指す。\n\n- **She's thinking of searching for a quiet apartment.**\n  - 和訳: 彼女は静かなアパートを探そうと考えています。\n  - メモ: 補足：search for は「〜を探す」。静かな部屋を一つ探すので a quiet apartment と言う。quiet は「静かな」、quite は「かなり」。\n\n- **I'm thinking of searching for a new job.**\n  - 和訳: 新しい仕事を探してみようかと思っています。\n  - メモ: 補足：I'm thinking of searching for … は探し始めようか考えている段階。すでに探している場合は I'm looking for a new job. と言える。\n\n## 転職の予定\n\n- **She's switching to a remote job next month.**\n  - 和訳: 彼女は来月、リモートワークの仕事に切り替える。\n  - メモ: 補足：現在進行形と next month を組み合わせると、決まっている今後の予定を表せる。a remote job は離れた場所から働ける仕事。\n\n## 転職を検討する\n\n- **I'm thinking of switching to a new field.**\n  - 和訳: 私は新しい分野に転職しようかと考えています。\n  - メモ: 補足：画像の空欄は見出しの I'm thinking of … に合わせて of を補った。ここでの field は仕事の分野。switching to a new field は別分野の仕事に移ること。\n\n## 進学を検討する\n\n- **I'm thinking of going to grad school.**\n  - 和訳: 私は大学院に進もうかと考えています。\n  - メモ: 補足：grad school は graduate school（大学院）の略。go to grad school で「大学院に進む」。前置詞 of の後ろでは go が going になる。\n\n## 仕事のペースと感想\n\n- **It's fast-paced sometimes.**\n  - 和訳: (それは) 時々ペースが速いです。\n  - メモ: 補足：fast-paced は物事が次々と速く進む様子を表す形容詞。文末の sometimes は「時々」で、いつもそうとは限らないことを伝える。\n\n- **It's tedious sometimes.**\n  - 和訳: (それは) 時々退屈です。\n  - メモ: 補足：tedious は単調な作業が長く続き、退屈さや面倒さを感じさせるときに使う。作業そのものの性質を説明している。\n\n- **It's challenging sometimes.**\n  - 和訳: (それは) 時々大変・難しいです。\n  - メモ: 補足：challenging は努力や工夫が必要な難しさを表す。文脈によっては「挑戦しがいがある」という前向きな響きもある。\n\n- **It's rewarding.**\n  - 和訳: (それは) やりがいがあります。\n  - メモ: 補足：rewarding は努力した結果、満足感や達成感を得られること。It's challenging but rewarding. とつなげると「大変だけれどやりがいがあります」。\n\n## 相反する気持ち\n\n- **a love-hate relationship**\n  - 和訳: 好きでもあり嫌いでもある関係\n  - メモ: 補足：have a love-hate relationship with … で「〜には好きな面も嫌いな面もある」。人のほか、仕事や趣味についても使える。\n",
+   "source": "docs/lesson-notes/2026-12-17-01.md",
+   "sourceLabel": "Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）",
+   "number": 4276
   }
  ]
 }

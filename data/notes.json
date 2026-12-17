@@ -10674,5 +10674,125 @@
   "ja": "私は (顧客の) クレーム対応をしています。",
   "note": "補足：handle はここでは「対処する・対応する」。customer complaints は顧客からの苦情・クレーム。普段担当している業務なので現在形を使っている。",
   "source_batch": "2026-12-16-01"
+ },
+ {
+  "id": 1476,
+  "date": "2026/12/17",
+  "en": "She's thinking of switching to decaf.",
+  "ja": "彼女はカフェインレスに切り替えようかと考えている。",
+  "note": "補足：She's は She is の短縮形。be thinking of ＋ 動詞の -ing 形で「〜しようかと考えている」。decaf はカフェインを減らしたコーヒーなどを指す。",
+  "source_batch": "2026-12-17-01"
+ },
+ {
+  "id": 1477,
+  "date": "2026/12/17",
+  "en": "They're thinking of switching to a plant-based diet.",
+  "ja": "彼らは植物ベースの食生活に切り替えようと考えています。",
+  "note": "補足：switch to の後ろに切り替え先を置く。plant-based は「植物性の食品を中心とした」、diet はここでは「普段の食生活」を表す。",
+  "source_batch": "2026-12-17-01"
+ },
+ {
+  "id": 1478,
+  "date": "2026/12/17",
+  "en": "We're thinking of switching to a different internet provider.",
+  "ja": "私たちは別のインターネットプロバイダーに乗り換えようかと考えています。",
+  "note": "補足：a different internet provider は「今とは別のインターネット接続業者」。契約先を乗り換えるときにも switch to が使える。",
+  "source_batch": "2026-12-17-01"
+ },
+ {
+  "id": 1479,
+  "date": "2026/12/17",
+  "en": "They're thinking of searching for better flight deals.",
+  "ja": "彼らはもっとお得な航空券を探そうと考えています。",
+  "note": "補足：thinking of の後ろは searching、searching for の後ろは探す対象。better flight deals は今見つけているものより条件のよい航空券を指す。",
+  "source_batch": "2026-12-17-01"
+ },
+ {
+  "id": 1480,
+  "date": "2026/12/17",
+  "en": "We're thinking of searching for the nearest gas station.",
+  "ja": "私たちは最寄りのガソリンスタンドを探してみようと考えています。",
+  "note": "補足：near の最上級 nearest に the を付けて「いちばん近い」。gas station はアメリカ英語でガソリンスタンドを指す。",
+  "source_batch": "2026-12-17-01"
+ },
+ {
+  "id": 1481,
+  "date": "2026/12/17",
+  "en": "She's thinking of searching for a quiet apartment.",
+  "ja": "彼女は静かなアパートを探そうと考えています。",
+  "note": "補足：search for は「〜を探す」。静かな部屋を一つ探すので a quiet apartment と言う。quiet は「静かな」、quite は「かなり」。",
+  "source_batch": "2026-12-17-01"
+ },
+ {
+  "id": 1482,
+  "date": "2026/12/17",
+  "en": "I'm thinking of searching for a new job.",
+  "ja": "新しい仕事を探してみようかと思っています。",
+  "note": "補足：I'm thinking of searching for … は探し始めようか考えている段階。すでに探している場合は I'm looking for a new job. と言える。",
+  "source_batch": "2026-12-17-01"
+ },
+ {
+  "id": 1483,
+  "date": "2026/12/17",
+  "en": "She's switching to a remote job next month.",
+  "ja": "彼女は来月、リモートワークの仕事に切り替える。",
+  "note": "補足：現在進行形と next month を組み合わせると、決まっている今後の予定を表せる。a remote job は離れた場所から働ける仕事。",
+  "source_batch": "2026-12-17-01"
+ },
+ {
+  "id": 1484,
+  "date": "2026/12/17",
+  "en": "I'm thinking of switching to a new field.",
+  "ja": "私は新しい分野に転職しようかと考えています。",
+  "note": "補足：画像の空欄は見出しの I'm thinking of … に合わせて of を補った。ここでの field は仕事の分野。switching to a new field は別分野の仕事に移ること。",
+  "source_batch": "2026-12-17-01"
+ },
+ {
+  "id": 1485,
+  "date": "2026/12/17",
+  "en": "I'm thinking of going to grad school.",
+  "ja": "私は大学院に進もうかと考えています。",
+  "note": "補足：grad school は graduate school（大学院）の略。go to grad school で「大学院に進む」。前置詞 of の後ろでは go が going になる。",
+  "source_batch": "2026-12-17-01"
+ },
+ {
+  "id": 1486,
+  "date": "2026/12/17",
+  "en": "It's fast-paced sometimes.",
+  "ja": "(それは) 時々ペースが速いです。",
+  "note": "補足：fast-paced は物事が次々と速く進む様子を表す形容詞。文末の sometimes は「時々」で、いつもそうとは限らないことを伝える。",
+  "source_batch": "2026-12-17-01"
+ },
+ {
+  "id": 1487,
+  "date": "2026/12/17",
+  "en": "It's tedious sometimes.",
+  "ja": "(それは) 時々退屈です。",
+  "note": "補足：tedious は単調な作業が長く続き、退屈さや面倒さを感じさせるときに使う。作業そのものの性質を説明している。",
+  "source_batch": "2026-12-17-01"
+ },
+ {
+  "id": 1488,
+  "date": "2026/12/17",
+  "en": "It's challenging sometimes.",
+  "ja": "(それは) 時々大変・難しいです。",
+  "note": "補足：challenging は努力や工夫が必要な難しさを表す。文脈によっては「挑戦しがいがある」という前向きな響きもある。",
+  "source_batch": "2026-12-17-01"
+ },
+ {
+  "id": 1489,
+  "date": "2026/12/17",
+  "en": "It's rewarding.",
+  "ja": "(それは) やりがいがあります。",
+  "note": "補足：rewarding は努力した結果、満足感や達成感を得られること。It's challenging but rewarding. とつなげると「大変だけれどやりがいがあります」。",
+  "source_batch": "2026-12-17-01"
+ },
+ {
+  "id": 1490,
+  "date": "2026/12/17",
+  "en": "a love-hate relationship",
+  "ja": "好きでもあり嫌いでもある関係",
+  "note": "補足：have a love-hate relationship with … で「〜には好きな面も嫌いな面もある」。人のほか、仕事や趣味についても使える。",
+  "source_batch": "2026-12-17-01"
  }
 ]

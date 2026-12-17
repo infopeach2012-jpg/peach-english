@@ -2,7 +2,7 @@
 
 保存中の教材JSON・全提出記録・教材文書・旧単一ファイル版・未確認OCR原文を照合。追加画像は提出ごとの記録に枚数・転記範囲を保存。過去の元画像・Excel・PDFファイル自体はこの環境にないため、保存済みの転記との照合であり、元画像全点の再読取ではない。端末内の学習履歴とAI生成会話は個人のブラウザ内にあり、この公開教材一覧には含めない。件数は表現の重複を含む記録数。
 
-確認日: 2026-12-16 / 全4244記録
+確認日: 2026-12-17 / 全4276記録
 
 ## フレーズ（1686件）
 
@@ -15180,7 +15180,7 @@ messy
 既存例文 My room is so messy. と関連
 出典: data/phrases.json / Excel 2026-10-29 #1369
 
-## ノート（1475件）
+## ノート（1490件）
 
 ### n1
 
@@ -28457,6 +28457,141 @@ I handle customer complaints.
 補足：handle はここでは「対処する・対応する」。customer complaints は顧客からの苦情・クレーム。普段担当している業務なので現在形を使っている。
 出典: data/notes.json / ノート
 
+### n1476
+
+教材番号: 4245
+
+She's thinking of switching to decaf.
+彼女はカフェインレスに切り替えようかと考えている。
+補足：She's は She is の短縮形。be thinking of ＋ 動詞の -ing 形で「〜しようかと考えている」。decaf はカフェインを減らしたコーヒーなどを指す。
+出典: data/notes.json / ノート
+
+### n1477
+
+教材番号: 4246
+
+They're thinking of switching to a plant-based diet.
+彼らは植物ベースの食生活に切り替えようと考えています。
+補足：switch to の後ろに切り替え先を置く。plant-based は「植物性の食品を中心とした」、diet はここでは「普段の食生活」を表す。
+出典: data/notes.json / ノート
+
+### n1478
+
+教材番号: 4247
+
+We're thinking of switching to a different internet provider.
+私たちは別のインターネットプロバイダーに乗り換えようかと考えています。
+補足：a different internet provider は「今とは別のインターネット接続業者」。契約先を乗り換えるときにも switch to が使える。
+出典: data/notes.json / ノート
+
+### n1479
+
+教材番号: 4248
+
+They're thinking of searching for better flight deals.
+彼らはもっとお得な航空券を探そうと考えています。
+補足：thinking of の後ろは searching、searching for の後ろは探す対象。better flight deals は今見つけているものより条件のよい航空券を指す。
+出典: data/notes.json / ノート
+
+### n1480
+
+教材番号: 4249
+
+We're thinking of searching for the nearest gas station.
+私たちは最寄りのガソリンスタンドを探してみようと考えています。
+補足：near の最上級 nearest に the を付けて「いちばん近い」。gas station はアメリカ英語でガソリンスタンドを指す。
+出典: data/notes.json / ノート
+
+### n1481
+
+教材番号: 4250
+
+She's thinking of searching for a quiet apartment.
+彼女は静かなアパートを探そうと考えています。
+補足：search for は「〜を探す」。静かな部屋を一つ探すので a quiet apartment と言う。quiet は「静かな」、quite は「かなり」。
+出典: data/notes.json / ノート
+
+### n1482
+
+教材番号: 4251
+
+I'm thinking of searching for a new job.
+新しい仕事を探してみようかと思っています。
+補足：I'm thinking of searching for … は探し始めようか考えている段階。すでに探している場合は I'm looking for a new job. と言える。
+出典: data/notes.json / ノート
+
+### n1483
+
+教材番号: 4252
+
+She's switching to a remote job next month.
+彼女は来月、リモートワークの仕事に切り替える。
+補足：現在進行形と next month を組み合わせると、決まっている今後の予定を表せる。a remote job は離れた場所から働ける仕事。
+出典: data/notes.json / ノート
+
+### n1484
+
+教材番号: 4253
+
+I'm thinking of switching to a new field.
+私は新しい分野に転職しようかと考えています。
+補足：画像の空欄は見出しの I'm thinking of … に合わせて of を補った。ここでの field は仕事の分野。switching to a new field は別分野の仕事に移ること。
+出典: data/notes.json / ノート
+
+### n1485
+
+教材番号: 4254
+
+I'm thinking of going to grad school.
+私は大学院に進もうかと考えています。
+補足：grad school は graduate school（大学院）の略。go to grad school で「大学院に進む」。前置詞 of の後ろでは go が going になる。
+出典: data/notes.json / ノート
+
+### n1486
+
+教材番号: 4255
+
+It's fast-paced sometimes.
+(それは) 時々ペースが速いです。
+補足：fast-paced は物事が次々と速く進む様子を表す形容詞。文末の sometimes は「時々」で、いつもそうとは限らないことを伝える。
+出典: data/notes.json / ノート
+
+### n1487
+
+教材番号: 4256
+
+It's tedious sometimes.
+(それは) 時々退屈です。
+補足：tedious は単調な作業が長く続き、退屈さや面倒さを感じさせるときに使う。作業そのものの性質を説明している。
+出典: data/notes.json / ノート
+
+### n1488
+
+教材番号: 4257
+
+It's challenging sometimes.
+(それは) 時々大変・難しいです。
+補足：challenging は努力や工夫が必要な難しさを表す。文脈によっては「挑戦しがいがある」という前向きな響きもある。
+出典: data/notes.json / ノート
+
+### n1489
+
+教材番号: 4258
+
+It's rewarding.
+(それは) やりがいがあります。
+補足：rewarding は努力した結果、満足感や達成感を得られること。It's challenging but rewarding. とつなげると「大変だけれどやりがいがあります」。
+出典: data/notes.json / ノート
+
+### n1490
+
+教材番号: 4259
+
+a love-hate relationship
+好きでもあり嫌いでもある関係
+補足：have a love-hate relationship with … で「〜には好きな面も嫌いな面もある」。人のほか、仕事や趣味についても使える。
+出典: data/notes.json / ノート
+
 ## 会話（86件）
 
 ### d1a
@@ -29826,7 +29961,151 @@ Hello! I run a restaurant and I'm looking for a new meat supplier. What kind of 
 AI会話の開始文。和訳は未登録。
 出典: js/freetalk.js / AI会話 · meat
 
-## 提出ごとの記録（387件）
+## 提出ごとの記録（403件）
+
+### 2026-12-17-01:0
+
+教材番号: 4260
+
+I majored in computer science.
+私は情報工学を専攻しました。
+補足：major in の後ろに専攻分野を置く。卒業後に専攻を振り返るときは過去形の majored を使う。computer science は「情報科学」とも訳す。
+出典: data/imports/2026-12-17-01.json / Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）
+
+### 2026-12-17-01:1
+
+教材番号: 4261
+
+She's thinking of switching to decaf.
+彼女はカフェインレスに切り替えようかと考えている。
+補足：She's は She is の短縮形。be thinking of ＋ 動詞の -ing 形で「〜しようかと考えている」。decaf はカフェインを減らしたコーヒーなどを指す。
+出典: data/imports/2026-12-17-01.json / Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）
+
+### 2026-12-17-01:2
+
+教材番号: 4262
+
+They're thinking of switching to a plant-based diet.
+彼らは植物ベースの食生活に切り替えようと考えています。
+補足：switch to の後ろに切り替え先を置く。plant-based は「植物性の食品を中心とした」、diet はここでは「普段の食生活」を表す。
+出典: data/imports/2026-12-17-01.json / Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）
+
+### 2026-12-17-01:3
+
+教材番号: 4263
+
+We're thinking of switching to a different internet provider.
+私たちは別のインターネットプロバイダーに乗り換えようかと考えています。
+補足：a different internet provider は「今とは別のインターネット接続業者」。契約先を乗り換えるときにも switch to が使える。
+出典: data/imports/2026-12-17-01.json / Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）
+
+### 2026-12-17-01:4
+
+教材番号: 4264
+
+They're thinking of searching for better flight deals.
+彼らはもっとお得な航空券を探そうと考えています。
+補足：thinking of の後ろは searching、searching for の後ろは探す対象。better flight deals は今見つけているものより条件のよい航空券を指す。
+出典: data/imports/2026-12-17-01.json / Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）
+
+### 2026-12-17-01:5
+
+教材番号: 4265
+
+We're thinking of searching for the nearest gas station.
+私たちは最寄りのガソリンスタンドを探してみようと考えています。
+補足：near の最上級 nearest に the を付けて「いちばん近い」。gas station はアメリカ英語でガソリンスタンドを指す。
+出典: data/imports/2026-12-17-01.json / Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）
+
+### 2026-12-17-01:6
+
+教材番号: 4266
+
+She's thinking of searching for a quiet apartment.
+彼女は静かなアパートを探そうと考えています。
+補足：search for は「〜を探す」。静かな部屋を一つ探すので a quiet apartment と言う。quiet は「静かな」、quite は「かなり」。
+出典: data/imports/2026-12-17-01.json / Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）
+
+### 2026-12-17-01:7
+
+教材番号: 4267
+
+I'm thinking of searching for a new job.
+新しい仕事を探してみようかと思っています。
+補足：I'm thinking of searching for … は探し始めようか考えている段階。すでに探している場合は I'm looking for a new job. と言える。
+出典: data/imports/2026-12-17-01.json / Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）
+
+### 2026-12-17-01:8
+
+教材番号: 4268
+
+She's switching to a remote job next month.
+彼女は来月、リモートワークの仕事に切り替える。
+補足：現在進行形と next month を組み合わせると、決まっている今後の予定を表せる。a remote job は離れた場所から働ける仕事。
+出典: data/imports/2026-12-17-01.json / Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）
+
+### 2026-12-17-01:9
+
+教材番号: 4269
+
+I'm thinking of switching to a new field.
+私は新しい分野に転職しようかと考えています。
+補足：画像の空欄は見出しの I'm thinking of … に合わせて of を補った。ここでの field は仕事の分野。switching to a new field は別分野の仕事に移ること。
+出典: data/imports/2026-12-17-01.json / Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）
+
+### 2026-12-17-01:10
+
+教材番号: 4270
+
+I'm thinking of going to grad school.
+私は大学院に進もうかと考えています。
+補足：grad school は graduate school（大学院）の略。go to grad school で「大学院に進む」。前置詞 of の後ろでは go が going になる。
+出典: data/imports/2026-12-17-01.json / Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）
+
+### 2026-12-17-01:11
+
+教材番号: 4271
+
+It's fast-paced sometimes.
+(それは) 時々ペースが速いです。
+補足：fast-paced は物事が次々と速く進む様子を表す形容詞。文末の sometimes は「時々」で、いつもそうとは限らないことを伝える。
+出典: data/imports/2026-12-17-01.json / Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）
+
+### 2026-12-17-01:12
+
+教材番号: 4272
+
+It's tedious sometimes.
+(それは) 時々退屈です。
+補足：tedious は単調な作業が長く続き、退屈さや面倒さを感じさせるときに使う。作業そのものの性質を説明している。
+出典: data/imports/2026-12-17-01.json / Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）
+
+### 2026-12-17-01:13
+
+教材番号: 4273
+
+It's challenging sometimes.
+(それは) 時々大変・難しいです。
+補足：challenging は努力や工夫が必要な難しさを表す。文脈によっては「挑戦しがいがある」という前向きな響きもある。
+出典: data/imports/2026-12-17-01.json / Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）
+
+### 2026-12-17-01:14
+
+教材番号: 4274
+
+It's rewarding.
+(それは) やりがいがあります。
+補足：rewarding は努力した結果、満足感や達成感を得られること。It's challenging but rewarding. とつなげると「大変だけれどやりがいがあります」。
+出典: data/imports/2026-12-17-01.json / Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）
+
+### 2026-12-17-01:15
+
+教材番号: 4275
+
+a love-hate relationship
+好きでもあり嫌いでもある関係
+補足：have a love-hate relationship with … で「〜には好きな面も嫌いな面もある」。人のほか、仕事や趣味についても使える。
+出典: data/imports/2026-12-17-01.json / Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）
 
 ### 2026-12-16-01:0
 
@@ -38031,7 +38310,7 @@ Try not to interrupt her next time.
 旧版保存用の原文。現在の教材では修正されています。型: Try not to ___ next time／interrupt＝話を遮る
 出典: SpeakStudio.html / 単一ファイル旧版 · フレーズ
 
-## 教材の原資料（21件）
+## 教材の原資料（22件）
 
 ### doc:2026-10-30-01
 
@@ -40632,3 +40911,99 @@ CHAPTER 07
   - メモ: 補足：handle はここでは「対処する・対応する」。customer complaints は顧客からの苦情・クレーム。普段担当している業務なので現在形を使っている。
 
 出典: docs/lesson-notes/2026-12-16-01.md / Speak画像：職歴・専攻・学業・顧客対応と住まい（9項目）
+
+### doc:2026-12-17-01
+
+教材番号: 4276
+
+
+
+# Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）
+
+追加日: 2026-12-17 / 教材の日付: 記載なし
+
+出典: 2026-12-17に受け取った画像17枚の主カードを掲載。2枚目と5枚目の decaf の例文は同じため1件に統合。11枚目は見出しに基づき空欄に of を補完。画像に学習日の記載なし。
+
+画像の英文・和訳を収録し、空欄を補った箇所と語句・文法の説明には「補足」と記載しました。
+
+## 専攻を伝える
+
+- **I majored in computer science.**
+  - 和訳: 私は情報工学を専攻しました。
+  - メモ: 補足：major in の後ろに専攻分野を置く。卒業後に専攻を振り返るときは過去形の majored を使う。computer science は「情報科学」とも訳す。
+
+## 切り替えを検討する
+
+- **She's thinking of switching to decaf.**
+  - 和訳: 彼女はカフェインレスに切り替えようかと考えている。
+  - メモ: 補足：She's は She is の短縮形。be thinking of ＋ 動詞の -ing 形で「〜しようかと考えている」。decaf はカフェインを減らしたコーヒーなどを指す。
+
+- **They're thinking of switching to a plant-based diet.**
+  - 和訳: 彼らは植物ベースの食生活に切り替えようと考えています。
+  - メモ: 補足：switch to の後ろに切り替え先を置く。plant-based は「植物性の食品を中心とした」、diet はここでは「普段の食生活」を表す。
+
+- **We're thinking of switching to a different internet provider.**
+  - 和訳: 私たちは別のインターネットプロバイダーに乗り換えようかと考えています。
+  - メモ: 補足：a different internet provider は「今とは別のインターネット接続業者」。契約先を乗り換えるときにも switch to が使える。
+
+## 探そうと考えているもの
+
+- **They're thinking of searching for better flight deals.**
+  - 和訳: 彼らはもっとお得な航空券を探そうと考えています。
+  - メモ: 補足：thinking of の後ろは searching、searching for の後ろは探す対象。better flight deals は今見つけているものより条件のよい航空券を指す。
+
+- **We're thinking of searching for the nearest gas station.**
+  - 和訳: 私たちは最寄りのガソリンスタンドを探してみようと考えています。
+  - メモ: 補足：near の最上級 nearest に the を付けて「いちばん近い」。gas station はアメリカ英語でガソリンスタンドを指す。
+
+- **She's thinking of searching for a quiet apartment.**
+  - 和訳: 彼女は静かなアパートを探そうと考えています。
+  - メモ: 補足：search for は「〜を探す」。静かな部屋を一つ探すので a quiet apartment と言う。quiet は「静かな」、quite は「かなり」。
+
+- **I'm thinking of searching for a new job.**
+  - 和訳: 新しい仕事を探してみようかと思っています。
+  - メモ: 補足：I'm thinking of searching for … は探し始めようか考えている段階。すでに探している場合は I'm looking for a new job. と言える。
+
+## 転職の予定
+
+- **She's switching to a remote job next month.**
+  - 和訳: 彼女は来月、リモートワークの仕事に切り替える。
+  - メモ: 補足：現在進行形と next month を組み合わせると、決まっている今後の予定を表せる。a remote job は離れた場所から働ける仕事。
+
+## 転職を検討する
+
+- **I'm thinking of switching to a new field.**
+  - 和訳: 私は新しい分野に転職しようかと考えています。
+  - メモ: 補足：画像の空欄は見出しの I'm thinking of … に合わせて of を補った。ここでの field は仕事の分野。switching to a new field は別分野の仕事に移ること。
+
+## 進学を検討する
+
+- **I'm thinking of going to grad school.**
+  - 和訳: 私は大学院に進もうかと考えています。
+  - メモ: 補足：grad school は graduate school（大学院）の略。go to grad school で「大学院に進む」。前置詞 of の後ろでは go が going になる。
+
+## 仕事のペースと感想
+
+- **It's fast-paced sometimes.**
+  - 和訳: (それは) 時々ペースが速いです。
+  - メモ: 補足：fast-paced は物事が次々と速く進む様子を表す形容詞。文末の sometimes は「時々」で、いつもそうとは限らないことを伝える。
+
+- **It's tedious sometimes.**
+  - 和訳: (それは) 時々退屈です。
+  - メモ: 補足：tedious は単調な作業が長く続き、退屈さや面倒さを感じさせるときに使う。作業そのものの性質を説明している。
+
+- **It's challenging sometimes.**
+  - 和訳: (それは) 時々大変・難しいです。
+  - メモ: 補足：challenging は努力や工夫が必要な難しさを表す。文脈によっては「挑戦しがいがある」という前向きな響きもある。
+
+- **It's rewarding.**
+  - 和訳: (それは) やりがいがあります。
+  - メモ: 補足：rewarding は努力した結果、満足感や達成感を得られること。It's challenging but rewarding. とつなげると「大変だけれどやりがいがあります」。
+
+## 相反する気持ち
+
+- **a love-hate relationship**
+  - 和訳: 好きでもあり嫌いでもある関係
+  - メモ: 補足：have a love-hate relationship with … で「〜には好きな面も嫌いな面もある」。人のほか、仕事や趣味についても使える。
+
+出典: docs/lesson-notes/2026-12-17-01.md / Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）

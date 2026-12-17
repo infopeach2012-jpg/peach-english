@@ -78,7 +78,7 @@ english-app/
 └── data/
     ├── phrases.json    # 英会話フレーズ 1686件（うち1069〜はスクショ由来・src欄に画像番号）
     ├── dialogues.json  # 対話リスニング 43件
-    ├── notes.json      # レッスンノート 1475件
+    ├── notes.json      # レッスンノート 1490件
     ├── reading.json    # 長文練習（東北旅行）12セクション
     └── speeches.json   # スピーチ練習 7セクション
 ```
@@ -494,3 +494,10 @@ cramped、work in＋業界／for＋期間、resume（履歴書）、hospitality�
 住まい・仕事・あいさつ・学業の4場面に分類し、聞き流し・番号検索・全文TXT/CSV/PDFに反映しました。ノートは1475件、全教材・原資料は4244記録です。英語はaf_heartの5速度で45ファイル、日本語はjf_alphaで9ファイルを追加しました。既存の音声・番号・原文は全件照合して保持しています。
 
 [転記・和訳・説明](docs/lesson-notes/2026-12-16-01.md) ／ [音声検査](docs/audio-audit/2026-12-16-additions.json)。新規9件の英日再生・5速度・場面分類・番号検索と、既存の音声制御・教材検査を実施済みです。全文PDFは全原文・全番号・埋め込みフォント・ページ内の配置を検査しました。
+
+
+## 専攻・転職・進学・生活の切り替えと仕事の感想（2026-12-17 / v67）
+
+[今回の16項目](https://infopeach2012-jpg.github.io/peach-english/?v=67&batch=2026-12-17-01#notes) は画像17枚から decaf の重複を1件にまとめ、専攻の例文は既存の4232番を使用。新規15件を加えてノートは1490件です。画像に学習日の記載はありません。空欄は見出しから of を補い、その旨を明記しました。
+
+[復習用TXT](docs/catalog/study-numbered.txt) と [提出記録・原資料を含む全文TXT](docs/catalog/all-numbered.txt) はアプリと同じ教材番号で検索できます。[教材ノート](docs/lesson-notes/2026-12-17-01.md) ／ [音声検査](docs/audio-audit/2026-12-17-additions.json)。Kokoro v1.0 の英語 af_heart で5速度の75ファイル、日本語 jf_alpha で15ファイルを追加しました。
