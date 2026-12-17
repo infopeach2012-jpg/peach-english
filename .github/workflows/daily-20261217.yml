@@ -1,0 +1,71 @@
+name: Add December 17 screenshot lessons
+# Preserve old review history while allowing new listening reviews.
+on:
+  push:
+    branches: ["codex/lessons-20261217-v67"]
+    paths: [".github/workflows/daily-20261217.yml", ".github/daily-20261217/**", "tests/daily-batch.browser.cjs", "for_chatgpt/build_catalog.py"]
+permissions:
+  contents: write
+concurrency:
+  group: daily-20261217
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GITHUB_TOKEN: ${{ github.token }}
+      PEACH_BASE_URL: http://127.0.0.1:8023/
+      PEACH_TEST_ASSETS: ${{ github.workspace }}/work/browser
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Prepare audio, PDF and browser tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg espeak-ng fonts-noto-cjk libpango-1.0-0 libpangoft2-1.0-0
+          pip install kokoro-onnx==0.6.1 'misaki[ja]==0.9.4' numpy soundfile weasyprint==66.0 PyMuPDF==1.26.6 Pillow==11.3.0
+          python -m unidic download
+          npm install --no-save --package-lock=false playwright@1.56.1
+          npx playwright install --with-deps chromium
+          mkdir -p work/browser
+          curl --fail --retry 3 -L https://cdn.jsdelivr.net/npm/chart.js -o work/browser/chart.js
+      - name: Import original text, classify scenes and preserve existing assets
+        run: python .github/daily-20261217/prepare.py
+      - name: Generate new natural voices and verify every clip
+        run: |
+          python for_chatgpt/generate_missing_audio.py --model-dir work/models
+          python for_chatgpt/generate_japanese_audio.py --model-dir work/models --report work/japanese-audit.json
+          python for_chatgpt/audit_audio.py --report work/english-audit.json
+          python for_chatgpt/build_catalog.py --checked-on 2026-12-17
+          python .github/daily-20261217/finish.py
+      - name: Build and validate updated numbered full-text PDF
+        run: |
+          python -c 'import json,subprocess; s=json.load(open("docs/monthly/study-review-content.json"))["snapshot"]; subprocess.run(["git","fetch","--depth=1","origin",s],check=True)'
+          python scripts/build_numbered_catalog.py
+      - name: Check import invariants and play new lesson audio
+        run: |
+          python -m unittest discover -s tests -p 'test_*.py'
+          node --test tests/speech.test.cjs
+          python -m http.server 8023 > work/server.log 2>&1 &
+          node tests/daily-batch.browser.cjs
+      - name: Prepare validated candidate
+        run: python .github/daily-20261217/commit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lessons-20261217-validation
+          path: |
+            work/*audit*.json
+            work/browser/
+            work/numbered-catalog/audit.json
+            work/numbered-catalog/page-*.png
+          retention-days: 14

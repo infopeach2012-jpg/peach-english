@@ -176,6 +176,21 @@ def build(root=ROOT, checked_on=None):
                      '学習日: '+row.get('date','')+' / 追加日: '+row.get('added_on',''),
                      '出典: '+row['source']+' / '+row['sourceLabel'],''])
     (directory/'all-numbered.txt').write_text('\n'.join(text),encoding='utf-8')
+    # A study copy keeps stable numbers while omitting submission history and archival material.
+    study=['Speak Studio　英語学習ノート',f"{checked_on} 更新　全{report['teaching_records']:,}件",'',
+           '「No. 123」のように番号で検索できます。アプリの番号検索には数字だけを入力してください。',
+           '提出記録・未確認の文字起こし・旧版・原資料は、別ファイル all-numbered.txt に収録しています。','']
+    for kind in base_types:
+        study.append(f"{LABELS[kind]}　{counts.get(kind,0):,}件")
+    for kind in base_types:
+        study.extend(['','━'*24,'【'+LABELS[kind]+'】','━'*24,''])
+        for row in sorted((r for r in rows if r['kind']==kind),key=lambda r:r['number']):
+            study.append(f"No. {row['number']}　{LABELS[kind]}")
+            for field,label in [('en','英文'),('ja','和訳'),('note','メモ')]:
+                if row[field]: study.append(label+'　'+row[field])
+            if row.get('date'):study.append('学習日　'+row['date'])
+            study.append('')
+    (directory/'study-numbered.txt').write_text('\n'.join(study),encoding='utf-8')
     print(json.dumps({k:v for k,v in report.items() if k!='source_sha256'},ensure_ascii=False))
 
 if __name__=='__main__':
