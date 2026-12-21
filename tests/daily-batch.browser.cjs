@@ -1,7 +1,7 @@
 const {chromium}=require('playwright');
 const assert=require('node:assert/strict'),fs=require('node:fs');
 const base=process.env.PEACH_BASE_URL||'http://127.0.0.1:8023/';
-const batchId=process.env.PEACH_BATCH_ID||'2026-12-17-01';
+const batchId=process.env.PEACH_BATCH_ID||'2026-12-21-01';
 const read=p=>JSON.parse(fs.readFileSync(p));
 const batch=read('data/note_batches.json').find(b=>b.id===batchId);
 const manifest=read('data/imports/'+batchId+'.json');
@@ -24,8 +24,8 @@ const expected=Object.fromEntries(batch.items.map((i,n)=>[i.key,manifest.entries
   const page=await ctx.newPage(),errors=[],bad=[];
   page.on('pageerror',e=>errors.push(e.message));
   page.on('response',r=>{if(r.url().startsWith(base)&&r.status()>=400)bad.push(r.url());});
-  await page.goto(base+'?v=67&batch='+batchId+'#notes');await page.waitForSelector('.note-entry');
-  assert.equal(await page.evaluate(()=>APP_VERSION),'v67');
+  await page.goto(base+'?v=68&batch='+batchId+'#notes');await page.waitForSelector('.note-entry');
+  assert.equal(await page.evaluate(()=>APP_VERSION),'v68');
   assert.equal(await page.locator('#notes-count').textContent(),batch.items.length+'件');
   assert.equal(await page.locator('#notes-date').inputValue(),'all');
   const saved=await page.evaluate(()=>({favorites:Store.progress.favorites,srs:Store.progress.srs}));
@@ -35,7 +35,7 @@ const expected=Object.fromEntries(batch.items.map((i,n)=>[i.key,manifest.entries
    assert.equal(await page.locator('[data-note-key="'+item.key+'"] .note-ja').textContent(),item.ja);
    assert((await page.locator('[data-note-key="'+item.key+'"] .note-explanation').textContent()).startsWith('補足'));
   }
-  const noun=(batch.items.find(i=>expected[i.key].en==='resume')||batch.items[1]).key;
+  const noun=batch.items[0].key;
   for(const [rate,suffix] of [['.6','_gentle'],['.75','_slow'],['1',''],['1.25','_fast'],['1.5','_faster']]){
    await page.locator('#global-speed').selectOption(String(Number(rate)));
    await page.locator('[data-note-play="'+noun+'"]').click();
@@ -70,7 +70,7 @@ const expected=Object.fromEntries(batch.items.map((i,n)=>[i.key,manifest.entries
   await page.evaluate(()=>App.navigate('notes'));await page.waitForSelector('.note-entry');
   for(const width of [320,390,768,1024]){await page.setViewportSize({width,height:844});assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));}
   await page.setViewportSize({width:390,height:844});
-  if(process.env.PEACH_TEST_ASSETS)await page.screenshot({path:process.env.PEACH_TEST_ASSETS+'/batch-v67.png',fullPage:true,animations:'disabled'});
+  if(process.env.PEACH_TEST_ASSETS)await page.screenshot({path:process.env.PEACH_TEST_ASSETS+'/batch-v68.png',fullPage:true,animations:'disabled'});
   assert.deepEqual(errors,[]);assert.deepEqual(bad,[]);assert.equal(await page.evaluate(()=>nativeCalls),0);
   console.log(JSON.stringify({batch:batchId,passed:true,items:batch.items.length,bilingualClips:batch.items.length*2,englishRates:5,numbers:batch.items.map(i=>numbers[i.key])}));
  }finally{await browser.close()}
