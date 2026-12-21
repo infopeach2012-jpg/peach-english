@@ -1,0 +1,426 @@
+{
+  "date": "2026-12-21",
+  "batch": "2026-12-21-01",
+  "version": "v68",
+  "screenshots": 20,
+  "duplicate_screenshots": 5,
+  "new_notes": 13,
+  "reused_notes": 2,
+  "numbered_items": [
+    {
+      "key": "n1491",
+      "number": 4277,
+      "en": "They're cringey."
+    },
+    {
+      "key": "n1321",
+      "number": 3007,
+      "en": "It's catchy."
+    },
+    {
+      "key": "n1170",
+      "number": 2856,
+      "en": "They're just not for me."
+    },
+    {
+      "key": "n1492",
+      "number": 4278,
+      "en": "Like, a birthday dinner, a family visit, and so on."
+    },
+    {
+      "key": "n1493",
+      "number": 4279,
+      "en": "Like, emails, meetings, and so on."
+    },
+    {
+      "key": "n1494",
+      "number": 4280,
+      "en": "Let me think."
+    },
+    {
+      "key": "n1495",
+      "number": 4281,
+      "en": "Family dinners and things like that."
+    },
+    {
+      "key": "n1496",
+      "number": 4282,
+      "en": "I've got some work stuff to do."
+    },
+    {
+      "key": "n1497",
+      "number": 4283,
+      "en": "I've got some family stuff to do."
+    },
+    {
+      "key": "n1498",
+      "number": 4284,
+      "en": "My phone got soaked."
+    },
+    {
+      "key": "n1499",
+      "number": 4285,
+      "en": "My jacket got torn."
+    },
+    {
+      "key": "n1500",
+      "number": 4286,
+      "en": "family stuff"
+    },
+    {
+      "key": "n1501",
+      "number": 4287,
+      "en": "Well, anything is fine."
+    },
+    {
+      "key": "n1502",
+      "number": 4288,
+      "en": "Well, I'm not sure yet."
+    },
+    {
+      "key": "n1503",
+      "number": 4289,
+      "en": "That's a good question."
+    }
+  ],
+  "notes_total": 1503,
+  "catalog_total": 4305,
+  "added_english_files": 65,
+  "added_japanese_files": 15,
+  "english": {
+    "source_text_count": 3414,
+    "index_count": 17070,
+    "file_count": 17070,
+    "decoded_files": 17070,
+    "groups": {
+      "p": 1686,
+      "n": 1503,
+      "d": 86,
+      "r": 69,
+      "s": 24,
+      "patterns": 40,
+      "freetalk": 6
+    },
+    "problems": [],
+    "duration_warnings": [
+      {
+        "key": "p904@fast",
+        "duration": 2.5797,
+        "expected": 2.2685,
+        "error": 0.3111
+      },
+      {
+        "key": "p977@fast",
+        "duration": 2.3663,
+        "expected": 2.0467,
+        "error": 0.3197
+      },
+      {
+        "key": "p992@fast",
+        "duration": 2.6223,
+        "expected": 2.3027,
+        "error": 0.3197
+      },
+      {
+        "key": "p999@fast",
+        "duration": 2.8783,
+        "expected": 2.5587,
+        "error": 0.3197
+      },
+      {
+        "key": "p1036@fast",
+        "duration": 3.2197,
+        "expected": 2.8659,
+        "error": 0.3538
+      },
+      {
+        "key": "p1114@fast",
+        "duration": 2.858,
+        "expected": 2.5245,
+        "error": 0.3334
+      },
+      {
+        "key": "p1201@fast",
+        "duration": 2.537,
+        "expected": 2.2173,
+        "error": 0.3197
+      },
+      {
+        "key": "p1476@fast",
+        "duration": 2.729,
+        "expected": 2.4221,
+        "error": 0.3069
+      },
+      {
+        "key": "n584@fast",
+        "duration": 3.497,
+        "expected": 3.1219,
+        "error": 0.3751
+      },
+      {
+        "key": "n683@fast",
+        "duration": 2.5797,
+        "expected": 2.2685,
+        "error": 0.3111
+      },
+      {
+        "key": "n688@fast",
+        "duration": 3.05,
+        "expected": 2.7123,
+        "error": 0.3377
+      },
+      {
+        "key": "n743@fast",
+        "duration": 2.8783,
+        "expected": 2.5587,
+        "error": 0.3197
+      },
+      {
+        "key": "n771@fast",
+        "duration": 2.5583,
+        "expected": 2.2344,
+        "error": 0.3239
+      },
+      {
+        "key": "n784@fast",
+        "duration": 2.7717,
+        "expected": 2.4563,
+        "error": 0.3154
+      },
+      {
+        "key": "n789@fast",
+        "duration": 2.6437,
+        "expected": 2.3368,
+        "error": 0.3069
+      },
+      {
+        "key": "n850@fast",
+        "duration": 3.497,
+        "expected": 3.1219,
+        "error": 0.3751
+      },
+      {
+        "key": "n915@fast",
+        "duration": 2.8357,
+        "expected": 2.5245,
+        "error": 0.3111
+      },
+      {
+        "key": "n917@fast",
+        "duration": 3.4543,
+        "expected": 3.0707,
+        "error": 0.3837
+      },
+      {
+        "key": "n938@fast",
+        "duration": 4.97,
+        "expected": 4.4368,
+        "error": 0.5332
+      },
+      {
+        "key": "n961@fast",
+        "duration": 4.1583,
+        "expected": 3.7021,
+        "error": 0.4562
+      },
+      {
+        "key": "n996@fast",
+        "duration": 3.8597,
+        "expected": 3.3779,
+        "error": 0.4818
+      },
+      {
+        "key": "n1013@fast",
+        "duration": 6.185,
+        "expected": 5.512,
+        "error": 0.673
+      },
+      {
+        "key": "n1101@fast",
+        "duration": 3.0277,
+        "expected": 2.6611,
+        "error": 0.3666
+      },
+      {
+        "key": "n1148@fast",
+        "duration": 3.6037,
+        "expected": 3.156,
+        "error": 0.4477
+      },
+      {
+        "key": "n1199@fast",
+        "duration": 2.8783,
+        "expected": 2.5416,
+        "error": 0.3367
+      },
+      {
+        "key": "n1224@fast",
+        "duration": 2.8357,
+        "expected": 2.4733,
+        "error": 0.3623
+      },
+      {
+        "key": "n1348@fast",
+        "duration": 2.9637,
+        "expected": 2.6099,
+        "error": 0.3538
+      },
+      {
+        "key": "d28a@fast",
+        "duration": 2.5797,
+        "expected": 2.2685,
+        "error": 0.3111
+      },
+      {
+        "key": "d42b@fast",
+        "duration": 3.1983,
+        "expected": 2.8317,
+        "error": 0.3666
+      },
+      {
+        "key": "s1_8@fast",
+        "duration": 2.5583,
+        "expected": 2.2515,
+        "error": 0.3069
+      }
+    ],
+    "edge_warnings": [],
+    "sample_rates": [
+      24000
+    ],
+    "peak_dbfs_max": -2.7990399759607163
+  },
+  "japanese": {
+    "engine": "Kokoro v1.0 (kokoro-onnx 0.6.1)",
+    "voice": "jf_alpha",
+    "generated_on": "2026-12-03",
+    "source_translations": 3390,
+    "index_count": 3390,
+    "file_count": 3390,
+    "decoded_files": 3390,
+    "problems": [],
+    "duration_seconds": 9794.91,
+    "peak_dbfs_max": -4.134998178249678,
+    "sample_rates": [
+      24000
+    ]
+  },
+  "all_existing_audio_sha256_unchanged": true,
+  "all_existing_numbers_unchanged": true,
+  "new_file_sha256": {
+    "clips/natural-v1/n1498_faster": "959ed531c7e355e209fa9e7716655d91271a64e3ec6bd3ffea1377a6a6a98aa5",
+    "clips/natural-v1/n1503": "1fa371bd8551e9d9e71a3ad474d86e263aaa274eac8d1d8d3c3aff3901579b2c",
+    "ja/natural-v1/70271cff13a70ccd1f5c5609": "23d54511a12c690a59481b8935c9cfa7d7853efdd74decb0f20454b52d0419d1",
+    "clips/natural-v1/n1497_fast": "516a520f79d32d5dd83603c8c520fb8dd6b1d5ec4526637539249f9a2e032dfd",
+    "clips/natural-v1/n1495_slow": "05c9904975c6e242847ec2f536b6b4d990d51ff0458380a285a7591ca8bca50b",
+    "clips/natural-v1/n1503_fast": "b5226138639066b0f3c064efba8517b1b31bbc85f47921fc42b1546cf81a8ecb",
+    "clips/natural-v1/n1500_slow": "b8825619d749c04c5a27ac3032d0bb982652176d6d7b2495e1a4b7de3f1f837b",
+    "clips/natural-v1/n1496": "5d3fb2683e3add0182aa2fe6c1facbd1efff8ddf5277031a8bf5b64511513a88",
+    "clips/natural-v1/n1492_faster": "b867b0b99d8aa9bfa41e60013e8ee13da59b2e8dd110fcacd1b51f840b3133a0",
+    "clips/natural-v1/n1494_gentle": "ca8de544d194b2cfc623803a2ad5869ec63729c781f459415c39adb77ea4e74f",
+    "clips/natural-v1/n1491": "6b4ce162a505ab787f846195433394a553dafd6fce30fd20bbd330728a56cced",
+    "clips/natural-v1/n1503_slow": "d72b46aa7160bbf80777d2c557d36b6a49702f060dac1a3a68c3a0cfa9e8130c",
+    "ja/natural-v1/4d75d1fb81291a0d7f829639": "de365ede7ed7a4b29b2d35d042caddaeb73bdf69e494173752572a0bf68639cc",
+    "clips/natural-v1/n1497": "fc1396ac04fa73d20c76e781facbcec3c6996435188497564157056de730461e",
+    "clips/natural-v1/n1491_fast": "07781667cb5937257b41bce8455a78c930cda6835119d94cb9c72a2eae8a0117",
+    "clips/natural-v1/n1501": "79333fcf7c318dbaf183426069a7c641ae493772dd1dbdab51e37a3907104ff1",
+    "clips/natural-v1/n1499": "44f339f1f5f69c1d562ef16bb21d3538141a20d0a6efa6c6434993843dcc13dd",
+    "clips/natural-v1/n1502_gentle": "c2f84c1506818011a8762240be647edda15f9140006e66524e5d8f18d8581664",
+    "clips/natural-v1/n1500_gentle": "d53fe22f9c6c090e4c924182c96bf7b5f108a7112a1ec6df762268075fc22c4d",
+    "clips/natural-v1/n1503_gentle": "67133163e85da4ccc2546c7d7ec68a118c0e5ebb2a6ad4d5de44145c6665dfc3",
+    "clips/natural-v1/n1492_fast": "81c74ba94d16ff93a6f670804ccd1d4aad7e332b8257038ed39b694c6f809273",
+    "clips/natural-v1/n1498_gentle": "3c90d235dbd476f5551d173d5bcc9c3ac74c4d5ab3060748817570b60483aa48",
+    "clips/natural-v1/n1492": "25baf7a89f6379d80965413196b7588493ec1eeda5b02f5844ea873c9229a639",
+    "ja/natural-v1/0be0fcabf5d24f77d9264a00": "39144eaf7a268ad3222936aefac6446d050d3bb4fb3cebf7ab62bd05eda3e368",
+    "clips/natural-v1/n1502_fast": "919e157f485c28900966a0864d1b46555f596826e217e1542ad595c27a8c016d",
+    "clips/natural-v1/n1496_slow": "dcedc86ba1a73f99ef87041b594b79e694318f63f6f5abb4b0eb0d032c83265f",
+    "clips/natural-v1/n1500_fast": "2d9b56b3604c2e00253ce646674012ab385609b30da98652ac01a3000450dc13",
+    "clips/natural-v1/n1499_gentle": "1aebf392d0b33db0c71df011a7e25f37f19cf15dd8235e4ab5ddde0920e602eb",
+    "clips/natural-v1/n1502_slow": "8df41494a4eadf7a4abbd961329d7a4b8f71f8f5afd7434801a488e86bf062f6",
+    "clips/natural-v1/n1497_faster": "9d811af02b5b30410b9392bfd02e0f39743f30ebf99d2918f3e987e585d40811",
+    "clips/natural-v1/n1496_faster": "fc871cc531c946ef39cb326cf7a765f5ec833a21a56d80a09f16512038601f20",
+    "clips/natural-v1/n1491_gentle": "74cec3cf5dd2124fdbea1920c8f9f96936a52c35aafe7226c432494d0cae2410",
+    "clips/natural-v1/n1498_fast": "dde995ee9f388e7aedaa86a101462c30b4993e7e82b4b418b8808ad56a5e33b1",
+    "ja/natural-v1/c2d287e031ea042fb9b39089": "7af4a95480b30b8eace9673360002ebf64ba3e65b5c24a1e824d0328192fb95c",
+    "ja/natural-v1/46b7f9e15820c0b6588e90c3": "ba8afbdcc874825fb46c41b7fa4f3718a08d44bce9207c8141415ea62cbf2fa8",
+    "clips/natural-v1/n1499_slow": "680173784ac46cccddafbb253b37dd9f300e5eccc0dd7801ec53191212e860a6",
+    "ja/natural-v1/bc30fed67f4b5743bdadc2e0": "16c764460889eb36fb968fc6ab35f6c4148e3073c0a1c39bd4221bb156d548ba",
+    "clips/natural-v1/n1502_faster": "bdcef57f976a2f8241426e24446aad548d7e0734c92a0fdadb4e6c19fad7054f",
+    "clips/natural-v1/n1501_gentle": "dbe8712ad18d07e398696aeceaff5e8a31dc7f896df28e345cb2635bc8915e4b",
+    "clips/natural-v1/n1495_fast": "902ca365bc418eea9d42b67ab60f292fe89b1a5cc1754c504991b7ff9bb63b62",
+    "ja/natural-v1/62e9db3e9ac8db2ab112ab50": "0e058b16c64e669b791fd3b046fd6c4c3e9b34ecbb31ffdca2ba64733e0780ef",
+    "clips/natural-v1/n1495_faster": "01b310e4f0557fe7ed61c3ff18e0e31013adf4bc5a8712efdc2a88e819ab069e",
+    "clips/natural-v1/n1492_slow": "1bdb7faf94ff465d5ff9d48438b9b96fae9f56628c5ce4fbe5bb6f702348d6b2",
+    "clips/natural-v1/n1494_slow": "3a39f4966e4feaa37ed1fd5019edece9336c07b48670ca7e8e49e50452c23e6e",
+    "clips/natural-v1/n1500_faster": "b6e9b1b4bef4265a404bb4cf998332a2a5207bcc58e5891bb6587b60f6cb0d9a",
+    "clips/natural-v1/n1496_gentle": "26175a40d71cb879f5f9ea7d49783e36facb229ad96db7a3d159b4a74e958ce6",
+    "clips/natural-v1/n1503_faster": "0408c9621e783fdf00e21c0efcc166f80dba396372eabc7eeb64aac8540ea42a",
+    "ja/natural-v1/b308d2a6f6b0397e248ecb32": "ba8338ba26bce3fa4a39348dccc97c1c7d5c30a206bdc5450586a6c4c6e4ddf4",
+    "clips/natural-v1/n1499_fast": "a97caf9e6619eed923a49aa4aa35a4189cb8617705262f796f08f2f6ba8645be",
+    "clips/natural-v1/n1494_fast": "35b95f057799da27e55f46316567342b69ca4c82059d2985875330e90da077a8",
+    "clips/natural-v1/n1493_fast": "a9bc0c0e9cce158dfb020725464a1b36ad1198dac9b0bb99abd4bd5f41b61553",
+    "clips/natural-v1/n1491_slow": "c34005551cd86763012bed675fed2b2f4dcc519d3da065f729708fc19c626fdb",
+    "ja/natural-v1/7973cda86e91fc9a54bf25ac": "cebfe0839fe603dd04734eb0f64b28cf25b2f0cd4baa85554b2dcd6bb03c19e7",
+    "clips/natural-v1/n1502": "9b9208dcfc3e6915c31db276c1abc6524079aa0509061c611229092dbc1978ba",
+    "clips/natural-v1/n1494_faster": "23487ca47761b0e96e17b2c0f712555bc7d57215ddbdf261419ffa8657532669",
+    "ja/natural-v1/45df97e5e306d7ca0b321298": "07ea23430e2157fc5f6c4245b020b60d6d05a0490ef160531c7d577d7294a6bc",
+    "clips/natural-v1/n1500": "7411547b3b00d334efce5398b71ef3ff9104a8f14606196efef2eb9b191dec1f",
+    "clips/natural-v1/n1494": "ba0580bd8496ee149d0638e6ca07224389653923bead455a4f6d3ea769c67757",
+    "clips/natural-v1/n1493_gentle": "34ce61eef1d5b8372a36b6642e205f26dab07419a136df90265f2619866ebd1c",
+    "ja/natural-v1/1475eeda755278650de3c6e8": "07decc4642c42296ce3bd817c53665a5c5240012da9a64ea1881414b3d15220a",
+    "clips/natural-v1/n1499_faster": "54635d816cdb1b86df76d5bd6cba61a6dd29cfde5117311a8bf1422af5d0a122",
+    "clips/natural-v1/n1498_slow": "86fead6cc60bdd8462283f46a76e129d9b53f9aa12a261e5137d87f32ebb0a63",
+    "clips/natural-v1/n1491_faster": "5f207a283f51ddae555484e79b59e898e50ab489d91d5da8b3021ced9c1fbf0d",
+    "ja/natural-v1/317561d38e7d57bc27df662f": "dbd752641827bf4f5ca2b8ad8f81f7af9b5e9cb51e3fc110153b6616daca5778",
+    "clips/natural-v1/n1493_slow": "8961d5c2f7f988ad517f78e9ac43bc0b4d73462e612dce1ba603577e99555f68",
+    "clips/natural-v1/n1493_faster": "6305c4d5dbc6e2d06e1417e4789169dbd51e6af1a97070bc016b138e5e971fd3",
+    "clips/natural-v1/n1501_slow": "49bece2ba8e93c7daa174be6714695cffb12932eed5f25f482c376121a9f3b21",
+    "clips/natural-v1/n1497_slow": "eeeccd4595375557d60f99df11f2d14e6e9e218a02cd382e330e678bccd517ee",
+    "clips/natural-v1/n1493": "f761eeccc166d3f682afab001556eef24c05018c483a631c6c8fd3b5842c9c17",
+    "ja/natural-v1/2d51429cf25106926dd1b7ef": "40d3773383a2922bebd2181807daa9d8d3e5b60dccbcc4dc6f2735bf432c30c1",
+    "clips/natural-v1/n1498": "1c1faed15d2cffe5f75afe97836e1a465a591f206af99e773983c282a7094f04",
+    "clips/natural-v1/n1495_gentle": "114f37bf359e8d46891737e9f83992b235b89a1391dfcae67be1c63cc57721ed",
+    "clips/natural-v1/n1501_fast": "b8b6c365949c22da8c8c5d709aeaecd29eb4950adcd57b69038d8f52f159dca6",
+    "clips/natural-v1/n1497_gentle": "0b7b3ed125438bed8072c7254bd3aa33a777554d9c9fd25c2fc849d3d3477e1e",
+    "clips/natural-v1/n1495": "cc55b7c7bb1995927a87ecef8f4350d34b95cf52a04961b2d6367a914f385d14",
+    "ja/natural-v1/ffa7f164cfebdafdbc7ea9ef": "fc703f6b8521029852bb722886024bf7ca6a47d0f8c1c1bfa98d634c66a95dfb",
+    "clips/natural-v1/n1501_faster": "cb0f1e37aee46a1c9eba81ca3c905cc8280f7c84b8c2c05970364a8dc74a9d64",
+    "clips/natural-v1/n1496_fast": "aea17592a314fc0ca33fb4cc5ed26ee1f57ad64829be3accdbb5bfb6b542e68c",
+    "clips/natural-v1/n1492_gentle": "49a2d9f43b1d0b46ea5be7045c81b5d5086d308356316b182f32c9491dc65d81",
+    "ja/natural-v1/8e9d9d9dcf99a78c163080ca": "a9b38df0f65889434db29e94e6d766cdacc5a5c1588286cc2f2703ef68e6e870"
+  },
+  "browser_checks": "All fifteen English/Japanese pairs; all five English rates; situation lists; exact study numbers; 320-1024px layout; saved favorites and SRS",
+  "pdf": {
+    "file": "docs/catalog/all-numbered.pdf",
+    "records": 4305,
+    "teaching_records": 3340,
+    "pages": 685,
+    "bytes": 3261232,
+    "sha256": "54abe698382f1b2e1064471a84cdd3a524f5f1622f13328a16813f8600b5975f",
+    "all_source_text_present": true,
+    "all_fonts_embedded": true,
+    "all_numbers_present": true,
+    "review_images": [
+      {
+        "page": 1,
+        "blob": "676d4333b75a648ab6b41d60845f36be09792916"
+      },
+      {
+        "page": 2,
+        "blob": "2a33920844f9aaed5fe4e511a8c183941cf07cb6"
+      },
+      {
+        "page": 3,
+        "blob": "1d13b8f8be30e9b5d37b818ec816dc69bb9ac6e8"
+      },
+      {
+        "page": 343,
+        "blob": "9cdda2275d8a98d7eb18551f09566e40ea956bf3"
+      },
+      {
+        "page": 685,
+        "blob": "5df24a8e8b9e7a515ee4677009191e0bda4853b9"
+      }
+    ]
+  }
+}

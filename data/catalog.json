@@ -13,24 +13,24 @@
   "documents": "教材の原資料"
  },
  "audit": {
-  "checked_on": "2026-12-17",
-  "catalog_records": 4276,
-  "teaching_records": 3327,
+  "checked_on": "2026-12-21",
+  "catalog_records": 4305,
+  "teaching_records": 3340,
   "counts": {
    "phrases": 1686,
-   "notes": 1490,
+   "notes": 1503,
    "dialogues": 86,
    "reading": 12,
    "speeches": 7,
    "patterns": 40,
    "freetalk": 6,
-   "batches": 403,
+   "batches": 418,
    "ocr": 512,
    "legacy": 12,
-   "documents": 22
+   "documents": 23
   },
-  "manifests_checked": 21,
-  "batch_occurrences": 403,
+  "manifests_checked": 22,
+  "batch_occurrences": 418,
   "legacy_counts": {
    "dialogues": 43,
    "notes": 1124,
@@ -54297,7 +54297,7 @@
    "source": "data/notes.json",
    "sourceLabel": "ノート",
    "date": "2026-10-29",
-   "tags": "",
+   "tags": "趣味",
    "favoriteKey": "n1170",
    "parts": [
     {
@@ -60388,6 +60388,253 @@
    "number": 4259
   },
   {
+   "id": "n1491",
+   "kind": "notes",
+   "en": "They're cringey.",
+   "ja": "(それらは)(恥ずかしくて)見ていられません。",
+   "note": "補足：They're は They are の短縮形。cringey は、見聞きして気まずくなったり、恥ずかしくて見ていられなくなったりする様子を表すカジュアルな形容詞。cringy とも綴る。ここでは複数の映画などについて述べている。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "趣味",
+   "favoriteKey": "n1491",
+   "parts": [
+    {
+     "key": "n1491",
+     "en": "They're cringey."
+    }
+   ],
+   "number": 4277
+  },
+  {
+   "id": "n1492",
+   "kind": "notes",
+   "en": "Like, a birthday dinner, a family visit, and so on.",
+   "ja": "例えば、誕生日ディナーや家族の訪問などです。",
+   "note": "補足：文頭の Like は会話で「例えば」と具体例を挙げる言い方。and so on は「など・その他いろいろ」で、同じ種類の例が続くことを表す。今回の穴埋め画面の Like と so on は、全文が表示された同じ例文の画像で確認した。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "予定",
+   "favoriteKey": "n1492",
+   "parts": [
+    {
+     "key": "n1492",
+     "en": "Like, a birthday dinner, a family visit, and so on."
+    }
+   ],
+   "number": 4278
+  },
+  {
+   "id": "n1493",
+   "kind": "notes",
+   "en": "Like, emails, meetings, and so on.",
+   "ja": "例えば、メールや会議などです。",
+   "note": "補足：emails と meetings を並べ、and so on でほかにも同じ種類の仕事があることを伝える。Like はカジュアルな会話で具体例を挙げるときに使う。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "仕事",
+   "favoriteKey": "n1493",
+   "parts": [
+    {
+     "key": "n1493",
+     "en": "Like, emails, meetings, and so on."
+    }
+   ],
+   "number": 4279
+  },
+  {
+   "id": "n1494",
+   "kind": "notes",
+   "en": "Let me think.",
+   "ja": "そうですね...。",
+   "note": "補足：let＋人＋動詞の原形で「人に〜させる」。Let me think. は答えを考える時間がほしいときの「ちょっと考えさせてください」「そうですね…」。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "あいさつ",
+   "favoriteKey": "n1494",
+   "parts": [
+    {
+     "key": "n1494",
+     "en": "Let me think."
+    }
+   ],
+   "number": 4280
+  },
+  {
+   "id": "n1495",
+   "kind": "notes",
+   "en": "Family dinners and things like that.",
+   "ja": "家族との夕食とか、そういうことです。",
+   "note": "補足：things like that は「そういうこと・そのようなもの」。具体例の family dinners に続けて、似たような予定をまとめて表す会話表現。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "予定",
+   "favoriteKey": "n1495",
+   "parts": [
+    {
+     "key": "n1495",
+     "en": "Family dinners and things like that."
+    }
+   ],
+   "number": 4281
+  },
+  {
+   "id": "n1496",
+   "kind": "notes",
+   "en": "I've got some work stuff to do.",
+   "ja": "私は、仕事のことでいくつかやることがあります。",
+   "note": "補足：I've got は I have got の短縮形で、ここでは I have と同じく「ある」。stuff は内容を細かく言わず「こと・用事」を指す不可算名詞。to do がやるべき用事だと説明する。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "仕事",
+   "favoriteKey": "n1496",
+   "parts": [
+    {
+     "key": "n1496",
+     "en": "I've got some work stuff to do."
+    }
+   ],
+   "number": 4282
+  },
+  {
+   "id": "n1497",
+   "kind": "notes",
+   "en": "I've got some family stuff to do.",
+   "ja": "私は、家族のことでいくつかやることがあります。",
+   "note": "補足：family stuff は家族に関する用事をまとめて言う表現。some stuff と言い、通常 stuffs とはしない。詳しい事情に立ち入らず予定を伝えられる。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "予定",
+   "favoriteKey": "n1497",
+   "parts": [
+    {
+     "key": "n1497",
+     "en": "I've got some family stuff to do."
+    }
+   ],
+   "number": 4283
+  },
+  {
+   "id": "n1498",
+   "kind": "notes",
+   "en": "My phone got soaked.",
+   "ja": "私の携帯電話がびしょ濡れになった。",
+   "note": "補足：got は get の過去形。get soaked は「びしょ濡れになる」。soaked は少し濡れたというより、すっかり濡れてしまった状態を表す。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "スマホ",
+   "favoriteKey": "n1498",
+   "parts": [
+    {
+     "key": "n1498",
+     "en": "My phone got soaked."
+    }
+   ],
+   "number": 4284
+  },
+  {
+   "id": "n1499",
+   "kind": "notes",
+   "en": "My jacket got torn.",
+   "ja": "私のジャケットが破れた。",
+   "note": "補足：torn は tear（引き裂く・破る）の過去分詞。get＋過去分詞の形で、ジャケットが破れたという出来事や状態の変化を表す。tear の活用は tear–tore–torn。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "予定",
+   "favoriteKey": "n1499",
+   "parts": [
+    {
+     "key": "n1499",
+     "en": "My jacket got torn."
+    }
+   ],
+   "number": 4285
+  },
+  {
+   "id": "n1500",
+   "kind": "notes",
+   "en": "family stuff",
+   "ja": "家族のこと",
+   "note": "補足：stuff は物事や用事をまとめて表すカジュアルな不可算名詞。family stuff は、家族に関することや用事を指す。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "予定",
+   "favoriteKey": "n1500",
+   "parts": [
+    {
+     "key": "n1500",
+     "en": "family stuff"
+    }
+   ],
+   "number": 4286
+  },
+  {
+   "id": "n1501",
+   "kind": "notes",
+   "en": "Well, anything is fine.",
+   "ja": "ええと...、何でも大丈夫です。",
+   "note": "補足：Well は返答の前に少し間を置く言葉。anything is fine は「何でも大丈夫・どれでもかまわない」。選択肢へのこだわりがないことを伝える。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "あいさつ",
+   "favoriteKey": "n1501",
+   "parts": [
+    {
+     "key": "n1501",
+     "en": "Well, anything is fine."
+    }
+   ],
+   "number": 4287
+  },
+  {
+   "id": "n1502",
+   "kind": "notes",
+   "en": "Well, I'm not sure yet.",
+   "ja": "ええと...、私はまだはっきりとわかりません。",
+   "note": "補足：I'm not sure は「はっきりわからない・確信がない」。否定文の yet は「まだ」で、現時点では決まっていない・わからないことを表す。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "あいさつ",
+   "favoriteKey": "n1502",
+   "parts": [
+    {
+     "key": "n1502",
+     "en": "Well, I'm not sure yet."
+    }
+   ],
+   "number": 4288
+  },
+  {
+   "id": "n1503",
+   "kind": "notes",
+   "en": "That's a good question.",
+   "ja": "それはいい質問ですね。",
+   "note": "補足：That's は That is の短縮形。相手の質問をよい質問だと受け止める表現で、答えを考える前のひと言としても使える。",
+   "source": "data/notes.json",
+   "sourceLabel": "ノート",
+   "date": "",
+   "tags": "あいさつ",
+   "favoriteKey": "n1503",
+   "parts": [
+    {
+     "key": "n1503",
+     "en": "That's a good question."
+    }
+   ],
+   "number": 4289
+  },
+  {
    "id": "d1a",
    "kind": "dialogues",
    "en": "Are there any tickets left?",
@@ -63227,6 +63474,321 @@
     }
    ],
    "number": 3303
+  },
+  {
+   "id": "2026-12-21-01:0",
+   "kind": "batches",
+   "en": "They're cringey.",
+   "ja": "(それらは)(恥ずかしくて)見ていられません。",
+   "note": "補足：They're は They are の短縮形。cringey は、見聞きして気まずくなったり、恥ずかしくて見ていられなくなったりする様子を表すカジュアルな形容詞。cringy とも綴る。ここでは複数の映画などについて述べている。",
+   "source": "data/imports/2026-12-21-01.json",
+   "sourceLabel": "Speak画像：映画・音楽の感想、予定・返答、持ち物のトラブル（15項目）",
+   "section": "映画の感想",
+   "date": "",
+   "added_on": "2026-12-21",
+   "tags": "趣味",
+   "favoriteKey": "n1491",
+   "parts": [
+    {
+     "key": "n1491",
+     "en": "They're cringey."
+    }
+   ],
+   "number": 4290
+  },
+  {
+   "id": "2026-12-21-01:1",
+   "kind": "batches",
+   "en": "It's catchy.",
+   "ja": "(それは) キャッチーです・耳に残ります。",
+   "note": "補足：catchy は曲やメロディー、言葉が覚えやすく、耳や印象に残ること。It's は It is の短縮形で、1つの曲などについて感想を伝える。",
+   "source": "data/imports/2026-12-21-01.json",
+   "sourceLabel": "Speak画像：映画・音楽の感想、予定・返答、持ち物のトラブル（15項目）",
+   "section": "音楽の感想",
+   "date": "",
+   "added_on": "2026-12-21",
+   "tags": "趣味",
+   "favoriteKey": "n1321",
+   "parts": [
+    {
+     "key": "n1321",
+     "en": "It's catchy."
+    }
+   ],
+   "number": 4291
+  },
+  {
+   "id": "2026-12-21-01:2",
+   "kind": "batches",
+   "en": "They're just not for me.",
+   "ja": "(それらは) 私にはちょっと合いません。",
+   "note": "補足：not for me は「私の好みには合わない」。just を添え、自分の好みとしてやわらかく伝える表現。They're は複数のものを指す。",
+   "source": "data/imports/2026-12-21-01.json",
+   "sourceLabel": "Speak画像：映画・音楽の感想、予定・返答、持ち物のトラブル（15項目）",
+   "section": "好みをやわらかく伝える",
+   "date": "",
+   "added_on": "2026-12-21",
+   "tags": "趣味",
+   "favoriteKey": "n1170",
+   "parts": [
+    {
+     "key": "n1170",
+     "en": "They're just not for me."
+    }
+   ],
+   "number": 4292
+  },
+  {
+   "id": "2026-12-21-01:3",
+   "kind": "batches",
+   "en": "Like, a birthday dinner, a family visit, and so on.",
+   "ja": "例えば、誕生日ディナーや家族の訪問などです。",
+   "note": "補足：文頭の Like は会話で「例えば」と具体例を挙げる言い方。and so on は「など・その他いろいろ」で、同じ種類の例が続くことを表す。今回の穴埋め画面の Like と so on は、全文が表示された同じ例文の画像で確認した。",
+   "source": "data/imports/2026-12-21-01.json",
+   "sourceLabel": "Speak画像：映画・音楽の感想、予定・返答、持ち物のトラブル（15項目）",
+   "section": "例を挙げてざっくり伝える",
+   "date": "",
+   "added_on": "2026-12-21",
+   "tags": "予定",
+   "favoriteKey": "n1492",
+   "parts": [
+    {
+     "key": "n1492",
+     "en": "Like, a birthday dinner, a family visit, and so on."
+    }
+   ],
+   "number": 4293
+  },
+  {
+   "id": "2026-12-21-01:4",
+   "kind": "batches",
+   "en": "Like, emails, meetings, and so on.",
+   "ja": "例えば、メールや会議などです。",
+   "note": "補足：emails と meetings を並べ、and so on でほかにも同じ種類の仕事があることを伝える。Like はカジュアルな会話で具体例を挙げるときに使う。",
+   "source": "data/imports/2026-12-21-01.json",
+   "sourceLabel": "Speak画像：映画・音楽の感想、予定・返答、持ち物のトラブル（15項目）",
+   "section": "例を挙げてざっくり伝える",
+   "date": "",
+   "added_on": "2026-12-21",
+   "tags": "仕事",
+   "favoriteKey": "n1493",
+   "parts": [
+    {
+     "key": "n1493",
+     "en": "Like, emails, meetings, and so on."
+    }
+   ],
+   "number": 4294
+  },
+  {
+   "id": "2026-12-21-01:5",
+   "kind": "batches",
+   "en": "Let me think.",
+   "ja": "そうですね...。",
+   "note": "補足：let＋人＋動詞の原形で「人に〜させる」。Let me think. は答えを考える時間がほしいときの「ちょっと考えさせてください」「そうですね…」。",
+   "source": "data/imports/2026-12-21-01.json",
+   "sourceLabel": "Speak画像：映画・音楽の感想、予定・返答、持ち物のトラブル（15項目）",
+   "section": "考える時間を作る",
+   "date": "",
+   "added_on": "2026-12-21",
+   "tags": "あいさつ",
+   "favoriteKey": "n1494",
+   "parts": [
+    {
+     "key": "n1494",
+     "en": "Let me think."
+    }
+   ],
+   "number": 4295
+  },
+  {
+   "id": "2026-12-21-01:6",
+   "kind": "batches",
+   "en": "Family dinners and things like that.",
+   "ja": "家族との夕食とか、そういうことです。",
+   "note": "補足：things like that は「そういうこと・そのようなもの」。具体例の family dinners に続けて、似たような予定をまとめて表す会話表現。",
+   "source": "data/imports/2026-12-21-01.json",
+   "sourceLabel": "Speak画像：映画・音楽の感想、予定・返答、持ち物のトラブル（15項目）",
+   "section": "家族の予定",
+   "date": "",
+   "added_on": "2026-12-21",
+   "tags": "予定",
+   "favoriteKey": "n1495",
+   "parts": [
+    {
+     "key": "n1495",
+     "en": "Family dinners and things like that."
+    }
+   ],
+   "number": 4296
+  },
+  {
+   "id": "2026-12-21-01:7",
+   "kind": "batches",
+   "en": "I've got some work stuff to do.",
+   "ja": "私は、仕事のことでいくつかやることがあります。",
+   "note": "補足：I've got は I have got の短縮形で、ここでは I have と同じく「ある」。stuff は内容を細かく言わず「こと・用事」を指す不可算名詞。to do がやるべき用事だと説明する。",
+   "source": "data/imports/2026-12-21-01.json",
+   "sourceLabel": "Speak画像：映画・音楽の感想、予定・返答、持ち物のトラブル（15項目）",
+   "section": "仕事の用事",
+   "date": "",
+   "added_on": "2026-12-21",
+   "tags": "仕事",
+   "favoriteKey": "n1496",
+   "parts": [
+    {
+     "key": "n1496",
+     "en": "I've got some work stuff to do."
+    }
+   ],
+   "number": 4297
+  },
+  {
+   "id": "2026-12-21-01:8",
+   "kind": "batches",
+   "en": "I've got some family stuff to do.",
+   "ja": "私は、家族のことでいくつかやることがあります。",
+   "note": "補足：family stuff は家族に関する用事をまとめて言う表現。some stuff と言い、通常 stuffs とはしない。詳しい事情に立ち入らず予定を伝えられる。",
+   "source": "data/imports/2026-12-21-01.json",
+   "sourceLabel": "Speak画像：映画・音楽の感想、予定・返答、持ち物のトラブル（15項目）",
+   "section": "家族の用事",
+   "date": "",
+   "added_on": "2026-12-21",
+   "tags": "予定",
+   "favoriteKey": "n1497",
+   "parts": [
+    {
+     "key": "n1497",
+     "en": "I've got some family stuff to do."
+    }
+   ],
+   "number": 4298
+  },
+  {
+   "id": "2026-12-21-01:9",
+   "kind": "batches",
+   "en": "My phone got soaked.",
+   "ja": "私の携帯電話がびしょ濡れになった。",
+   "note": "補足：got は get の過去形。get soaked は「びしょ濡れになる」。soaked は少し濡れたというより、すっかり濡れてしまった状態を表す。",
+   "source": "data/imports/2026-12-21-01.json",
+   "sourceLabel": "Speak画像：映画・音楽の感想、予定・返答、持ち物のトラブル（15項目）",
+   "section": "持ち物のトラブル",
+   "date": "",
+   "added_on": "2026-12-21",
+   "tags": "スマホ",
+   "favoriteKey": "n1498",
+   "parts": [
+    {
+     "key": "n1498",
+     "en": "My phone got soaked."
+    }
+   ],
+   "number": 4299
+  },
+  {
+   "id": "2026-12-21-01:10",
+   "kind": "batches",
+   "en": "My jacket got torn.",
+   "ja": "私のジャケットが破れた。",
+   "note": "補足：torn は tear（引き裂く・破る）の過去分詞。get＋過去分詞の形で、ジャケットが破れたという出来事や状態の変化を表す。tear の活用は tear–tore–torn。",
+   "source": "data/imports/2026-12-21-01.json",
+   "sourceLabel": "Speak画像：映画・音楽の感想、予定・返答、持ち物のトラブル（15項目）",
+   "section": "持ち物のトラブル",
+   "date": "",
+   "added_on": "2026-12-21",
+   "tags": "予定",
+   "favoriteKey": "n1499",
+   "parts": [
+    {
+     "key": "n1499",
+     "en": "My jacket got torn."
+    }
+   ],
+   "number": 4300
+  },
+  {
+   "id": "2026-12-21-01:11",
+   "kind": "batches",
+   "en": "family stuff",
+   "ja": "家族のこと",
+   "note": "補足：stuff は物事や用事をまとめて表すカジュアルな不可算名詞。family stuff は、家族に関することや用事を指す。",
+   "source": "data/imports/2026-12-21-01.json",
+   "sourceLabel": "Speak画像：映画・音楽の感想、予定・返答、持ち物のトラブル（15項目）",
+   "section": "家族に関する語句",
+   "date": "",
+   "added_on": "2026-12-21",
+   "tags": "予定",
+   "favoriteKey": "n1500",
+   "parts": [
+    {
+     "key": "n1500",
+     "en": "family stuff"
+    }
+   ],
+   "number": 4301
+  },
+  {
+   "id": "2026-12-21-01:12",
+   "kind": "batches",
+   "en": "Well, anything is fine.",
+   "ja": "ええと...、何でも大丈夫です。",
+   "note": "補足：Well は返答の前に少し間を置く言葉。anything is fine は「何でも大丈夫・どれでもかまわない」。選択肢へのこだわりがないことを伝える。",
+   "source": "data/imports/2026-12-21-01.json",
+   "sourceLabel": "Speak画像：映画・音楽の感想、予定・返答、持ち物のトラブル（15項目）",
+   "section": "カジュアルに返答する",
+   "date": "",
+   "added_on": "2026-12-21",
+   "tags": "あいさつ",
+   "favoriteKey": "n1501",
+   "parts": [
+    {
+     "key": "n1501",
+     "en": "Well, anything is fine."
+    }
+   ],
+   "number": 4302
+  },
+  {
+   "id": "2026-12-21-01:13",
+   "kind": "batches",
+   "en": "Well, I'm not sure yet.",
+   "ja": "ええと...、私はまだはっきりとわかりません。",
+   "note": "補足：I'm not sure は「はっきりわからない・確信がない」。否定文の yet は「まだ」で、現時点では決まっていない・わからないことを表す。",
+   "source": "data/imports/2026-12-21-01.json",
+   "sourceLabel": "Speak画像：映画・音楽の感想、予定・返答、持ち物のトラブル（15項目）",
+   "section": "カジュアルに返答する",
+   "date": "",
+   "added_on": "2026-12-21",
+   "tags": "あいさつ",
+   "favoriteKey": "n1502",
+   "parts": [
+    {
+     "key": "n1502",
+     "en": "Well, I'm not sure yet."
+    }
+   ],
+   "number": 4303
+  },
+  {
+   "id": "2026-12-21-01:14",
+   "kind": "batches",
+   "en": "That's a good question.",
+   "ja": "それはいい質問ですね。",
+   "note": "補足：That's は That is の短縮形。相手の質問をよい質問だと受け止める表現で、答えを考える前のひと言としても使える。",
+   "source": "data/imports/2026-12-21-01.json",
+   "sourceLabel": "Speak画像：映画・音楽の感想、予定・返答、持ち物のトラブル（15項目）",
+   "section": "考える時間を作る",
+   "date": "",
+   "added_on": "2026-12-21",
+   "tags": "あいさつ",
+   "favoriteKey": "n1503",
+   "parts": [
+    {
+     "key": "n1503",
+     "en": "That's a good question."
+    }
+   ],
+   "number": 4304
   },
   {
    "id": "2026-12-17-01:0",
@@ -71681,7 +72243,7 @@
    "section": "Speakの表現",
    "date": "2026-10-29",
    "added_on": "2026-10-30",
-   "tags": "",
+   "tags": "趣味",
    "favoriteKey": "n1170",
    "parts": [
     {
@@ -77150,6 +77712,16 @@
    "source": "docs/lesson-notes/2026-12-17-01.md",
    "sourceLabel": "Speak画像：専攻・転職・進学・生活の切り替えと仕事の感想（16項目）",
    "number": 4276
+  },
+  {
+   "id": "doc:2026-12-21-01",
+   "kind": "documents",
+   "en": "",
+   "ja": "",
+   "note": "# Speak画像：映画・音楽の感想、予定・返答、持ち物のトラブル（15項目）\n\n追加日: 2026-12-21 / 教材の日付: 記載なし\n\n出典: 2026-12-21受領の画像20枚。主カードの英文と和訳を転記。誕生日ディナーの例文は3枚、家族の用事・家族との夕食・Let me think. は各2枚のため、それぞれ1項目に統合して15項目に整理。誕生日ディナーの穴埋め画面は全文が見える2枚で確認した。画像に学習日の記載なし。追加日と学習日を区別。画面端の別カードや端末の時刻・通知・人数表示は対象外。画像にない文法・語句の説明は補足と明記。\n\n英文・和訳は画像から転記。穴埋め画面は同じ例文の全文表示で確認し、語句・文法の説明には「補足」と記載しました。\n\n## 映画の感想\n\n- **They're cringey.**\n  - 和訳: (それらは)(恥ずかしくて)見ていられません。\n  - メモ: 補足：They're は They are の短縮形。cringey は、見聞きして気まずくなったり、恥ずかしくて見ていられなくなったりする様子を表すカジュアルな形容詞。cringy とも綴る。ここでは複数の映画などについて述べている。\n\n## 音楽の感想\n\n- **It's catchy.**\n  - 和訳: (それは) キャッチーです・耳に残ります。\n  - メモ: 補足：catchy は曲やメロディー、言葉が覚えやすく、耳や印象に残ること。It's は It is の短縮形で、1つの曲などについて感想を伝える。\n\n## 好みをやわらかく伝える\n\n- **They're just not for me.**\n  - 和訳: (それらは) 私にはちょっと合いません。\n  - メモ: 補足：not for me は「私の好みには合わない」。just を添え、自分の好みとしてやわらかく伝える表現。They're は複数のものを指す。\n\n## 例を挙げてざっくり伝える\n\n- **Like, a birthday dinner, a family visit, and so on.**\n  - 和訳: 例えば、誕生日ディナーや家族の訪問などです。\n  - メモ: 補足：文頭の Like は会話で「例えば」と具体例を挙げる言い方。and so on は「など・その他いろいろ」で、同じ種類の例が続くことを表す。今回の穴埋め画面の Like と so on は、全文が表示された同じ例文の画像で確認した。\n\n- **Like, emails, meetings, and so on.**\n  - 和訳: 例えば、メールや会議などです。\n  - メモ: 補足：emails と meetings を並べ、and so on でほかにも同じ種類の仕事があることを伝える。Like はカジュアルな会話で具体例を挙げるときに使う。\n\n## 考える時間を作る\n\n- **Let me think.**\n  - 和訳: そうですね...。\n  - メモ: 補足：let＋人＋動詞の原形で「人に〜させる」。Let me think. は答えを考える時間がほしいときの「ちょっと考えさせてください」「そうですね…」。\n\n## 家族の予定\n\n- **Family dinners and things like that.**\n  - 和訳: 家族との夕食とか、そういうことです。\n  - メモ: 補足：things like that は「そういうこと・そのようなもの」。具体例の family dinners に続けて、似たような予定をまとめて表す会話表現。\n\n## 仕事の用事\n\n- **I've got some work stuff to do.**\n  - 和訳: 私は、仕事のことでいくつかやることがあります。\n  - メモ: 補足：I've got は I have got の短縮形で、ここでは I have と同じく「ある」。stuff は内容を細かく言わず「こと・用事」を指す不可算名詞。to do がやるべき用事だと説明する。\n\n## 家族の用事\n\n- **I've got some family stuff to do.**\n  - 和訳: 私は、家族のことでいくつかやることがあります。\n  - メモ: 補足：family stuff は家族に関する用事をまとめて言う表現。some stuff と言い、通常 stuffs とはしない。詳しい事情に立ち入らず予定を伝えられる。\n\n## 持ち物のトラブル\n\n- **My phone got soaked.**\n  - 和訳: 私の携帯電話がびしょ濡れになった。\n  - メモ: 補足：got は get の過去形。get soaked は「びしょ濡れになる」。soaked は少し濡れたというより、すっかり濡れてしまった状態を表す。\n\n- **My jacket got torn.**\n  - 和訳: 私のジャケットが破れた。\n  - メモ: 補足：torn は tear（引き裂く・破る）の過去分詞。get＋過去分詞の形で、ジャケットが破れたという出来事や状態の変化を表す。tear の活用は tear–tore–torn。\n\n## 家族に関する語句\n\n- **family stuff**\n  - 和訳: 家族のこと\n  - メモ: 補足：stuff は物事や用事をまとめて表すカジュアルな不可算名詞。family stuff は、家族に関することや用事を指す。\n\n## カジュアルに返答する\n\n- **Well, anything is fine.**\n  - 和訳: ええと...、何でも大丈夫です。\n  - メモ: 補足：Well は返答の前に少し間を置く言葉。anything is fine は「何でも大丈夫・どれでもかまわない」。選択肢へのこだわりがないことを伝える。\n\n- **Well, I'm not sure yet.**\n  - 和訳: ええと...、私はまだはっきりとわかりません。\n  - メモ: 補足：I'm not sure は「はっきりわからない・確信がない」。否定文の yet は「まだ」で、現時点では決まっていない・わからないことを表す。\n\n## 考える時間を作る\n\n- **That's a good question.**\n  - 和訳: それはいい質問ですね。\n  - メモ: 補足：That's は That is の短縮形。相手の質問をよい質問だと受け止める表現で、答えを考える前のひと言としても使える。\n",
+   "source": "docs/lesson-notes/2026-12-21-01.md",
+   "sourceLabel": "Speak画像：映画・音楽の感想、予定・返答、持ち物のトラブル（15項目）",
+   "number": 4305
   }
  ]
 }

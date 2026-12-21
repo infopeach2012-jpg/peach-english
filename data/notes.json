@@ -10794,5 +10794,109 @@
   "ja": "好きでもあり嫌いでもある関係",
   "note": "補足：have a love-hate relationship with … で「〜には好きな面も嫌いな面もある」。人のほか、仕事や趣味についても使える。",
   "source_batch": "2026-12-17-01"
+ },
+ {
+  "id": 1491,
+  "date": "2026/12/21",
+  "en": "They're cringey.",
+  "ja": "(それらは)(恥ずかしくて)見ていられません。",
+  "note": "補足：They're は They are の短縮形。cringey は、見聞きして気まずくなったり、恥ずかしくて見ていられなくなったりする様子を表すカジュアルな形容詞。cringy とも綴る。ここでは複数の映画などについて述べている。",
+  "source_batch": "2026-12-21-01"
+ },
+ {
+  "id": 1492,
+  "date": "2026/12/21",
+  "en": "Like, a birthday dinner, a family visit, and so on.",
+  "ja": "例えば、誕生日ディナーや家族の訪問などです。",
+  "note": "補足：文頭の Like は会話で「例えば」と具体例を挙げる言い方。and so on は「など・その他いろいろ」で、同じ種類の例が続くことを表す。今回の穴埋め画面の Like と so on は、全文が表示された同じ例文の画像で確認した。",
+  "source_batch": "2026-12-21-01"
+ },
+ {
+  "id": 1493,
+  "date": "2026/12/21",
+  "en": "Like, emails, meetings, and so on.",
+  "ja": "例えば、メールや会議などです。",
+  "note": "補足：emails と meetings を並べ、and so on でほかにも同じ種類の仕事があることを伝える。Like はカジュアルな会話で具体例を挙げるときに使う。",
+  "source_batch": "2026-12-21-01"
+ },
+ {
+  "id": 1494,
+  "date": "2026/12/21",
+  "en": "Let me think.",
+  "ja": "そうですね...。",
+  "note": "補足：let＋人＋動詞の原形で「人に〜させる」。Let me think. は答えを考える時間がほしいときの「ちょっと考えさせてください」「そうですね…」。",
+  "source_batch": "2026-12-21-01"
+ },
+ {
+  "id": 1495,
+  "date": "2026/12/21",
+  "en": "Family dinners and things like that.",
+  "ja": "家族との夕食とか、そういうことです。",
+  "note": "補足：things like that は「そういうこと・そのようなもの」。具体例の family dinners に続けて、似たような予定をまとめて表す会話表現。",
+  "source_batch": "2026-12-21-01"
+ },
+ {
+  "id": 1496,
+  "date": "2026/12/21",
+  "en": "I've got some work stuff to do.",
+  "ja": "私は、仕事のことでいくつかやることがあります。",
+  "note": "補足：I've got は I have got の短縮形で、ここでは I have と同じく「ある」。stuff は内容を細かく言わず「こと・用事」を指す不可算名詞。to do がやるべき用事だと説明する。",
+  "source_batch": "2026-12-21-01"
+ },
+ {
+  "id": 1497,
+  "date": "2026/12/21",
+  "en": "I've got some family stuff to do.",
+  "ja": "私は、家族のことでいくつかやることがあります。",
+  "note": "補足：family stuff は家族に関する用事をまとめて言う表現。some stuff と言い、通常 stuffs とはしない。詳しい事情に立ち入らず予定を伝えられる。",
+  "source_batch": "2026-12-21-01"
+ },
+ {
+  "id": 1498,
+  "date": "2026/12/21",
+  "en": "My phone got soaked.",
+  "ja": "私の携帯電話がびしょ濡れになった。",
+  "note": "補足：got は get の過去形。get soaked は「びしょ濡れになる」。soaked は少し濡れたというより、すっかり濡れてしまった状態を表す。",
+  "source_batch": "2026-12-21-01"
+ },
+ {
+  "id": 1499,
+  "date": "2026/12/21",
+  "en": "My jacket got torn.",
+  "ja": "私のジャケットが破れた。",
+  "note": "補足：torn は tear（引き裂く・破る）の過去分詞。get＋過去分詞の形で、ジャケットが破れたという出来事や状態の変化を表す。tear の活用は tear–tore–torn。",
+  "source_batch": "2026-12-21-01"
+ },
+ {
+  "id": 1500,
+  "date": "2026/12/21",
+  "en": "family stuff",
+  "ja": "家族のこと",
+  "note": "補足：stuff は物事や用事をまとめて表すカジュアルな不可算名詞。family stuff は、家族に関することや用事を指す。",
+  "source_batch": "2026-12-21-01"
+ },
+ {
+  "id": 1501,
+  "date": "2026/12/21",
+  "en": "Well, anything is fine.",
+  "ja": "ええと...、何でも大丈夫です。",
+  "note": "補足：Well は返答の前に少し間を置く言葉。anything is fine は「何でも大丈夫・どれでもかまわない」。選択肢へのこだわりがないことを伝える。",
+  "source_batch": "2026-12-21-01"
+ },
+ {
+  "id": 1502,
+  "date": "2026/12/21",
+  "en": "Well, I'm not sure yet.",
+  "ja": "ええと...、私はまだはっきりとわかりません。",
+  "note": "補足：I'm not sure は「はっきりわからない・確信がない」。否定文の yet は「まだ」で、現時点では決まっていない・わからないことを表す。",
+  "source_batch": "2026-12-21-01"
+ },
+ {
+  "id": 1503,
+  "date": "2026/12/21",
+  "en": "That's a good question.",
+  "ja": "それはいい質問ですね。",
+  "note": "補足：That's は That is の短縮形。相手の質問をよい質問だと受け止める表現で、答えを考える前のひと言としても使える。",
+  "source_batch": "2026-12-21-01"
  }
 ]

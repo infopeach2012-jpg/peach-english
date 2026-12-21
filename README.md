@@ -78,7 +78,7 @@ english-app/
 └── data/
     ├── phrases.json    # 英会話フレーズ 1686件（うち1069〜はスクショ由来・src欄に画像番号）
     ├── dialogues.json  # 対話リスニング 43件
-    ├── notes.json      # レッスンノート 1490件
+    ├── notes.json      # レッスンノート 1503件
     ├── reading.json    # 長文練習（東北旅行）12セクション
     └── speeches.json   # スピーチ練習 7セクション
 ```
@@ -501,3 +501,10 @@ cramped、work in＋業界／for＋期間、resume（履歴書）、hospitality�
 [今回の16項目](https://infopeach2012-jpg.github.io/peach-english/?v=67&batch=2026-12-17-01#notes) は画像17枚から decaf の重複を1件にまとめ、専攻の例文は既存の4232番を使用。新規15件を加えてノートは1490件です。画像に学習日の記載はありません。空欄は見出しから of を補い、その旨を明記しました。
 
 [復習用TXT](docs/catalog/study-numbered.txt) と [提出記録・原資料を含む全文TXT](docs/catalog/all-numbered.txt) はアプリと同じ教材番号で検索できます。[教材ノート](docs/lesson-notes/2026-12-17-01.md) ／ [音声検査](docs/audio-audit/2026-12-17-additions.json)。Kokoro v1.0 の英語 af_heart で5速度の75ファイル、日本語 jf_alpha で15ファイルを追加しました。
+
+
+## 映画・音楽の感想、予定・返答、持ち物のトラブル（2026-12-21 / v68）
+
+[今回の15項目](https://infopeach2012-jpg.github.io/peach-english/?v=68&batch=2026-12-21-01#notes) は画像20枚を整理したものです。新規13件を追加し、It's catchy.（3007番）と They're just not for me.（2856番）は既存の教材番号を再利用。ノートは1503件です。画像に学習日の記載はありません。穴埋め画面は同じ例文の全文表示と照合しました。語句・文法の説明は補足です。
+
+[教材ノート](docs/lesson-notes/2026-12-21-01.md)、[復習用TXT](docs/catalog/study-numbered.txt)、[全記録TXT](docs/catalog/all-numbered.txt)、[全文PDF](docs/catalog/all-numbered.pdf) を更新しました。英語 af_heart で5速度の65ファイル、日本語 jf_alpha で15ファイルを追加。既存の原文・番号・音声は照合して保持しています。[検査記録](docs/audio-audit/2026-12-21-additions.json)。

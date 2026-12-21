@@ -3175,6 +3175,19 @@
 4257,n1488,ノート,It's challenging sometimes.,(それは) 時々大変・難しいです。,補足：challenging は努力や工夫が必要な難しさを表す。文脈によっては「挑戦しがいがある」という前向きな響きもある。,,,data/notes.json
 4258,n1489,ノート,It's rewarding.,(それは) やりがいがあります。,補足：rewarding は努力した結果、満足感や達成感を得られること。It's challenging but rewarding. とつなげると「大変だけれどやりがいがあります」。,,,data/notes.json
 4259,n1490,ノート,a love-hate relationship,好きでもあり嫌いでもある関係,補足：have a love-hate relationship with … で「〜には好きな面も嫌いな面もある」。人のほか、仕事や趣味についても使える。,,,data/notes.json
+4277,n1491,ノート,They're cringey.,(それらは)(恥ずかしくて)見ていられません。,補足：They're は They are の短縮形。cringey は、見聞きして気まずくなったり、恥ずかしくて見ていられなくなったりする様子を表すカジュアルな形容詞。cringy とも綴る。ここでは複数の映画などについて述べている。,,,data/notes.json
+4278,n1492,ノート,"Like, a birthday dinner, a family visit, and so on.",例えば、誕生日ディナーや家族の訪問などです。,補足：文頭の Like は会話で「例えば」と具体例を挙げる言い方。and so on は「など・その他いろいろ」で、同じ種類の例が続くことを表す。今回の穴埋め画面の Like と so on は、全文が表示された同じ例文の画像で確認した。,,,data/notes.json
+4279,n1493,ノート,"Like, emails, meetings, and so on.",例えば、メールや会議などです。,補足：emails と meetings を並べ、and so on でほかにも同じ種類の仕事があることを伝える。Like はカジュアルな会話で具体例を挙げるときに使う。,,,data/notes.json
+4280,n1494,ノート,Let me think.,そうですね...。,補足：let＋人＋動詞の原形で「人に〜させる」。Let me think. は答えを考える時間がほしいときの「ちょっと考えさせてください」「そうですね…」。,,,data/notes.json
+4281,n1495,ノート,Family dinners and things like that.,家族との夕食とか、そういうことです。,補足：things like that は「そういうこと・そのようなもの」。具体例の family dinners に続けて、似たような予定をまとめて表す会話表現。,,,data/notes.json
+4282,n1496,ノート,I've got some work stuff to do.,私は、仕事のことでいくつかやることがあります。,補足：I've got は I have got の短縮形で、ここでは I have と同じく「ある」。stuff は内容を細かく言わず「こと・用事」を指す不可算名詞。to do がやるべき用事だと説明する。,,,data/notes.json
+4283,n1497,ノート,I've got some family stuff to do.,私は、家族のことでいくつかやることがあります。,補足：family stuff は家族に関する用事をまとめて言う表現。some stuff と言い、通常 stuffs とはしない。詳しい事情に立ち入らず予定を伝えられる。,,,data/notes.json
+4284,n1498,ノート,My phone got soaked.,私の携帯電話がびしょ濡れになった。,補足：got は get の過去形。get soaked は「びしょ濡れになる」。soaked は少し濡れたというより、すっかり濡れてしまった状態を表す。,,,data/notes.json
+4285,n1499,ノート,My jacket got torn.,私のジャケットが破れた。,補足：torn は tear（引き裂く・破る）の過去分詞。get＋過去分詞の形で、ジャケットが破れたという出来事や状態の変化を表す。tear の活用は tear–tore–torn。,,,data/notes.json
+4286,n1500,ノート,family stuff,家族のこと,補足：stuff は物事や用事をまとめて表すカジュアルな不可算名詞。family stuff は、家族に関することや用事を指す。,,,data/notes.json
+4287,n1501,ノート,"Well, anything is fine.",ええと...、何でも大丈夫です。,補足：Well は返答の前に少し間を置く言葉。anything is fine は「何でも大丈夫・どれでもかまわない」。選択肢へのこだわりがないことを伝える。,,,data/notes.json
+4288,n1502,ノート,"Well, I'm not sure yet.",ええと...、私はまだはっきりとわかりません。,補足：I'm not sure は「はっきりわからない・確信がない」。否定文の yet は「まだ」で、現時点では決まっていない・わからないことを表す。,,,data/notes.json
+4289,n1503,ノート,That's a good question.,それはいい質問ですね。,補足：That's は That is の短縮形。相手の質問をよい質問だと受け止める表現で、答えを考える前のひと言としても使える。,,,data/notes.json
 3153,d1a,会話,Are there any tickets left?,チケットはまだありますか?,tickets left=残りのチケット / sold out=売り切れ,,,data/dialogues.json
 3154,d1b,会話,We're sold out.,完売です。,tickets left=残りのチケット / sold out=売り切れ,,,data/dialogues.json
 3155,d2a,会話,It's my treat.,ここは私がおごるよ。,It's my treat=私のおごり / split the bill=割り勘にする,,,data/dialogues.json
@@ -3326,6 +3339,21 @@
 3301,ft_business,AI会話の開始文,Nice to meet you! I don't think we've met before. Could you tell me a little about yourself and your company?,,AI会話の開始文。和訳は未登録。,,,js/freetalk.js
 3302,ft_shopping,AI会話の開始文,Hi there! Welcome. Are you looking for anything in particular today?,,AI会話の開始文。和訳は未登録。,,,js/freetalk.js
 3303,ft_meat,AI会話の開始文,Hello! I run a restaurant and I'm looking for a new meat supplier. What kind of products do you offer?,,AI会話の開始文。和訳は未登録。,,,js/freetalk.js
+4290,2026-12-21-01:0,提出ごとの記録,They're cringey.,(それらは)(恥ずかしくて)見ていられません。,補足：They're は They are の短縮形。cringey は、見聞きして気まずくなったり、恥ずかしくて見ていられなくなったりする様子を表すカジュアルな形容詞。cringy とも綴る。ここでは複数の映画などについて述べている。,,2026-12-21,data/imports/2026-12-21-01.json
+4291,2026-12-21-01:1,提出ごとの記録,It's catchy.,(それは) キャッチーです・耳に残ります。,補足：catchy は曲やメロディー、言葉が覚えやすく、耳や印象に残ること。It's は It is の短縮形で、1つの曲などについて感想を伝える。,,2026-12-21,data/imports/2026-12-21-01.json
+4292,2026-12-21-01:2,提出ごとの記録,They're just not for me.,(それらは) 私にはちょっと合いません。,補足：not for me は「私の好みには合わない」。just を添え、自分の好みとしてやわらかく伝える表現。They're は複数のものを指す。,,2026-12-21,data/imports/2026-12-21-01.json
+4293,2026-12-21-01:3,提出ごとの記録,"Like, a birthday dinner, a family visit, and so on.",例えば、誕生日ディナーや家族の訪問などです。,補足：文頭の Like は会話で「例えば」と具体例を挙げる言い方。and so on は「など・その他いろいろ」で、同じ種類の例が続くことを表す。今回の穴埋め画面の Like と so on は、全文が表示された同じ例文の画像で確認した。,,2026-12-21,data/imports/2026-12-21-01.json
+4294,2026-12-21-01:4,提出ごとの記録,"Like, emails, meetings, and so on.",例えば、メールや会議などです。,補足：emails と meetings を並べ、and so on でほかにも同じ種類の仕事があることを伝える。Like はカジュアルな会話で具体例を挙げるときに使う。,,2026-12-21,data/imports/2026-12-21-01.json
+4295,2026-12-21-01:5,提出ごとの記録,Let me think.,そうですね...。,補足：let＋人＋動詞の原形で「人に〜させる」。Let me think. は答えを考える時間がほしいときの「ちょっと考えさせてください」「そうですね…」。,,2026-12-21,data/imports/2026-12-21-01.json
+4296,2026-12-21-01:6,提出ごとの記録,Family dinners and things like that.,家族との夕食とか、そういうことです。,補足：things like that は「そういうこと・そのようなもの」。具体例の family dinners に続けて、似たような予定をまとめて表す会話表現。,,2026-12-21,data/imports/2026-12-21-01.json
+4297,2026-12-21-01:7,提出ごとの記録,I've got some work stuff to do.,私は、仕事のことでいくつかやることがあります。,補足：I've got は I have got の短縮形で、ここでは I have と同じく「ある」。stuff は内容を細かく言わず「こと・用事」を指す不可算名詞。to do がやるべき用事だと説明する。,,2026-12-21,data/imports/2026-12-21-01.json
+4298,2026-12-21-01:8,提出ごとの記録,I've got some family stuff to do.,私は、家族のことでいくつかやることがあります。,補足：family stuff は家族に関する用事をまとめて言う表現。some stuff と言い、通常 stuffs とはしない。詳しい事情に立ち入らず予定を伝えられる。,,2026-12-21,data/imports/2026-12-21-01.json
+4299,2026-12-21-01:9,提出ごとの記録,My phone got soaked.,私の携帯電話がびしょ濡れになった。,補足：got は get の過去形。get soaked は「びしょ濡れになる」。soaked は少し濡れたというより、すっかり濡れてしまった状態を表す。,,2026-12-21,data/imports/2026-12-21-01.json
+4300,2026-12-21-01:10,提出ごとの記録,My jacket got torn.,私のジャケットが破れた。,補足：torn は tear（引き裂く・破る）の過去分詞。get＋過去分詞の形で、ジャケットが破れたという出来事や状態の変化を表す。tear の活用は tear–tore–torn。,,2026-12-21,data/imports/2026-12-21-01.json
+4301,2026-12-21-01:11,提出ごとの記録,family stuff,家族のこと,補足：stuff は物事や用事をまとめて表すカジュアルな不可算名詞。family stuff は、家族に関することや用事を指す。,,2026-12-21,data/imports/2026-12-21-01.json
+4302,2026-12-21-01:12,提出ごとの記録,"Well, anything is fine.",ええと...、何でも大丈夫です。,補足：Well は返答の前に少し間を置く言葉。anything is fine は「何でも大丈夫・どれでもかまわない」。選択肢へのこだわりがないことを伝える。,,2026-12-21,data/imports/2026-12-21-01.json
+4303,2026-12-21-01:13,提出ごとの記録,"Well, I'm not sure yet.",ええと...、私はまだはっきりとわかりません。,補足：I'm not sure は「はっきりわからない・確信がない」。否定文の yet は「まだ」で、現時点では決まっていない・わからないことを表す。,,2026-12-21,data/imports/2026-12-21-01.json
+4304,2026-12-21-01:14,提出ごとの記録,That's a good question.,それはいい質問ですね。,補足：That's は That is の短縮形。相手の質問をよい質問だと受け止める表現で、答えを考える前のひと言としても使える。,,2026-12-21,data/imports/2026-12-21-01.json
 4260,2026-12-17-01:0,提出ごとの記録,I majored in computer science.,私は情報工学を専攻しました。,補足：major in の後ろに専攻分野を置く。卒業後に専攻を振り返るときは過去形の majored を使う。computer science は「情報科学」とも訳す。,,2026-12-17,data/imports/2026-12-17-01.json
 4261,2026-12-17-01:1,提出ごとの記録,She's thinking of switching to decaf.,彼女はカフェインレスに切り替えようかと考えている。,補足：She's は She is の短縮形。be thinking of ＋ 動詞の -ing 形で「〜しようかと考えている」。decaf はカフェインを減らしたコーヒーなどを指す。,,2026-12-17,data/imports/2026-12-17-01.json
 4262,2026-12-17-01:2,提出ごとの記録,They're thinking of switching to a plant-based diet.,彼らは植物ベースの食生活に切り替えようと考えています。,補足：switch to の後ろに切り替え先を置く。plant-based は「植物性の食品を中心とした」、diet はここでは「普段の食生活」を表す。,,2026-12-17,data/imports/2026-12-17-01.json
@@ -6773,3 +6801,95 @@ CHAPTER 07
   - 和訳: 好きでもあり嫌いでもある関係
   - メモ: 補足：have a love-hate relationship with … で「〜には好きな面も嫌いな面もある」。人のほか、仕事や趣味についても使える。
 ",,,docs/lesson-notes/2026-12-17-01.md
+4305,doc:2026-12-21-01,教材の原資料,,,"# Speak画像：映画・音楽の感想、予定・返答、持ち物のトラブル（15項目）
+
+追加日: 2026-12-21 / 教材の日付: 記載なし
+
+出典: 2026-12-21受領の画像20枚。主カードの英文と和訳を転記。誕生日ディナーの例文は3枚、家族の用事・家族との夕食・Let me think. は各2枚のため、それぞれ1項目に統合して15項目に整理。誕生日ディナーの穴埋め画面は全文が見える2枚で確認した。画像に学習日の記載なし。追加日と学習日を区別。画面端の別カードや端末の時刻・通知・人数表示は対象外。画像にない文法・語句の説明は補足と明記。
+
+英文・和訳は画像から転記。穴埋め画面は同じ例文の全文表示で確認し、語句・文法の説明には「補足」と記載しました。
+
+## 映画の感想
+
+- **They're cringey.**
+  - 和訳: (それらは)(恥ずかしくて)見ていられません。
+  - メモ: 補足：They're は They are の短縮形。cringey は、見聞きして気まずくなったり、恥ずかしくて見ていられなくなったりする様子を表すカジュアルな形容詞。cringy とも綴る。ここでは複数の映画などについて述べている。
+
+## 音楽の感想
+
+- **It's catchy.**
+  - 和訳: (それは) キャッチーです・耳に残ります。
+  - メモ: 補足：catchy は曲やメロディー、言葉が覚えやすく、耳や印象に残ること。It's は It is の短縮形で、1つの曲などについて感想を伝える。
+
+## 好みをやわらかく伝える
+
+- **They're just not for me.**
+  - 和訳: (それらは) 私にはちょっと合いません。
+  - メモ: 補足：not for me は「私の好みには合わない」。just を添え、自分の好みとしてやわらかく伝える表現。They're は複数のものを指す。
+
+## 例を挙げてざっくり伝える
+
+- **Like, a birthday dinner, a family visit, and so on.**
+  - 和訳: 例えば、誕生日ディナーや家族の訪問などです。
+  - メモ: 補足：文頭の Like は会話で「例えば」と具体例を挙げる言い方。and so on は「など・その他いろいろ」で、同じ種類の例が続くことを表す。今回の穴埋め画面の Like と so on は、全文が表示された同じ例文の画像で確認した。
+
+- **Like, emails, meetings, and so on.**
+  - 和訳: 例えば、メールや会議などです。
+  - メモ: 補足：emails と meetings を並べ、and so on でほかにも同じ種類の仕事があることを伝える。Like はカジュアルな会話で具体例を挙げるときに使う。
+
+## 考える時間を作る
+
+- **Let me think.**
+  - 和訳: そうですね...。
+  - メモ: 補足：let＋人＋動詞の原形で「人に〜させる」。Let me think. は答えを考える時間がほしいときの「ちょっと考えさせてください」「そうですね…」。
+
+## 家族の予定
+
+- **Family dinners and things like that.**
+  - 和訳: 家族との夕食とか、そういうことです。
+  - メモ: 補足：things like that は「そういうこと・そのようなもの」。具体例の family dinners に続けて、似たような予定をまとめて表す会話表現。
+
+## 仕事の用事
+
+- **I've got some work stuff to do.**
+  - 和訳: 私は、仕事のことでいくつかやることがあります。
+  - メモ: 補足：I've got は I have got の短縮形で、ここでは I have と同じく「ある」。stuff は内容を細かく言わず「こと・用事」を指す不可算名詞。to do がやるべき用事だと説明する。
+
+## 家族の用事
+
+- **I've got some family stuff to do.**
+  - 和訳: 私は、家族のことでいくつかやることがあります。
+  - メモ: 補足：family stuff は家族に関する用事をまとめて言う表現。some stuff と言い、通常 stuffs とはしない。詳しい事情に立ち入らず予定を伝えられる。
+
+## 持ち物のトラブル
+
+- **My phone got soaked.**
+  - 和訳: 私の携帯電話がびしょ濡れになった。
+  - メモ: 補足：got は get の過去形。get soaked は「びしょ濡れになる」。soaked は少し濡れたというより、すっかり濡れてしまった状態を表す。
+
+- **My jacket got torn.**
+  - 和訳: 私のジャケットが破れた。
+  - メモ: 補足：torn は tear（引き裂く・破る）の過去分詞。get＋過去分詞の形で、ジャケットが破れたという出来事や状態の変化を表す。tear の活用は tear–tore–torn。
+
+## 家族に関する語句
+
+- **family stuff**
+  - 和訳: 家族のこと
+  - メモ: 補足：stuff は物事や用事をまとめて表すカジュアルな不可算名詞。family stuff は、家族に関することや用事を指す。
+
+## カジュアルに返答する
+
+- **Well, anything is fine.**
+  - 和訳: ええと...、何でも大丈夫です。
+  - メモ: 補足：Well は返答の前に少し間を置く言葉。anything is fine は「何でも大丈夫・どれでもかまわない」。選択肢へのこだわりがないことを伝える。
+
+- **Well, I'm not sure yet.**
+  - 和訳: ええと...、私はまだはっきりとわかりません。
+  - メモ: 補足：I'm not sure は「はっきりわからない・確信がない」。否定文の yet は「まだ」で、現時点では決まっていない・わからないことを表す。
+
+## 考える時間を作る
+
+- **That's a good question.**
+  - 和訳: それはいい質問ですね。
+  - メモ: 補足：That's は That is の短縮形。相手の質問をよい質問だと受け止める表現で、答えを考える前のひと言としても使える。
+",,,docs/lesson-notes/2026-12-21-01.md
